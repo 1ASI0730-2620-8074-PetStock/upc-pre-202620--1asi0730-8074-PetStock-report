@@ -1937,14 +1937,14 @@ Durante el refinamiento, se identificaron además policies de integración entre
 
 <img width="940" height="344" alt="image" src="https://github.com/user-attachments/assets/3f188a2f-0449-4cb4-a422-de044b54c1f2" />
 
-El diagrama muestra a PetStock como sistema central, rodeado por sus dos actores: el Administrador de tienda, quien gestiona las operaciones diarias del negocio, y el Visitante, quien consulta información a través del Landing Page. Adicionalmente, se identifica la integración con WhatsApp Business API como sistema externo de terceros, utilizado para el envío de solicitudes de reposición a proveedores.
+El diagrama muestra a PetStock como sistema central, rodeado por sus dos actores: el Administrador de tienda, quien gestiona las operaciones diarias del negocio, y el Visitante, quien consulta información a través del Landing Page. Adicionalmente, se identifica la integración con WhatsApp Business API como sistema externo de terceros, utilizado para el envío de solicitudes de reposición a proveedores. PetStock también consume ExchangeRate-API, un servicio externo de terceros que publica el tipo de cambio entre monedas; con él la aplicación muestra, de forma referencial, el equivalente en dólares de los precios y de los totales de venta.
 
 
 ### 4.6.3. Software Architecture Container Diagrams
 
 <img width="940" height="365" alt="image" src="https://github.com/user-attachments/assets/761317b2-5c24-4826-84a0-560003642652" />
 
-El diagrama descompone a PetStock en 4 containers independientes, cada uno constituyendo una unidad de despliegue autónoma: el Landing Page, la Web Application, el RESTful API y la Base de Datos. La Web Application se comunica con el API mediante peticiones JSON sobre HTTPS, mientras que el API es responsable de la persistencia de datos y de la integración con el servicio externo de WhatsApp Business API. 
+El diagrama descompone a PetStock en 4 containers independientes, cada uno constituyendo una unidad de despliegue autónoma: el Landing Page, la Web Application, el RESTful API y la Base de Datos. La Web Application se comunica con el API mediante peticiones JSON sobre HTTPS, mientras que el API es responsable de la persistencia de datos y de la integración con el servicio externo de WhatsApp Business API. Además, la Web Application consulta directamente a ExchangeRate-API el tipo de cambio PEN/USD mediante HTTPS/JSON; esta petición no pasa por el RESTful API ni envía el token de sesión o datos de la tienda.
 
 ### 4.6.4. Software Architecture Components Diagrams
 
