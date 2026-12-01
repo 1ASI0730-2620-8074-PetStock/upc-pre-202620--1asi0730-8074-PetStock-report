@@ -2509,9 +2509,6 @@ A lo largo del Sprint 3, el equipo estableció los Web Services que formarían p
 | Mendoza Boluarte, Pierre Alessandro | pierreale2302 | C | C | C | L | C |
 | Gutierrez Tume, Stanley Jeremy | Stan-gt213891 | C | L | C | C | C |
 
-
-
-
 #### 5.2.3.3. Sprint Backlog 3
 
 El Sprint 3 tuvo como objetivo implementar los Web Services de PetStock con ASP.NET Core, Entity Framework Core y MySQL, y conectar la Web Application con los servicios reales. De acuerdo con el Sprint Planning 3, se estableció una planificación de **43 story points**, distribuida entre los bounded contexts asignados a los cinco integrantes.
@@ -3127,8 +3124,15 @@ A continuación, se presenta el resumen de la reunión de Sprint Planning del Sp
 | **Sum of Story Points** | <!-- Pendiente: completar tras calcular Story Points en 5.2.4.3 --> |
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
+A lo largo del Sprint 4, el equipo organizó el trabajo en paquetes independientes para asegurar el cierre integral de la aplicación web, los servicios web, la Landing Page y la documentación del proyecto. A continuación, se presenta la matriz de liderazgo y colaboración (LACX) correspondiente a esta iteración:
 
-<!-- Pendiente (Integrante 1) -->
+| Team Member (Last Name, First Name) | GitHub Username | IAM Security (JWT y BCrypt) | Web Services Testing & Cash Shifts (Web App) | Web App Integration & External Service | Landing Page Redesign | Report & Delivery Management |
+|---|---|:---:|:---:|:---:|:---:|:---:|
+| Mendoza Moreano, Mariel Lucero | MarielLucero | C | C | C | C | L |
+| Quispe Palomino, Tony Jhunior | GonzJunior18p | L | C | C | C | C |
+| Valladolid Jiménez, Arturo Fernando | artuvall | C | C | L | C | C |
+| Mendoza Boluarte, Pierre Alessandro | pierreale2302 | C | C | C | L | C |
+| Gutierrez Tume, Stanley Jeremy | Stan-gt213891 | C | L | C | C | C |
 
 #### 5.2.4.3. Sprint Backlog 4
 
