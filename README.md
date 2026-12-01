@@ -3739,11 +3739,25 @@ En general, PetStock presenta una estructura que permite realizar los principale
 
 # Bibliografía
 
-<!-- Pendiente (Integrante 1): completar referencias en formato APA -->
+Brown, S. (s.f.). *The C4 model for visualising software architecture*. Recuperado el 1 de diciembre de 2026, de https://c4model.com/
+
+Conventional Commits. (s.f.). *Conventional Commits 1.0.0*. Recuperado el 1 de diciembre de 2026, de https://www.conventionalcommits.org/en/v1.0.0/
+
 
 Instituto Nacional de Estadística e Informática. (2025, 2 de julio). *INEI incluirá la tenencia de mascotas en hogares en sus mediciones a partir de julio*. Gobierno del Perú. https://www.gob.pe/institucion/inei/noticias/1193475-inei-incluira-la-tenencia-de-mascotas-en-hogares-en-sus-mediciones-a-partir-de-julio
 
+Microsoft. (s.f.). *ASP.NET Core documentation*. Microsoft Learn. Recuperado el 1 de diciembre de 2026, de https://learn.microsoft.com/en-us/aspnet/core/
+
+Microsoft. (s.f.). *Entity Framework Core documentation*. Microsoft Learn. Recuperado el 1 de diciembre de 2026, de https://learn.microsoft.com/en-us/ef/core/
+
+
+PrimeTek Informatics. (s.f.). *PrimeVue UI component library documentation*. Recuperado el 1 de diciembre de 2026, de https://primevue.org/
+
 Salazar Herrada, E. (2026, 29 de junio). *Perú ejecuta su primer censo nacional de mascotas: ¿Cómo evoluciona el portafolio de alimentos para animales de compañía?* Infobae. https://www.infobae.com/peru/2026/06/29/peru-ejecuta-su-primer-censo-nacional-de-mascotas-como-evoluciona-el-portafolio-de-alimentos-para-animales-de-compania/
+
+Schwaber, K., & Sutherland, J. (2020). *The Scrum Guide: The definitive guide to Scrum: The rules of the game*. Scrum.org. https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf
+
+You, E. (s.f.). *Vue.js documentation*. Recuperado el 1 de diciembre de 2026, de https://vuejs.org/guide/introduction.html
 
 <div style="page-break-before: always;"></div>
 
