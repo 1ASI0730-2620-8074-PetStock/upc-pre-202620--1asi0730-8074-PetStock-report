@@ -107,7 +107,7 @@ Arturo Fernando Valladolid Jiménez<br><br>
 Pierre Alessandro Mendoza Boluarte<br><br>
 Gutierrez Tume Stanley Jeremy
 </td>
-<td class="c5" style="border: 1px solid black;"><!-- Pendiente (Mariel): describir los cambios de TB2 --></td>
+<td class="c5" style="border: 1px solid black;"><!-- Pendiente (Integrante 1): describir los cambios de TB2 --></td>
 </tr>
 
 </table>
@@ -3105,39 +3105,39 @@ A continuación, se presentan las analíticas de contribución de los repositori
 
 ### 5.2.4. Sprint 4
 
-<!-- Pendiente (Mariel): introducción del Sprint 4 -->
+<!-- Pendiente (Integrante 1): introducción del Sprint 4 -->
 
 #### 5.2.4.1. Sprint Planning 4
 
-<!-- Pendiente (Mariel) -->
+<!-- Pendiente (Integrante 1) -->
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
 
-<!-- Pendiente (Mariel) -->
+<!-- Pendiente (Integrante 1) -->
 
 #### 5.2.4.3. Sprint Backlog 4
 
-<!-- Pendiente (Mariel) -->
+<!-- Pendiente (Integrante 1) -->
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
-<!-- Pendiente (Pierre) -->
+<!-- Pendiente (Integrante 3) -->
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
-<!-- Pendiente (Arturo) -->
+<!-- Pendiente (Integrante 4) -->
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
-<!-- Pendiente (Pierre) -->
+<!-- Pendiente (Integrante 2) -->
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
-<!-- Pendiente (Stanley) -->
+<!-- Pendiente (Integrante 5) -->
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
-<!-- Pendiente (Mariel) -->
+<!-- Pendiente (Integrante 1) -->
 
 ## 5.3. Validation Interviews
 
@@ -3620,21 +3620,21 @@ En general, PetStock presenta una estructura que permite realizar los principale
 
 ### Conclusiones
 
-<!-- Pendiente (Tony): reescribir contrastando problem statement, assumptions e hypothesis statements con los resultados de la validación -->
+<!-- Pendiente (Integrante 3): reescribir contrastando problem statement, assumptions e hypothesis statements con los resultados de la validación -->
 
 - El proyecto PetStock responde de forma efectiva a las brechas digitales y operativas de las MYPEs y tiendas boutique del sector de mascotas en el Perú. A través de un enfoque centrado en el usuario, la plataforma resuelve problemas críticos como el desabastecimiento, la falta de control de lotes y las ineficiencias de la gestión manual mediante una arquitectura ágil, accesible y optimizada para dispositivos móviles. La definición del diseño —sustentada en principios de usabilidad, patrones de escaneo visual y accesos directos desde el Dashboard— garantiza rutas cortas para tareas cotidianas como ventas, consulta de stock y reposición directa con proveedores. Además, la planificación por Sprints y la estructuración del repositorio bajo estándares de control de versiones aseguran una base técnica escalable, colaborativa y lista para la puesta en producción.
 - El desarrollo del Frontend para el sistema PetStock logró consolidar un ecosistema visual integral, moderno e intuitivo, orientado a optimizar la gestión operativa de tiendas de mascotas. A través de la maquetación y dinamización de sus pantallas principales, se construyó un flujo de usuario homogéneo y fluido que abarca todo el ciclo de negocio
 
 ### Recomendaciones
 
-<!-- Pendiente (Tony): recomendaciones sobre los siguientes pasos del roadmap -->
+<!-- Pendiente (Integrante 3): recomendaciones sobre los siguientes pasos del roadmap -->
 
 - Se recomienda mantener una constante recolección de feedback directo de los administradores y personal de las tiendas de mascotas durante sus primeras semanas de uso. Esto permitirá realizar ajustes rápidos en la interfaz, simplificar aún más los pasos del Dashboard y garantizar que la plataforma se adapte perfectamente al ritmo de trabajo diario de las MYPEs.
 - Se recomienda continuar con la evolución del sistema PetStock implementando un plan de pruebas de integración continua (CI/CD) para garantizar la estabilidad de las comunicaciones entre las pantallas del Frontend y la API del Backend. Asimismo, se aconseja optimizar el módulo de almacenamiento de imágenes e inventarios mediante servicios en la nube (como AWS S3 o Cloudinary) para acelerar la carga de los catálogos de productos y reportes, escalando la infraestructura hacia una PWA (Progressive Web App) que permita al personal operar el sistema de ventas desde dispositivos móviles en el punto de venta.
 
 ## Video About-the-Team
 
-<!-- Pendiente (Tony): resumen, pauta de secciones con timing hh:mm:ss, URL de Microsoft Stream y URL de YouTube -->
+<!-- Pendiente (Integrante 1, al final): resumen, pauta de secciones con timing hh:mm:ss, URL de Microsoft Stream y URL de YouTube -->
 
 <p align="center">
   <img src="assets/sprint-3/video-the-team.PNG" alt="Video About-the-Team" width="600"/>
@@ -3646,7 +3646,7 @@ En general, PetStock presenta una estructura que permite realizar los principale
 
 # Bibliografía
 
-<!-- Pendiente (Tony): completar referencias en formato APA -->
+<!-- Pendiente (Integrante 1): completar referencias en formato APA -->
 
 Instituto Nacional de Estadística e Informática. (2025, 2 de julio). *INEI incluirá la tenencia de mascotas en hogares en sus mediciones a partir de julio*. Gobierno del Perú. https://www.gob.pe/institucion/inei/noticias/1193475-inei-incluira-la-tenencia-de-mascotas-en-hogares-en-sus-mediciones-a-partir-de-julio
 
@@ -3663,7 +3663,7 @@ Salazar Herrada, E. (2026, 29 de junio). *Perú ejecuta su primer censo nacional
 | AV1 | [Video de exposición AV1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202420147_upc_edu_pe/IQDfy8O8fQcXT7tPTdZ9Q7MVAaYAWVEP2djFOZJK5r0Y_54?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6Ik1yRmlsZXNMaW5rQ29weSJ9fQ&e=QssXfS) |
 | TB1 | <!-- Pendiente: enlace del video de exposición TB1 --> |
 | AV2 | [Video de exposición AV2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQBGkODshoksQJPYlrAA15JXAT2nXy_i-eBmMtkhEKoOqW8?e=NpteRs&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
-| TB2 | <!-- Pendiente (Pierre): enlace del video de exposición TB2 --> |
+| TB2 | <!-- Pendiente (Integrante 1, al final): enlace del video de exposición TB2 --> |
 
 <div style="page-break-before: always;"></div>
 
