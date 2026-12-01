@@ -1985,6 +1985,23 @@ Para mantener un historial claro, consistente y facilitar la generación automá
   *(ej. `docs(chapter5): add software configuration management sections`)*
 * **`style`**: Cambios de formato que no afectan la lógica del código (espacios, indentación, etc.)
 
+**Estrategia de Pruebas (Testing)**
+Para garantizar la calidad y estabilidad de los Web Services, el proyecto incorpora un proyecto de pruebas automatizadas (`PetStock.API.Tests`) basado en el framework **xUnit**, ubicado en el repositorio de Backend. Este proyecto contiene dos tipos de pruebas:
+* **Pruebas unitarias**: validan la lógica de negocio de los agregados de dominio (Inventory, Cash Shifts, Sales) de forma aislada, sin depender de la base de datos.
+* **Pruebas de aceptación**: ejecutan peticiones HTTP reales contra una instancia en ejecución de la API para validar los flujos principales del sistema (registro, inicio de sesión, consulta y creación de productos), identificadas mediante la categoría `Acceptance`.
+
+Para ejecutar las pruebas localmente:
+```bash
+# Ejecutar todas las pruebas
+dotnet test
+
+# Ejecutar solo las pruebas unitarias
+dotnet test --filter "Category!=Acceptance"
+
+# Ejecutar solo las pruebas de aceptación (requiere la API corriendo en localhost)
+dotnet test --filter "Category=Acceptance"
+```
+
 ### 5.1.3. Source Code Style Guide & Conventions
 
 Para el desarrollo de la solución, el equipo adopta estrictamente el idioma inglés para toda la nomenclatura del código fuente como variables, clases, métodos, archivos y comentarios en los lenguajes utilizados: HTML, CSS, JavaScript y C#. Además, se adoptan las siguientes convenciones estándar de la industria para asegurar la calidad y mantenibilidad del software:
@@ -3620,14 +3637,18 @@ En general, PetStock presenta una estructura que permite realizar los principale
 
 ### Conclusiones
 
-<!-- Pendiente (Integrante 3): reescribir contrastando problem statement, assumptions e hypothesis statements con los resultados de la validación -->
+- La validación con usuarios confirmó el problem statement planteado al inicio del proyecto: el 100% de los dueños de tienda entrevistados, en ambos segmentos objetivo, declaró no contar con un sistema digital para gestionar su inventario, ventas y clientes, dependiendo de cuadernos, hojas de cálculo desconectadas o incluso de la memoria del propio dueño (como en el caso de Gabriela Díaz, en el segmento de boutiques premium). Esto confirma que la brecha identificada en los Lean UX Problem Statements responde a una necesidad real y no a un supuesto sin verificar.
+- Las hypothesis statements relacionadas con el control de inventario se validaron con datos concretos: Araceli reportó hasta 3 quiebres de stock semanales y Mateo al menos 1, confirmando que el módulo de alertas de stock mínimo es la funcionalidad más crítica y demandada, tal como se planteó en el Lean UX Canvas (reducir en 20% los quiebres de stock). De forma similar, la lentitud en el cierre de caja fue mencionada por el 100% de los entrevistados del segmento 1, lo que valida la hipótesis sobre el módulo de ventas y respalda directamente la incorporación de la funcionalidad de Gestión de Turnos de Caja implementada en esta entrega, al automatizar el cálculo del monto esperado y reducir el tiempo del cuadre manual.
+- En el segmento 2 (tiendas premium), las entrevistas revelaron una disposición total a migrar hacia una plataforma en la nube, siempre que sea intuitiva y no requiera entrenamientos complejos, confirmando la assumption de negocio sobre la adopción digital. Sin embargo, la ausencia de atributos específicos para productos premium (marca, edición limitada), identificada en la evaluación heurística, muestra que algunas feature assumptions deben refinarse para este segmento en una futura iteración.
 
 - El proyecto PetStock responde de forma efectiva a las brechas digitales y operativas de las MYPEs y tiendas boutique del sector de mascotas en el Perú. A través de un enfoque centrado en el usuario, la plataforma resuelve problemas críticos como el desabastecimiento, la falta de control de lotes y las ineficiencias de la gestión manual mediante una arquitectura ágil, accesible y optimizada para dispositivos móviles. La definición del diseño —sustentada en principios de usabilidad, patrones de escaneo visual y accesos directos desde el Dashboard— garantiza rutas cortas para tareas cotidianas como ventas, consulta de stock y reposición directa con proveedores. Además, la planificación por Sprints y la estructuración del repositorio bajo estándares de control de versiones aseguran una base técnica escalable, colaborativa y lista para la puesta en producción.
 - El desarrollo del Frontend para el sistema PetStock logró consolidar un ecosistema visual integral, moderno e intuitivo, orientado a optimizar la gestión operativa de tiendas de mascotas. A través de la maquetación y dinamización de sus pantallas principales, se construyó un flujo de usuario homogéneo y fluido que abarca todo el ciclo de negocio
 
 ### Recomendaciones
 
-<!-- Pendiente (Integrante 3): recomendaciones sobre los siguientes pasos del roadmap -->
+- Dado que las alertas de stock mínimo fueron validadas como la funcionalidad más crítica por los usuarios (hasta 3 quiebres de stock semanales reportados), se recomienda priorizar en el roadmap la incorporación de notificaciones automáticas vía correo electrónico o push, en lugar de depender solo de la revisión manual del Dashboard.
+- Se recomienda incorporar atributos adicionales al catálogo de productos (marca, edición limitada, fecha de vencimiento), identificados como necesarios tanto en la evaluación heurística como en las entrevistas del segmento de tiendas premium, para ampliar la adopción en ese segmento específico.
+- Se recomienda extender el módulo de Gestión de Turnos de Caja con reportes históricos de diferencias (sobrantes/faltantes) por usuario, dado que el cierre de caja fue identificado como uno de los procesos más lentos y propensos a error en ambos segmentos entrevistados.
 
 - Se recomienda mantener una constante recolección de feedback directo de los administradores y personal de las tiendas de mascotas durante sus primeras semanas de uso. Esto permitirá realizar ajustes rápidos en la interfaz, simplificar aún más los pasos del Dashboard y garantizar que la plataforma se adapte perfectamente al ritmo de trabajo diario de las MYPEs.
 - Se recomienda continuar con la evolución del sistema PetStock implementando un plan de pruebas de integración continua (CI/CD) para garantizar la estabilidad de las comunicaciones entre las pantallas del Frontend y la API del Backend. Asimismo, se aconseja optimizar el módulo de almacenamiento de imágenes e inventarios mediante servicios en la nube (como AWS S3 o Cloudinary) para acelerar la carga de los catálogos de productos y reportes, escalando la infraestructura hacia una PWA (Progressive Web App) que permita al personal operar el sistema de ventas desde dispositivos móviles en el punto de venta.
