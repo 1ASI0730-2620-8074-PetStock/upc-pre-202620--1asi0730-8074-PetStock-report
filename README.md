@@ -322,7 +322,10 @@ tb1:<br>
 Contribuí en  el bounded context de Catalog & Inventory dentro del Sprint 2, implementando el formulario de registro de productos con sus validaciones y la vista de alertas de stock bajo. Verifiqué de forma integral el funcionamiento de la Web Application junto con la Fake API embebida por el equipo, identificando y corrigiendo inconsistencias en el mapeo de datos entre los endpoints y las entidades del dominio (catálogo, inventario y proveedores). Coordiné con mis compañeros la integración de mis módulos con el dashboard y el resto de la aplicación, asegurando que la navegación y el diseño fueran consistentes con lo desarrollado por el equipo.
 <br><br>
 av2:<br>
-Durante el Sprint 3, lideré la implementación del backend REST de los bounded contexts de Catalog e Inventory (proveedores, productos, inventario y alertas de stock), coordinando con el equipo la definición de los contratos de API para mantener compatibilidad con el frontend construido en sprints anteriores. Apoyé además en la verificación de la integración de mis endpoints con el resto del sistema, validando de forma conjunta que el flujo completo (frontend, backend y base de datos) funcionara correctamente.
+Durante el Sprint 3, lideré la implementación del backend REST de los bounded contexts de Catalog e Inventory (proveedores, productos, inventario y alertas de stock), coordinando con el equipo la definición de los contratos de API para mantener compatibilidad con el frontend construido en sprints anteriores.Apoyé además en la verificación de la integración de mis endpoints con el resto del sistema, validando de forma conjunta que el flujo completo (frontend, backend y base de datos) funcionara correctamente.
+<br><br>
+tb2:<br>
+Durante esta entrega final, asumí la responsabilidad técnica de construir el proyecto de pruebas automatizadas del backend y la vista de Gestión de Turnos de Caja en el frontend, coordinando con mis compañeros la verificación de los endpoints ya existentes antes de integrar mi módulo. Además, lideré la reescritura del capítulo de Conclusiones y recomendaciones, contrastando los resultados reales de la validación con las hipótesis planteadas al inicio del proyecto.
 <br><br>
 Quispe Palomino, Tony Jhunior<br>
 av1:<br>
@@ -385,6 +388,9 @@ Apliqué el flujo de trabajo colaborativo establecido por el equipo (ramas por f
 <br><br>
 av2:<br>
 Planifiqué y completé dentro del plazo establecido el desarrollo de los 13 endpoints asignados a mi bounded context, siguiendo el flujo de trabajo del equipo (ramas feature, Pull Requests y Conventional Commits), y validé exhaustivamente cada endpoint mediante pruebas manuales (.http) antes de integrarlo a develop. Conecté el frontend de Catalog e Inventory a la API real, reemplazando la Fake API utilizada hasta el Sprint 2, y documenté el diagrama de base de datos actualizado (sección 4.8.1) con las 19 tablas generadas por el esquema real.
+<br><br>
+tb2:<br>
+Planifiqué y completé dentro del plazo establecido las tres tareas de mi paquete (pruebas del backend, vista de Caja en el frontend y las secciones del informe), siguiendo el flujo de trabajo del equipo (ramas feature, Pull Requests y Conventional Commits). Verifiqué exhaustivamente el funcionamiento end-to-end de mi módulo antes de integrarlo, documentando los resultados para mantener informado al equipo sobre el estado real de la entrega.
 <br><br>
 Quispe Palomino, Tony Jhunior<br>
 av1:<br>
