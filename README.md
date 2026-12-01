@@ -65,10 +65,6 @@ Gutierrez Tume Stanley Jeremy
 - Avance de Conclusiones, Bibliografía y Anexos</td>
 </tr>
 <tr class="c7">
-
-</tr>
-
-<tr class="c7">
 <td class="c5" style="border: 1px solid black;">TB1</td>
 <td class="c5" style="border: 1px solid black;">7/10/2026</td>
 <td class="c5" style="border: 1px solid black;">
@@ -101,6 +97,18 @@ Gutierrez Tume Stanley Jeremy
 - Avance de Conclusiones, Bibliografía y Anexos</td>
 </tr>
 
+<tr class="c7">
+<td class="c5" style="border: 1px solid black;">TB2</td>
+<td class="c5" style="border: 1px solid black;">02/12/2026</td>
+<td class="c5" style="border: 1px solid black;">
+Mariel Lucero Mendoza Moreano<br><br>
+Tony Jhunior Quispe Palomino<br><br>
+Arturo Fernando Valladolid Jiménez<br><br>
+Pierre Alessandro Mendoza Boluarte<br><br>
+Gutierrez Tume Stanley Jeremy
+</td>
+<td class="c5" style="border: 1px solid black;"><!-- Pendiente (Mariel): describir los cambios de TB2 --></td>
+</tr>
 
 </table>
 
@@ -125,25 +133,29 @@ Para la elaboración de este informe, primero utilizamos un documento de google 
 
 ## Tabla de contenido
 
-### [Capítulo I: Introducción](#capítulo-i-introducción)
+**[Student Outcome](#student-outcome)**
+
+**[Capítulo I: Introducción](#capítulo-i-introducción)**
+
 - [1.1. Startup Profile](#11-startup-profile)
-    - [1.1.1 Descripción de la Startup](#111-descripción-de-la-startup)
-    - [1.1.2 Perfiles de integrantes del equipo](#112-perfiles-de-integrantes-del-equipo)
+    - [1.1.1 Descripción de la Startup (Startup: Nexora/Producto: PetStock)](#111-descripción-de-la-startup-startup-nexoraproducto-petstock)
+    - [1.1.2. Perfiles de integrantes del equipo](#112-perfiles-de-integrantes-del-equipo)
 - [1.2 Solution Profile](#12-solution-profile)
     - [1.2.1 Antecedentes y problemática](#121-antecedentes-y-problemática)
     - [1.2.2 Lean UX Process](#122-lean-ux-process)
         - [1.2.2.1. Lean UX Problem Statements](#1221-lean-ux-problem-statements)
         - [1.2.2.2. Lean UX Assumptions](#1222-lean-ux-assumptions)
         - [1.2.2.3. Lean UX Hypothesis Statements](#1223-lean-ux-hypothesis-statements)
-        - [1.2.2.4. Lean UX Canvas](#1224-lean-ux-canvas)
+        - [1.2.2.4. Lean UX Canvas.](#1224-lean-ux-canvas)
 - [1.3. Segmentos objetivo](#13-segmentos-objetivo)
 
-### [Capítulo II: Requirements Elicitation & Analysis](#capítulo-ii-requirements-elicitation--analysis)
-- [2.1. Competidores](#21-competidores)
-    - [2.1.1. Análisis competitivo](#211-análisis-competitivo)
-    - [2.1.2. Estrategias y tácticas frente a competidores](#212-estrategias-y-tácticas-frente-a-competidores)
-- [2.2. Entrevistas](#22-entrevistas)
-    - [2.2.1. Diseño de entrevistas](#211-análisis-competitivo)
+**[Capítulo II: Requirements Elicitation & Analysis](#capítulo-ii-requirements-elicitation--analysis)**
+
+- [2.1. Competidores.](#21-competidores)
+    - [2.1.1. Análisis competitivo.](#211-análisis-competitivo)
+    - [2.1.2. Estrategias y tácticas frente a competidores.](#212-estrategias-y-tácticas-frente-a-competidores)
+- [2.2. Entrevistas.](#22-entrevistas)
+    - [2.2.1. Diseño de entrevistas.](#221-diseño-de-entrevistas)
     - [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas)
     - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
 - [2.3. Needfinding](#23-needfinding)
@@ -154,12 +166,14 @@ Para la elaboración de este informe, primero utilizamos un documento de google 
 - [2.4. Big Picture Event Storming](#24-big-picture-event-storming)
 - [2.5. Ubiquitous Language](#25-ubiquitous-language)
 
-### [Capítulo III: Requirements Specification](#capítulo-iii-requirements-specification)
+**[Capítulo III: Requirements Specification](#capítulo-iii-requirements-specification)**
+
 - [3.1. User Stories](#31-user-stories)
 - [3.2. Impact Mapping](#32-impact-mapping)
-- [3.3. Product Backlog](#33-product-backlog)
+- [3.3 Product Backlog](#33-product-backlog)
 
-### [Capítulo IV: Product Design](#capítulo-iv-product-design)
+**[Capítulo IV: Product Design](#capítulo-iv-product-design)**
+
 - [4.1. Style Guidelines](#41-style-guidelines)
     - [4.1.1. General Style Guidelines](#411-general-style-guidelines)
     - [4.1.2. Web Style Guidelines](#412-web-style-guidelines)
@@ -171,7 +185,7 @@ Para la elaboración de este informe, primero utilizamos un documento de google 
     - [4.2.5. Navigation Systems](#425-navigation-systems)
 - [4.3. Landing Page UI Design](#43-landing-page-ui-design)
     - [4.3.1. Landing Page Wireframe](#431-landing-page-wireframe)
-    - [4.3.2. Landing Page Mock-up](#432-landing-page-mock-up)
+    - [4.3.2. Landing Page Mock-up.](#432-landing-page-mock-up)
 - [4.4. Web Applications UX/UI Design](#44-web-applications-uxui-design)
     - [4.4.1. Web Applications Wireframes](#441-web-applications-wireframes)
     - [4.4.2. Web Applications Wireflow Diagrams](#442-web-applications-wireflow-diagrams)
@@ -186,9 +200,10 @@ Para la elaboración de este informe, primero utilizamos un documento de google 
 - [4.7. Software Object-Oriented Design](#47-software-object-oriented-design)
     - [4.7.1. Class Diagrams](#471-class-diagrams)
 - [4.8. Database Design](#48-database-design)
-    - [4.8.1. Database Diagram](#481-database-diagram)
+    - [4.8.1. Database Diagrams](#481-database-diagrams)
 
-### [Capítulo V: Product Implementation, Validation & Deployment](#capítulo-v-product-implementation-validation--deployment)
+**[Capítulo V: Product Implementation, Validation & Deployment](#capítulo-v-product-implementation-validation--deployment)**
+
 - [5.1. Software Configuration Management](#51-software-configuration-management)
     - [5.1.1. Software Development Environment Configuration](#511-software-development-environment-configuration)
     - [5.1.2. Source Code Management](#512-source-code-management)
@@ -209,7 +224,7 @@ Para la elaboración de este informe, primero utilizamos un documento de google 
         - [5.2.2.2. Aspect Leaders and Collaborators](#5222-aspect-leaders-and-collaborators)
         - [5.2.2.3. Sprint Backlog 2](#5223-sprint-backlog-2)
         - [5.2.2.4. Development Evidence for Sprint Review](#5224-development-evidence-for-sprint-review)
-        - [5.2.2.5. Execution Evidence for Sprint Review](#5225-execution-evidence-for-sprint-review)
+        - [5.2.2.5. Execution Evidence for Sprint Review.](#5225-execution-evidence-for-sprint-review)
         - [5.2.2.6. Services Documentation Evidence for Sprint Review](#5226-services-documentation-evidence-for-sprint-review)
         - [5.2.2.7. Software Deployment Evidence for Sprint Review](#5227-software-deployment-evidence-for-sprint-review)
         - [5.2.2.8. Team Collaboration Insights during Sprint](#5228-team-collaboration-insights-during-sprint)
@@ -222,21 +237,32 @@ Para la elaboración de este informe, primero utilizamos un documento de google 
         - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
         - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
         - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+    - [5.2.4. Sprint 4](#524-sprint-4)
+        - [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-4)
+        - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+        - [5.2.4.3. Sprint Backlog 4](#5243-sprint-backlog-4)
+        - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+        - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
+        - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+        - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+        - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint)
 - [5.3. Validation Interviews](#53-validation-interviews)
     - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
     - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
     - [5.3.3. Evaluaciones según heurísticas](#533-evaluaciones-según-heurísticas)
 - [5.4. Video About-the-Product](#54-video-about-the-product)
-    
-### [Conclusion](#conclusiones)
 
-### [Video About-the-Team](#video-about-the-team)
+**[Conclusiones](#conclusiones)**
 
-### [Recomendacion](#recomendaciones)
+- [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+- [Video About-the-Team](#video-about-the-team)
 
-### [Bibliografía](#bibliografia)
+**[Bibliografía](#bibliografía)**
 
-### [Anexos](#anexo)
+**[Anexos](#anexos)**
+
+- [Anexo A. Videos de Exposiciones](#anexo-a-videos-de-exposiciones)
+- [Anexo B. Repositorios del proyecto](#anexo-b-repositorios-del-proyecto)
 
 <div style="page-break-before: always;"></div>
 
@@ -569,7 +595,7 @@ Debe mostrar la información importante de manera comprensible y responder rápi
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
-### 1.2.2.4. Lean UX Canvas.
+#### 1.2.2.4. Lean UX Canvas.
 
 | 1. Business Problem | 5. Solutions | 2. Business Outcomes |
 | :--- | :--- | :--- |
@@ -630,9 +656,9 @@ Comercios minoristas dirigidos a un público que busca una mayor especializació
 
 
 
-## Capítulo II: Requirements Elicitation & Analysis
+# Capítulo II: Requirements Elicitation & Analysis
 
-### 2.1. Competidores.
+## 2.1. Competidores.
 En esta sección se identifican y describen los principales competidores directos e indirectos que operan en el dominio del problema que PetStock aborda: la gestión de inventarios, control de ventas y digitalización de procesos para pequeñas tiendas y establecimientos del sector retail de mascotas. Las alternativas seleccionadas comparten con PetStock la propuesta de valor orientada a optimizar el funcionamiento de los comercios mediante herramientas digitales y plataformas en la nube.
 
 * **Nubox:** Empresa y plataforma de software en la nube enfocada en la gestión administrativa, contable y facturación electrónica para pequeñas y medianas empresas en Latinoamérica. Si bien su enfoque principal es el cumplimiento tributario y contable, compite en el mercado al ofrecer soluciones automatizadas que buscan digitalizar los procesos de los negocios minoristas.
@@ -671,9 +697,9 @@ A partir del análisis competitivo realizado frente a Nubox, Loyverse POS y Hold
 * **Estrategia de simplicidad de interfaz frente a la complejidad técnica:** Mientras los sistemas ERP integrales exigen curvas de aprendizaje complejas y personal técnico especializado, PetStock prioriza una experiencia de usuario sumamente intuitiva. La táctica consiste en diseñar una plataforma web responsive ágil, eliminando menús contables confusos y botones innecesarios, permitiendo que el administrador o cajero gestione las ventas y el inventario en pocos clics sin necesidad de conocimientos previos en computación.
 * **Estrategia de mitigación ante la resistencia al registro digital:** Ante la inercia de los tenderos tradicionales acostumbrados al uso de cuadernos y registros manuales, PetStock enfoca su propuesta en la prevención directa de pérdidas económicas por quiebres de stock. La táctica consiste en destacar visualmente en las alertas automáticas el dinero exacto que el comerciante deja de perder al reponer a tiempo sus productos más vendidos, convirtiendo la herramienta digital en un aliado indispensable para la rentabilidad diaria del establecimiento.
 
-### 2.2. Entrevistas. 
+## 2.2. Entrevistas. 
 
-#### 2.2.1. Diseño de entrevistas.
+### 2.2.1. Diseño de entrevistas.
 Las entrevistas constituyen la principal técnica de investigación cualitativa para la validación del problema y la propuesta de valor de PetStock. El objetivo es comprender en profundidad las necesidades, frustraciones, comportamientos actuales y expectativas de los dos segmentos de usuario identificados: los dueños o administradores de pequeñas tiendas de barrio (Sectores C/D) y los propietarios de boutiques especializadas en productos premium (Sectores A/B). 
 
 **Objetivos Generales del Proceso de Entrevistas**
@@ -715,7 +741,7 @@ Las entrevistas constituyen la principal técnica de investigación cualitativa 
   * ¿Qué tan importante considera contar con reportes analíticos de ventas por categoría para la toma de decisiones comerciales y reposición con proveedores?
   * ¿Estaría dispuesto a migrar la administración completa de su boutique a un modelo de software en la nube si este le garantiza optimizar su capital de trabajo?c
 
-## 2.2.2. Registro de entrevistas
+### 2.2.2. Registro de entrevistas
 
 **Segmento 1: Tiendas de alimentos y consumo frecuente para mascotas**
 
@@ -1065,7 +1091,7 @@ El Empathy Mapping nos ayuda a entender mas sobre la experiencia cognitica y emo
 </div>
 
 
-### 2.4. Big Picture Event Storming
+## 2.4. Big Picture Event Storming
 
 En esta sección se presenta el Big Picture Event Storming del proyecto PetStock, elaborado como una visión general del dominio comercial del retail minorista de mascotas en el Perú.Esta técnica permitió modelar el dominio de negocio rastreando de manera cronológica los eventos significativos que ocurren en las tiendas en el día a día, desde la configuración inicial del catálogo y el abastecimiento de mercadería, hasta el registro de ventas, el control de inventario y el balance de cierre diario.
 
@@ -1073,7 +1099,7 @@ En esta sección se presenta el Big Picture Event Storming del proyecto PetStock
   <img src="assets/big-picture-event-storming/bigpictureventstorming.jpg" alt=""/>
 </div>
 
-### 2.5. Ubiquitous Language
+## 2.5. Ubiquitous Language
 
 El siguiente glosario define los términos clave del dominio de gestión comercial de tiendas de mascotas. Su propósito es establecer un lenguaje común entre todos los integrantes del equipo y los stakeholders del proyecto, evitando ambigüedades en la comunicación durante el desarrollo de PetStock.
 
@@ -1406,15 +1432,15 @@ Para garantizar el posicionamiento en buscadores y una estructuración correcta 
 
 ### 4.2.4. Searching Systems
 
-### Landing Page
+#### Landing Page
 
 La Landing Page de PetStock no incorpora una búsqueda textual. La página comunica la propuesta de valor de la plataforma y dirige al visitante hacia el registro, por lo que su contenido se organizará mediante secciones y enlaces ancla. Incluir un buscador en esta etapa añadiría una acción innecesaria para un visitante que todavía está conociendo el producto.
 
-### Web Application
+#### Web Application
 
 La Web Application incorpora búsquedas dentro de los módulos donde el administrador necesita localizar información operativa. Cada búsqueda se mantiene dentro de su contexto para evitar resultados confusos. Por ejemplo, un término ingresado en Stock busca productos, mientras que el mismo término en Historial de compras busca clientes.
 
-### Búsqueda de productos con bajo stock
+#### Búsqueda de productos con bajo stock
 
 **Dónde:** módulo Stock.
 
@@ -1430,7 +1456,7 @@ La Web Application incorpora búsquedas dentro de los módulos donde el administ
 
 La búsqueda responde a la necesidad de los administradores de detectar productos faltantes sin revisar anaqueles, cuadernos o archivos de Excel. Para las tiendas de alta rotación, permite ubicar rápidamente alimentos y productos de venta frecuente. Para las boutiques especializadas, permite revisar artículos con menor movimiento que requieren atención.
 
-### Búsqueda de clientes e historial de compras
+#### Búsqueda de clientes e historial de compras
 
 **Dónde:** módulo Historial de compras.
 
@@ -1444,7 +1470,7 @@ La búsqueda responde a la necesidad de los administradores de detectar producto
 
 **Estado vacío:** "Todavía no se registran compras de clientes."
 
-### Selección de proveedor
+#### Selección de proveedor
 
 **Dónde:** pantalla Seleccionar proveedor, accesible desde una alerta de stock crítico.
 
@@ -1456,7 +1482,7 @@ La búsqueda responde a la necesidad de los administradores de detectar producto
 
 No se incorpora una búsqueda de proveedores en esta primera versión porque la pantalla presenta una lista breve y relacionada directamente con el producto crítico seleccionado. Si el número de proveedores registrados aumenta en futuras iteraciones, se podrá añadir una barra de búsqueda por nombre comercial o categoría de productos.
 
-### Filtros de reportes
+#### Filtros de reportes
 
 **Dónde:** módulo Reportes.
 
@@ -1466,7 +1492,7 @@ No se incorpora una búsqueda de proveedores en esta primera versión porque la 
 
 La vista prioriza información resumida para que el administrador identifique tendencias sin revisar manualmente cada venta. El listado de productos con menor movimiento responde especialmente a las necesidades del segmento de tiendas premium, que requiere detectar productos que permanecen demasiado tiempo en inventario.
 
-### Principios del sistema de búsqueda
+#### Principios del sistema de búsqueda
 
 **Búsqueda por contexto:** cada módulo busca únicamente la información relacionada con su función. Stock busca productos y el Historial de compras busca clientes.
 
@@ -1480,19 +1506,19 @@ La vista prioriza información resumida para que el administrador identifique te
 
 ### 4.2.5. Navigation Systems
 
-### Landing Page
+#### Landing Page
 
 La Landing Page utilizará navegación de una sola página mediante enlaces ancla. El encabezado permitirá desplazarse hacia las secciones principales de la página, como propuesta de valor, beneficios, funcionamiento de PetStock y registro. El logo llevará al inicio de la Landing Page y el call-to-action principal dirigirá al visitante a la pantalla de creación de cuenta.
 
 Esta estructura permite que un dueño o administrador conozca primero cómo PetStock puede ayudarle a controlar su tienda antes de iniciar el registro.
 
-### Web Application
+#### Web Application
 
 La Web Application está diseñada principalmente para dispositivos móviles. Por este motivo, la navegación debe permitir que el administrador llegue a las funciones frecuentes con pocos pasos, especialmente durante una venta o cuando necesita revisar una alerta de stock.
 
 El Dashboard funciona como pantalla principal después del inicio de sesión. Desde esta vista, el usuario revisa el estado general de su tienda y accede a acciones rápidas, como añadir un producto, registrar una venta o ver productos con bajo stock.
 
-### Navegación global
+#### Navegación global
 
 La navegación principal se ubicará en una barra inferior persistente con los siguientes accesos:
 
@@ -1506,7 +1532,7 @@ El módulo de Reportes se podrá acceder desde Dashboard mediante la tarjeta de 
 
 La opción activa se distinguirá mediante color, icono y etiqueta visible. En la versión final se utilizará el naranja de PetStock para resaltar la opción seleccionada y los botones de acción principales.
 
-### Navegación desde Dashboard
+#### Navegación desde Dashboard
 
 El Dashboard presenta un resumen del negocio y funciona como punto de acceso a las tareas operativas:
 
@@ -1518,7 +1544,7 @@ El Dashboard presenta un resumen del negocio y funciona como punto de acceso a l
 
 Las acciones rápidas reducen pasos para actividades que forman parte de la rutina diaria de una tienda de mascotas.
 
-### Navegación jerárquica
+#### Navegación jerárquica
 
 Las pantallas secundarias incluyen una flecha de retorno en la parte superior izquierda. Esta acción devuelve al usuario a la vista anterior sin perder el contexto de la tarea.
 
@@ -1528,7 +1554,7 @@ El flujo de reposición mantiene una secuencia directa:
 
 En este recorrido, el administrador puede revisar el producto crítico, elegir un proveedor relacionado y generar el contacto de reposición. La pantalla muestra el producto y la cantidad sugerida para evitar que el usuario pierda el contexto durante la selección.
 
-### Navegación de perfil
+#### Navegación de perfil
 
 El módulo Mi perfil reúne acciones de cuenta y configuración:
 
@@ -1541,7 +1567,7 @@ El módulo Mi perfil reúne acciones de cuenta y configuración:
 
 La pantalla Editar perfil permite modificar nombres, apellidos, correo electrónico, contraseña y fotografía. Al guardar cambios, el sistema confirma la actualización; al cancelar, el usuario vuelve a Mi perfil sin aplicar modificaciones.
 
-### Criterios de navegación
+#### Criterios de navegación
 
 **Punto de inicio claro:** después de iniciar sesión o registrarse, el sistema lleva al Dashboard. Desde esta vista, el administrador identifica el estado de su negocio y las tareas pendientes.
 
@@ -1919,11 +1945,11 @@ A continuación, se presenta el diagrama completo de la base de datos con las 19
 
 ![Database Diagram](assets/Database-Diagrams/petstock-database-part-1.png)
 
-## Capítulo V: Product Implementation, Validation & Deployment
+# Capítulo V: Product Implementation, Validation & Deployment
 
-### 5.1. Software Configuration Management
+## 5.1. Software Configuration Management
 
-#### 5.1.1. Software Development Environment Configuration
+### 5.1.1. Software Development Environment Configuration
 Con el objetivo de garantizar un desarrollo fluido, estandarizado y consistente entre todos los miembros del equipo, se ha definido el siguiente entorno de desarrollo para el ecosistema PetStock:
 
 | Actividad | Producto | Propósito / Uso |
@@ -1938,7 +1964,7 @@ Con el objetivo de garantizar un desarrollo fluido, estandarizado y consistente 
 | **Version Control** | GitHub | Alojamiento de repositorios y gestión de versiones aplicando GitFlow y Conventional Commits. |
 | **Documentation** | Markdown | Documentación técnica del reporte del proyecto. |
 
-#### 5.1.2. Source Code Management
+### 5.1.2. Source Code Management
 El código fuente del proyecto se gestionará utilizando **Git** como sistema de control de versiones y **GitHub** como plataforma de alojamiento, bajo una organización colaborativa. Se adoptará un enfoque estructurado que favorezca la modularidad y el despliegue continuo mediante repositorios y ramas organizadas.
 
 **Estrategia de Ramas (GitFlow)**
@@ -2749,7 +2775,7 @@ Vista del perfil del usuario, con los datos obtenidos del endpoint real de perfi
 ##### Video de navegación  
 https://upcedupe-my.sharepoint.com/:v:/g/personal/u202118152_upc_edu_pe/IQCyIjinjzhLT5bW7iKh0T3vAQuN9ifpNqgi3doZvYRL8OU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7K85tB
 
-#### 5.3.3.6. Services Documentation Evidence for Sprint Review
+#### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
 Durante el Sprint 3 se implementaron y documentaron los servicios Web de PetStock mediante una Web API REST desarrollada con ASP.NET Core y Entity Framework Core sobre MySQL. El backend fue organizado mediante bounded contexts, separando las responsabilidades de IAM, Profiles, Catalog, Inventory, Sales, Customers, Cash Shifts, Purchasing y Analytics.
 
@@ -2758,7 +2784,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 ![alt text](assets/sprint-3/execution/evidence/image.png)
 
 
-### IAM
+##### IAM
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2769,7 +2795,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/sessions` | `POST` | `POST /api/v1/sessions` | Body JSON con `email`, `password` | Inicia sesión validando las credenciales del usuario | `{"id": 1, "userId": 1, "token": "sample-token", "expiresAt": "2026-11-13T15:00:00+00:00"}` |
 | `/api/v1/sessions/{id}` | `GET` | `GET /api/v1/sessions/1` | `id` (path, requerido) | Retorna una sesión específica | `{"id": 1, "userId": 1, "token": "sample-token", "expiresAt": "2026-11-13T15:00:00+00:00"}` |
 
-### Profiles
+##### Profiles
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2778,7 +2804,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/preferences/{id}` | `GET` | `GET /api/v1/preferences/1` | `id` (path, requerido) | Retorna las preferencias de un usuario | `{"id": 1, "userId": 1, "notificationsEnabled": true, "darkMode": false, "language": "es"}` |
 | `/api/v1/preferences/{id}` | `PUT` | `PUT /api/v1/preferences/1` | `id` (path, requerido). Body: `notificationsEnabled`, `darkMode`, `language` | Actualiza las preferencias existentes | `{"id": 1, "userId": 1, "notificationsEnabled": false, "darkMode": true, "language": "en"}` |
 
-### Catalog — Categories
+##### Catalog — Categories
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2786,7 +2812,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/categories` | `GET` | `GET /api/v1/categories` | — | Retorna todas las categorías | `[{"id": 1, "name": "Alimentos", "description": "Alimentos para mascotas"}]` |
 | `/api/v1/categories/{id}` | `GET` | `GET /api/v1/categories/1` | `id` (path, requerido) | Retorna una categoría específica | `{"id": 1, "name": "Alimentos", "description": "Alimentos para mascotas"}` |
 
-### Catalog — Products
+##### Catalog — Products
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2794,7 +2820,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/products` | `GET` | `GET /api/v1/products` | — | Retorna todos los productos registrados | `[{"id": 1, "name": "RicoCat Salmón 10kg", "description": "Alimento completo para gatos adultos", "price": 95, "categoryId": 2, "supplierId": 1, "active": true}]` |
 | `/api/v1/products/{id}` | `GET` | `GET /api/v1/products/1` | `id` (path, requerido) | Retorna un producto específico | `{"id": 1, "name": "RicoCat Salmón 10kg", "description": "Alimento completo para gatos adultos", "price": 95, "categoryId": 2, "supplierId": 1, "active": true}` |
 
-### Catalog — Suppliers
+##### Catalog — Suppliers
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2802,7 +2828,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/suppliers` | `GET` | `GET /api/v1/suppliers` | — | Retorna todos los proveedores | `[{"id": 1, "companyName": "PetFood Supplier SAC", "contactName": "Carlos Perez", "phone": "999888777", "email": "contacto@petfood.pe"}]` |
 | `/api/v1/suppliers/{id}` | `GET` | `GET /api/v1/suppliers/1` | `id` (path, requerido) | Retorna un proveedor específico | `{"id": 1, "companyName": "PetFood Supplier SAC", "contactName": "Carlos Perez", "phone": "999888777", "email": "contacto@petfood.pe"}` |
 
-### Inventory — Inventories
+##### Inventory — Inventories
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2811,7 +2837,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/inventories/{id}` | `GET` | `GET /api/v1/inventories/1` | `id` (path, requerido) | Retorna un inventario específico | `{"id": 1, "productId": 1, "currentStock": 50, "minimumStock": 10, "lastUpdated": "2026-11-13T15:00:00+00:00"}` |
 | `/api/v1/inventories/{id}` | `PUT` | `PUT /api/v1/inventories/1` | `id` (path, requerido). Body: `currentStock`, `minimumStock` | Actualiza el stock y el stock mínimo | `{"id": 1, "productId": 1, "currentStock": 45, "minimumStock": 10, "lastUpdated": "2026-11-13T15:00:00+00:00"}` |
 
-### Inventory — Stock Alerts
+##### Inventory — Stock Alerts
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2819,7 +2845,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/stock-alerts` | `GET` | `GET /api/v1/stock-alerts` | — | Retorna las alertas de stock | `[{"id": 1, "productId": 1, "level": "Low", "active": true, "createdAt": "2026-11-13T15:00:00+00:00"}]` |
 | `/api/v1/stock-alerts/{id}` | `GET` | `GET /api/v1/stock-alerts/1` | `id` (path, requerido) | Retorna una alerta específica | `{"id": 1, "productId": 1, "level": "Low", "active": true, "createdAt": "2026-11-13T15:00:00+00:00"}` |
 
-### Sales
+##### Sales
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2828,7 +2854,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/sales/{id}` | `GET` | `GET /api/v1/sales/1` | `id` (path, requerido) | Retorna una venta específica | `{"id": 1, "userId": 2, "customerId": 1, "paymentMethod": "yape", "total": 225, "date": "2026-11-13", "items": [{"productId": 103, "quantity": 5, "unitPrice": 45}]}` |
 | `/api/v1/sales/{id}` | `DELETE` | `DELETE /api/v1/sales/1` | `id` (path, requerido) | Elimina una venta existente | `204 No Content` |
 
-### Sales — Payments
+##### Sales — Payments
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2836,7 +2862,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/payments` | `GET` | `GET /api/v1/payments` | — | Retorna todos los pagos registrados | `[{"id": 1, "saleId": 1, "amount": 225, "paymentMethod": "yape", "paidAt": "2026-11-13T15:00:00+00:00"}]` |
 | `/api/v1/payments/{id}` | `GET` | `GET /api/v1/payments/1` | `id` (path, requerido) | Retorna un pago específico | `{"id": 1, "saleId": 1, "amount": 225, "paymentMethod": "yape", "paidAt": "2026-11-13T15:00:00+00:00"}` |
 
-### Customers
+##### Customers
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2844,7 +2870,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/customers` | `GET` | `GET /api/v1/customers` | — | Retorna todos los clientes registrados | `[{"id": 1, "name": "Ana Torres", "email": "ana.torres@example.com", "phone": "999888777", "address": "Lima, Peru"}]` |
 | `/api/v1/customers/{id}` | `GET` | `GET /api/v1/customers/1` | `id` (path, requerido) | Retorna un cliente específico | `{"id": 1, "name": "Ana Torres", "email": "ana.torres@example.com", "phone": "999888777", "address": "Lima, Peru"}` |
 
-### Customers — Purchase History Entries
+##### Customers — Purchase History Entries
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2852,7 +2878,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/purchase-history-entries` | `GET` | `GET /api/v1/purchase-history-entries` | — | Retorna todas las entradas del historial | `[{"id": 1, "customerId": 1, "saleId": 1, "total": 225, "purchasedAt": "2026-11-13T15:00:00+00:00"}]` |
 | `/api/v1/purchase-history-entries/{id}` | `GET` | `GET /api/v1/purchase-history-entries/1` | `id` (path, requerido) | Retorna una entrada específica del historial | `{"id": 1, "customerId": 1, "saleId": 1, "total": 225, "purchasedAt": "2026-11-13T15:00:00+00:00"}` |
 
-### Cash Shifts
+##### Cash Shifts
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2861,7 +2887,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/cash-shifts/{id}` | `GET` | `GET /api/v1/cash-shifts/1` | `id` (path, requerido) | Retorna una caja específica | `{"id": 1, "userId": 1, "openingAmount": 500, "closingAmount": 0, "status": "Open", "openedAt": "2026-11-13T15:00:00+00:00", "closedAt": null}` |
 | `/api/v1/cash-shifts/{id}` | `PUT` | `PUT /api/v1/cash-shifts/1` | `id` (path, requerido). Body: `closingAmount` | Cierra una caja existente | `{"id": 1, "userId": 1, "openingAmount": 500, "closingAmount": 725, "status": "Closed", "openedAt": "2026-11-13T15:00:00+00:00", "closedAt": "2026-11-13T20:00:00+00:00"}` |
 
-### Cash Reconciliations
+##### Cash Reconciliations
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2869,7 +2895,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/cash-reconciliations` | `GET` | `GET /api/v1/cash-reconciliations` | — | Retorna todas las conciliaciones | `[{"id": 1, "cashShiftId": 1, "expectedAmount": 725, "actualAmount": 720, "difference": -5}]` |
 | `/api/v1/cash-reconciliations/{id}` | `GET` | `GET /api/v1/cash-reconciliations/1` | `id` (path, requerido) | Retorna una conciliación específica | `{"id": 1, "cashShiftId": 1, "expectedAmount": 725, "actualAmount": 720, "difference": -5}` |
 
-### Purchasing — Purchases
+##### Purchasing — Purchases
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2878,7 +2904,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/purchases/{id}` | `GET` | `GET /api/v1/purchases/2` | `id` (path, requerido) | Retorna una orden de compra específica | `{"id": 2, "supplierId": 1, "productId": 1, "quantity": 10, "unitCost": 45.50, "total": 455.00, "status": "Pending", "date": "2026-11-11T01:24:56.2836316+00:00"}` |
 | `/api/v1/purchases/{id}` | `DELETE` | `DELETE /api/v1/purchases/2` | `id` (path, requerido) | Elimina una orden de compra | `204 No Content` |
 
-### Purchasing — Goods Receipts
+##### Purchasing — Goods Receipts
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2886,7 +2912,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/goods-receipts` | `GET` | `GET /api/v1/goods-receipts` | — | Retorna todas las recepciones registradas | `[{"id": 1, "purchaseId": 2, "notes": "Productos recibidos correctamente", "receivedAt": "2026-11-13T15:00:00+00:00"}]` |
 | `/api/v1/goods-receipts/{id}` | `GET` | `GET /api/v1/goods-receipts/1` | `id` (path, requerido) | Retorna una recepción específica | `{"id": 1, "purchaseId": 2, "notes": "Productos recibidos correctamente", "receivedAt": "2026-11-13T15:00:00+00:00"}` |
 
-### Analytics
+##### Analytics
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2895,73 +2921,73 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/reports/{id}` | `GET` | `GET /api/v1/reports/1` | `id` (path, requerido) | Retorna un reporte específico | `{"id": 1, "userId": 1, "reportType": "Weekly Sales", "fileFormat": "PDF", "generatedAt": "2026-11-13T15:00:00+00:00"}` |
 
 
-## Evidencia de interaccion
+##### Evidencia de interaccion
 
 Para la evidencia , usamos el backend de forma local y hacemos HTTP Request en PetStock.API.http
 
-### 1. Registro de usuario
+###### 1. Registro de usuario
 Se verificó el registro de usuarios mediante `POST /api/v1/users`.La solicitud fue procesada correctamente y el backend devolvió una respuesta `201 Created` junto con el identificador generado para el nuevo usuario.
 
 ![alt text](assets/sprint-3/execution/evidence/Evidencia1.png)
 
-### 2. Consulta de usuarios
+###### 2. Consulta de usuarios
 Se verificó la recuperación de los usuarios mediante `GET /api/v1/users`, obteniendo una respuesta `200 OK` con la colección de usuarios registrados.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia2.png)
 
-### 3. Registro de producto
+###### 3. Registro de producto
 Se verificó la creación de productos mediante `POST /api/v1/products`. El servicio recibe la información del producto y sus relaciones con categoría y proveedor, retornando el recurso creado mediante una respuesta `201 Created`.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia3.png)
 
-### 4. Consulta de inventario
+###### 4. Consulta de inventario
 Se verificó la consulta del inventario mediante `GET /api/v1/inventories`, obteniendo una respuesta `200 OK` con los productos y sus cantidades de stock registradas.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia4.png)
 
-### 5. Registro de venta
+###### 5. Registro de venta
 Se verificó el registro de una venta mediante `POST /api/v1/sales`. La solicitud contiene el usuario responsable, el cliente cuando corresponde, el método de pago y los productos incluidos en la venta.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia5.png)
 
-### 6. Registro de cliente
+###### 6. Registro de cliente
 Se verificó el registro de clientes mediante `POST /api/v1/customers`, obteniendo una respuesta `201 Created` con el recurso generado.
 
 ![alt text](<assets/sprint-3/execution/evidence/evidencia 6.png>)
 
-### 7. Registro de compra
+###### 7. Registro de compra
 Se verificó el registro de órdenes de compra mediante `POST /api/v1/purchases`. La solicitud incluye el proveedor, producto, cantidad y costo unitario. El servicio calcula el total y devuelve información adicional como el estado y la fecha de la compra.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia7.png)
 
-### 8. Registro de recepción de productos
+###### 8. Registro de recepción de productos
 Se verificó la recepción de una orden de compra mediante `POST /api/v1/goods-receipts`. La solicitud utiliza el identificador de una compra existente y permite agregar observaciones opcionales.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia8.png)
 
-### 9. Generación de reporte
+###### 9. Generación de reporte
 Se verificó la generación de reportes mediante `POST /api/v1/reports`. La solicitud incluye el usuario responsable, el tipo de reporte y el formato del archivo.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia9.png)
 
-### 10. Consulta de reportes
+###### 10. Consulta de reportes
 Se verificó la recuperación de los reportes registrados mediante `GET /api/v1/reports`, obteniendo una respuesta `200 OK`.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia10.png)
 
-### 11. Validación de datos
+###### 11. Validación de datos
 Además de las operaciones exitosas, se realizaron pruebas con datos inválidos para comprobar las validaciones implementadas en los servicios.  
 En estas pruebas, el backend devuelve una respuesta `400 Bad Request` cuando los datos enviados no cumplen con las reglas de validación establecidas.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia11.png)
 
-### 12. Recurso inexistente
+###### 12. Recurso inexistente
 También se verificó el comportamiento del backend cuando se solicita un recurso que no existe.  
 En este escenario, el servicio devuelve una respuesta `404 Not Found`, indicando que el recurso solicitado no pudo ser encontrado.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia12.png)
 
-## Repositorio de Web Services
+##### Repositorio de Web Services
 El código fuente de los Web Services se encuentra disponible en el siguiente repositorio:
 
 - **Repositorio Backend:** [https://github.com/1ASI0730-2620-8074-PetStock/Backend](https://github.com/1ASI0730-2620-8074-PetStock/Backend)
@@ -2971,7 +2997,7 @@ El repositorio contiene la implementación de los bounded contexts, controladore
 
 ---
 
-## Commits relacionados con los Web Services
+##### Commits relacionados con los Web Services
 Los principales commits relacionados con la implementación, configuración y pruebas de los servicios Web durante el Sprint se encuentran organizados por bounded context.
 
 | Bounded Context | Commit | Mensaje |
@@ -3077,6 +3103,42 @@ A continuación, se presentan las analíticas de contribución de los repositori
 
 ![Frontend pull requests](assets/sprint-3/frontend-pull-requests.png)
 
+### 5.2.4. Sprint 4
+
+<!-- Pendiente (Mariel): introducción del Sprint 4 -->
+
+#### 5.2.4.1. Sprint Planning 4
+
+<!-- Pendiente (Mariel) -->
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+<!-- Pendiente (Mariel) -->
+
+#### 5.2.4.3. Sprint Backlog 4
+
+<!-- Pendiente (Mariel) -->
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+<!-- Pendiente (Pierre) -->
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+<!-- Pendiente (Arturo) -->
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+<!-- Pendiente (Pierre) -->
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+<!-- Pendiente (Stanley) -->
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+<!-- Pendiente (Mariel) -->
+
 ## 5.3. Validation Interviews
 
 A continuación, se presenta la estructura e instrumental de validación utilizado para evaluar la propuesta de valor y las funcionalidades clave de la primera versión desplegada de PetStock. Mediante entrevistas de validación interactivas y pruebas de usabilidad guiadas, se busca recoger retroalimentación directa de los usuarios finales sobre la claridad de la Landing Page, la navegación en la Web Application integrada con el backend RESTful y la efectividad con la que el sistema resuelve las necesidades operativas.
@@ -3160,17 +3222,10 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
 
 **Entrevista N° 1**
 
-<!-- Registro de Aracelli Peña.
-     El integrante responsable debe agregar aquí su tabla
-     de validación, captura, enlace y resumen. -->
-
-
-**Entrevista N° 2**
-
 <table>
   <tr>
     <td colspan="2" align="center">
-      <img src="assets/Images-videovalidacion/VideoValidacion2.jpeg" alt="Entrevista de validación 2 - Mateo Escudero" width="588">
+      <img src="assets/Images-videovalidacion/VideoValidacion2.jpeg" alt="Entrevista de validación 1 - Mateo Escudero" width="588">
     </td>
   </tr>
   <tr>
@@ -3197,7 +3252,7 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
     <td><b>Enlace</b></td>
     <td>
       <a href="https://drive.google.com/file/d/10AkUzpRR6KSoCKg3zXPRFx3SjsxH0YxS/view?usp=sharing">
-        Entrevista de validación 2 - Segmento 1
+        Entrevista de validación 1 - Segmento 1
       </a>
     </td>
   </tr>
@@ -3212,12 +3267,12 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
 </table>
 
 
-**Entrevista N° 3**
+**Entrevista N° 2**
 
 <table>
   <tr>
     <td colspan="2" align="center">
-      <img src="assets/Images-videovalidacion/VideoValidacion3.png" alt="Entrevista de validación 6 - Lia" width="588">
+      <img src="assets/Images-videovalidacion/VideoValidacion3.png" alt="Entrevista de validación 2 - Danitza Curi" width="588">
     </td>
   </tr>
   <tr>
@@ -3244,7 +3299,7 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
     <td><b>Enlace</b></td>
     <td>
       <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202320973_upc_edu_pe/IQAC-3YTCCX0RqIQ7jVVgkSuAWfaEb7fC0i1Z06J4E9tm7g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=QSaXYH">
-        Entrevista de validación 3 - Segmento 1
+        Entrevista de validación 2 - Segmento 1
       </a>
     </td>
   </tr>
@@ -3259,12 +3314,12 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
 
 **Segmento objetivo 2: Tiendas especializadas en productos premium y de cuidado**
 
-**Entrevista N° 4**
+**Entrevista N° 3**
 
 <table>
   <tr>
     <td colspan="2" align="center">
-      <img width="588" height="167" alt="Entrevista de validación 4 - Gabriela Díaz" src="https://github.com/user-attachments/assets/593696a2-5d4d-42e4-b408-2efa65ed8da0">
+      <img width="588" height="167" alt="Entrevista de validación 3 - Gabriela Díaz" src="https://github.com/user-attachments/assets/593696a2-5d4d-42e4-b408-2efa65ed8da0">
     </td>
   </tr>
   <tr>
@@ -3291,7 +3346,7 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
     <td><b>Enlace</b></td>
     <td>
       <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202118152_upc_edu_pe/IQCfa1cXQMayRZlma0rwut3jATu8DmIyxMsKDz_Nyl3Dnzk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJycmFsQXBwUGxhdGZvcm0iOiJXZWIifX0&e=t8yB6o">
-        Entrevista de validación 4 - Segmento 2
+        Entrevista de validación 3 - Segmento 2
       </a>
     </td>
   </tr>
@@ -3304,12 +3359,12 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
 </table>
 
 
-**Entrevista N° 5**
+**Entrevista N° 4**
 
 <table>
   <tr>
     <td colspan="2" align="center">
-      <img src="assets/Images-videovalidacion/VideoValidacion5.jpeg" alt="Entrevista de validación 5 - Leonardo Castilla" width="588">
+      <img src="assets/Images-videovalidacion/VideoValidacion5.jpeg" alt="Entrevista de validación 4 - Leonardo Castilla" width="588">
     </td>
   </tr>
   <tr>
@@ -3336,7 +3391,7 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
     <td><b>Enlace</b></td>
     <td>
       <a href="https://drive.google.com/file/d/1XLwf_I1YUTB4Md4tIbfMFWL8gftB7ifT/view?usp=sharing">
-        Entrevista de validación 5 - Segmento 2
+        Entrevista de validación 4 - Segmento 2
       </a>
     </td>
   </tr>
@@ -3351,12 +3406,12 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
 </table>
 
 
-**Entrevista N° 6**
+**Entrevista N° 5**
 
 <table>
   <tr>
     <td colspan="2" align="center">
-      <img src="assets/interview-records/entrevista-lia.png" alt="Entrevista de validación 6 - Lia" width="588">
+      <img src="assets/interview-records/entrevista-lia.png" alt="Entrevista de validación 5 - Lia" width="588">
     </td>
   </tr>
   <tr>
@@ -3383,7 +3438,7 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
     <td><b>Enlace</b></td>
     <td>
       <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQDsVfp8SlT4Rb_v99ws7N-oAUZGLQKXY0asa6o5Pd_8zH0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=grwZKz">
-        Entrevista de validación 6 - Segmento 2
+        Entrevista de validación 5 - Segmento 2
       </a>
     </td>
   </tr>
@@ -3400,8 +3455,7 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
 
 ### 5.3.3. Evaluaciones según heurísticas
 
-# 5.3.3. Evaluaciones según heurísticas
-## UX Heuristics & Principles Evaluation
+#### UX Heuristics & Principles Evaluation
 
 * **Carrera:** Ingeniería de Software
 * **Curso:** Aplicaciones Web
@@ -3413,7 +3467,7 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
 
 ---
 
-### Tareas evaluadas
+##### Tareas evaluadas
 La evaluación heurística se realizó sobre los principales flujos de la Web Application de PetStock, considerando las tareas utilizadas durante las entrevistas de validación:
 
 * Registro e inicio de sesión.
@@ -3425,7 +3479,7 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 * Generación y descarga de reportes.
 
 
-### Escala de severidad
+##### Escala de severidad
 
 | Nivel | Descripción |
 | :---: | :--- |
@@ -3436,7 +3490,7 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 
 
 
-### Tabla resumen de problemas encontrados
+##### Tabla resumen de problemas encontrados
 
 | # | Problema | Severidad | Heurística / Principio violado |
 | :---: | :--- | :---: | :--- |
@@ -3450,9 +3504,9 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 
 ---
 
-### Detalle de los problemas encontrados
+##### Detalle de los problemas encontrados
 
-#### Problema #1: Falta de campo para la marca del producto
+###### Problema #1: Falta de campo para la marca del producto
 * **Severidad:** 3
 * **Heurística violada:** *Usability: Match between system and the real world — Relación entre el sistema y el mundo real.*
 * **Problema:** Durante la entrevista de validación con Gabriela Díaz, se identificó que el registro de productos solamente permite especificar información como nombre y categoría, pero no incluye un campo específico para registrar la marca. Este aspecto es importante para las tiendas especializadas en productos premium, ya que la marca puede ser un atributo relevante para diferenciar productos y facilitar su gestión dentro del catálogo. La entrevistada indicó que para productos premium la marca es un dato clave. Esto evidencia una diferencia entre la información que el sistema permite registrar y la información que forma parte del modelo mental de este tipo de usuario.
@@ -3462,7 +3516,7 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 
 
 
-#### Problema #2: No se puede identificar un producto como edición limitada
+###### Problema #2: No se puede identificar un producto como edición limitada
 * **Severidad:** 2
 * **Heurística violada:** *Usability: Match between system and the real world — Relación entre el sistema y el mundo real.*
 * **Problema:** Durante la entrevista de validación, Gabriela Díaz también indicó que sería útil poder identificar determinados productos como edición limitada, debido a que esta característica influye en la forma en que se ofrecen a los clientes. Actualmente el sistema no proporciona un atributo específico para representar esta característica del producto, lo que limita la capacidad del sistema para representar completamente las particularidades de una tienda especializada.
@@ -3472,7 +3526,7 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 
 ---
 
-#### Problema #3: Las alertas de stock podrían comunicar mejor la acción requerida
+###### Problema #3: Las alertas de stock podrían comunicar mejor la acción requerida
 * **Severidad:** 2
 * **Heurística violada:** *Usability: Visibility of system status — Visibilidad del estado del sistema.*
 * **Problema:** El módulo de inventario muestra productos con bajo stock y proporciona información como el stock actual y una acción de reposición. Aunque el sistema comunica correctamente que existe una situación de stock bajo, la información podría complementarse con una explicación más clara de la condición que originó la alerta, por ejemplo indicando explícitamente el stock mínimo configurado. En una tienda con múltiples productos, mostrar solamente el stock actual puede obligar al usuario a interpretar si realmente necesita reponer el producto.
@@ -3487,7 +3541,7 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 
 ---
 
-#### Problema #4: El flujo de compras depende de proveedores previamente registrados
+###### Problema #4: El flujo de compras depende de proveedores previamente registrados
 * **Severidad:** 2
 * **Heurística violada:** *Usability: User control and freedom — Libertad y control por parte del usuario.*
 * **Problema:** En el formulario de registro de compras, el usuario debe seleccionar un proveedor existente desde un campo desplegable. Cuando el proveedor todavía no está registrado, el usuario no dispone desde esta pantalla de una acción directa para incorporarlo y continuar con la compra. Esto puede generar una interrupción del flujo, especialmente cuando el usuario está intentando registrar una compra de un proveedor nuevo.
@@ -3498,7 +3552,7 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 
 ---
 
-#### Problema #5: No existen alertas para fechas de vencimiento
+###### Problema #5: No existen alertas para fechas de vencimiento
 * **Severidad:** 2
 * **Heurística violada:** *Usability: Visibility of system status — Visibilidad del estado del sistema.*
 * **Problema:** Se identificó como mejora futura la incorporación de alertas relacionadas con fechas de vencimiento para productos delicados, como snacks o suplementos naturales. Actualmente PetStock permite controlar el stock, pero no comunica este tipo de condición temporal del producto. Para una boutique especializada, esta información podría ser relevante para tomar decisiones sobre reposición, promoción o retiro de determinados productos.
@@ -3510,7 +3564,7 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 ![alt text](assets/heuristicas/image-4.png)
 
 
-#### Problema #6: Información limitada para diferenciar productos especializados
+###### Problema #6: Información limitada para diferenciar productos especializados
 * **Severidad:** 2
 * **Heurística violada:** *Information Architecture: Is it findable?*
 * **Problema:** La estructura actual del catálogo se basa principalmente en información general del producto, como nombre y categoría. Para tiendas especializadas, algunos atributos adicionales —como marca, edición limitada o características específicas— pueden ser relevantes para encontrar y diferenciar rápidamente un producto. Esta situación fue identificada durante la validación con Gabriela, quien señaló la importancia de la marca para productos premium.
@@ -3526,7 +3580,7 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 ![alt text](assets/heuristicas/image-5.png)
 ---
 
-#### Problema #7: Falta de orientación contextual en algunos formularios
+###### Problema #7: Falta de orientación contextual en algunos formularios
 * **Severidad:** 2
 * **Heurística violada:** *Usability: Help and documentation — Ayuda y documentación.*
 * **Problema:** Los formularios utilizan etiquetas para identificar los campos, pero algunos usuarios nuevos podrían necesitar información adicional sobre qué datos deben ingresar o qué formato se espera. Este tipo de orientación es especialmente importante en operaciones como el registro de productos, compras y configuración de inventario, donde existen diferentes tipos de datos. La heurística de ayuda y documentación recomienda que la asistencia necesaria sea fácil de localizar y esté enfocada en la tarea que el usuario está realizando.
@@ -3540,7 +3594,7 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 
 ---
 
-### Conclusiones de la evaluación
+##### Conclusiones de la evaluación
 
 La evaluación heurística permitió identificar oportunidades de mejora principalmente relacionadas con la adaptación de PetStock a las necesidades específicas de las tiendas especializadas.
 
@@ -3557,12 +3611,30 @@ En general, PetStock presenta una estructura que permite realizar los principale
 </p>
   <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQAIWzXKkI2SQ67QW7etgeX6Aaj8xtMGIOUzF5YW8Nvvtz4?e=W2cV8y&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Video About-the-Product</a>
 
+
+<div style="page-break-before: always;"></div>
+
 # Conclusiones
+
+## Conclusiones y recomendaciones
+
+### Conclusiones
+
+<!-- Pendiente (Tony): reescribir contrastando problem statement, assumptions e hypothesis statements con los resultados de la validación -->
 
 - El proyecto PetStock responde de forma efectiva a las brechas digitales y operativas de las MYPEs y tiendas boutique del sector de mascotas en el Perú. A través de un enfoque centrado en el usuario, la plataforma resuelve problemas críticos como el desabastecimiento, la falta de control de lotes y las ineficiencias de la gestión manual mediante una arquitectura ágil, accesible y optimizada para dispositivos móviles. La definición del diseño —sustentada en principios de usabilidad, patrones de escaneo visual y accesos directos desde el Dashboard— garantiza rutas cortas para tareas cotidianas como ventas, consulta de stock y reposición directa con proveedores. Además, la planificación por Sprints y la estructuración del repositorio bajo estándares de control de versiones aseguran una base técnica escalable, colaborativa y lista para la puesta en producción.
 - El desarrollo del Frontend para el sistema PetStock logró consolidar un ecosistema visual integral, moderno e intuitivo, orientado a optimizar la gestión operativa de tiendas de mascotas. A través de la maquetación y dinamización de sus pantallas principales, se construyó un flujo de usuario homogéneo y fluido que abarca todo el ciclo de negocio
 
-# Video About-the-Team
+### Recomendaciones
+
+<!-- Pendiente (Tony): recomendaciones sobre los siguientes pasos del roadmap -->
+
+- Se recomienda mantener una constante recolección de feedback directo de los administradores y personal de las tiendas de mascotas durante sus primeras semanas de uso. Esto permitirá realizar ajustes rápidos en la interfaz, simplificar aún más los pasos del Dashboard y garantizar que la plataforma se adapte perfectamente al ritmo de trabajo diario de las MYPEs.
+- Se recomienda continuar con la evolución del sistema PetStock implementando un plan de pruebas de integración continua (CI/CD) para garantizar la estabilidad de las comunicaciones entre las pantallas del Frontend y la API del Backend. Asimismo, se aconseja optimizar el módulo de almacenamiento de imágenes e inventarios mediante servicios en la nube (como AWS S3 o Cloudinary) para acelerar la carga de los catálogos de productos y reportes, escalando la infraestructura hacia una PWA (Progressive Web App) que permita al personal operar el sistema de ventas desde dispositivos móviles en el punto de venta.
+
+## Video About-the-Team
+
+<!-- Pendiente (Tony): resumen, pauta de secciones con timing hh:mm:ss, URL de Microsoft Stream y URL de YouTube -->
 
 <p align="center">
   <img src="assets/sprint-3/video-the-team.PNG" alt="Video About-the-Team" width="600"/>
@@ -3570,23 +3642,34 @@ En general, PetStock presenta una estructura que permite realizar los principale
 </p>
   <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQB6QKRWKCnKRZr502EL98cbAfdCWmvOct7FX3OEsbp0NmU?e=Ktq1Is&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Video About-the-Team</a>
 
-# Recomendaciones
+<div style="page-break-before: always;"></div>
 
-- Se recomienda mantener una constante recolección de feedback directo de los administradores y personal de las tiendas de mascotas durante sus primeras semanas de uso. Esto permitirá realizar ajustes rápidos en la interfaz, simplificar aún más los pasos del Dashboard y garantizar que la plataforma se adapte perfectamente al ritmo de trabajo diario de las MYPEs.
-- Se recomienda continuar con la evolución del sistema PetStock implementando un plan de pruebas de integración continua (CI/CD) para garantizar la estabilidad de las comunicaciones entre las pantallas del Frontend y la API del Backend. Asimismo, se aconseja optimizar el módulo de almacenamiento de imágenes e inventarios mediante servicios en la nube (como AWS S3 o Cloudinary) para acelerar la carga de los catálogos de productos y reportes, escalando la infraestructura hacia una PWA (Progressive Web App) que permita al personal operar el sistema de ventas desde dispositivos móviles en el punto de venta.
+# Bibliografía
 
-# Bibliografia
+<!-- Pendiente (Tony): completar referencias en formato APA -->
 
 Instituto Nacional de Estadística e Informática. (2025, 2 de julio). *INEI incluirá la tenencia de mascotas en hogares en sus mediciones a partir de julio*. Gobierno del Perú. https://www.gob.pe/institucion/inei/noticias/1193475-inei-incluira-la-tenencia-de-mascotas-en-hogares-en-sus-mediciones-a-partir-de-julio
 
 Salazar Herrada, E. (2026, 29 de junio). *Perú ejecuta su primer censo nacional de mascotas: ¿Cómo evoluciona el portafolio de alimentos para animales de compañía?* Infobae. https://www.infobae.com/peru/2026/06/29/peru-ejecuta-su-primer-censo-nacional-de-mascotas-como-evoluciona-el-portafolio-de-alimentos-para-animales-de-compania/
 
+<div style="page-break-before: always;"></div>
 
+# Anexos
 
-# Anexo
+## Anexo A. Videos de Exposiciones
 
-**Link :** [Video de exposición AV 1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202420147_upc_edu_pe/IQDfy8O8fQcXT7tPTdZ9Q7MVAaYAWVEP2djFOZJK5r0Y_54?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6Ik1yRmlsZXNMaW5rQ29weSJ9fQ&e=QssXfS)
+| Entrega | Video de exposición |
+| :--- | :--- |
+| AV1 | [Video de exposición AV1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202420147_upc_edu_pe/IQDfy8O8fQcXT7tPTdZ9Q7MVAaYAWVEP2djFOZJK5r0Y_54?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6Ik1yRmlsZXNMaW5rQ29weSJ9fQ&e=QssXfS) |
+| TB1 | <!-- Pendiente: enlace del video de exposición TB1 --> |
+| AV2 | [Video de exposición AV2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQBGkODshoksQJPYlrAA15JXAT2nXy_i-eBmMtkhEKoOqW8?e=NpteRs&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| TB2 | <!-- Pendiente (Pierre): enlace del video de exposición TB2 --> |
 
-**Link:** [Repositorio de Landing Page](https://github.com/1ASI0730-2620-8074-PetStock/LandingPage.git)
+<div style="page-break-before: always;"></div>
 
-**Link :** [Video de exposición AV 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQBGkODshoksQJPYlrAA15JXAT2nXy_i-eBmMtkhEKoOqW8?e=NpteRs&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+## Anexo B. Repositorios del proyecto
+
+- [Repositorio de Landing Page](https://github.com/1ASI0730-2620-8074-PetStock/LandingPage.git)
+- [Repositorio de Frontend Web Application](https://github.com/1ASI0730-2620-8074-PetStock/Frontend.git)
+- [Repositorio de Web Services](https://github.com/1ASI0730-2620-8074-PetStock/Backend.git)
+- [Repositorio del Informe](https://github.com/1ASI0730-2620-8074-PetStock/upc-pre-202620--1asi0730-8074-PetStock-report.git)
