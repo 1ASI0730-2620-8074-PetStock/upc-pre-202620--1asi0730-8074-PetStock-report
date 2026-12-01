@@ -3120,8 +3120,8 @@ A continuación, se presenta el resumen de la reunión de Sprint Planning del Sp
 | **Sprint n – 1 Retrospective Summary** | Como aciertos del Sprint 3, el equipo destacó la correcta integración de los bounded contexts entre el frontend y el backend, así como la comunicación fluida durante los despliegues iniciales. Como oportunidades de mejora, se identificó la necesidad de dividir el trabajo final en paquetes independientes para evitar bloqueos, verificar con anticipación los permisos de los recursos compartidos y reforzar la cobertura de pruebas y seguridad antes del cierre. |
 | **Sprint Goal & User Stories** | |
 | **Sprint n Goal** | Our focus is on releasing a secure and complete version of PetStock across the Landing Page, the Web Application and the Web Services. We believe it delivers safer access to store data, cash shift control and clearer product information to pet shop owners and staff of both segments. This will be confirmed when a store owner signs in with a protected account, opens and closes a cash shift, and reaches the application from the segment call-to-action of the Landing Page. |
-| **Sprint n Velocity** | <!-- Pendiente: completar tras calcular Story Points en 5.2.4.3 --> |
-| **Sum of Story Points** | <!-- Pendiente: completar tras calcular Story Points en 5.2.4.3 --> |
+| **Sprint n Velocity** | 13|
+| **Sum of Story Points** | 13 |
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
 A lo largo del Sprint 4, el equipo organizó el trabajo en paquetes independientes para asegurar el cierre integral de la aplicación web, los servicios web, la Landing Page y la documentación del proyecto. A continuación, se presenta la matriz de liderazgo y colaboración (LACX) correspondiente a esta iteración:
@@ -3135,8 +3135,48 @@ A lo largo del Sprint 4, el equipo organizó el trabajo en paquetes independient
 | Gutierrez Tume, Stanley Jeremy | Stan-gt213891 | C | L | C | C | C |
 
 #### 5.2.4.3. Sprint Backlog 4
+El Sprint 4 tuvo como objetivo consolidar la seguridad, calidad y experiencia integral de PetStock mediante la autenticación basada en JWT y BCrypt, las pruebas automatizadas de los Web Services, la implementación de las vistas de Caja y Clientes en la Web Application, el consumo de un servicio externo y el rediseño completo de la Landing Page. De acuerdo con el Sprint Planning 4, se estableció una planificación de **13 story points**, distribuida entre los paquetes de trabajo asignados a los cinco integrantes.
 
-<!-- Pendiente (Integrante 1) -->
+Para organizar el trabajo se vincularon las tareas con las **User Stories (US)** y **Technical Stories (TS)** definidas en la sección 3.1 del informe. Aquellas actividades de seguridad interna, pruebas automatizadas, integración con servicios de terceros, vistas complementarias (Caja) y despliegues finales que no cuentan con una historia independiente en la sección 3.1 se registran como tareas técnicas complementarias.
+
+**Tablero de Trello:** [Sprint 4 - PetStock](https://trello.com/invite/b/6aaca42ac82240adfcf7dc68/ATTI277556f456eaf3cba779b95f380128b5EC41FD67/petstock)
+
+<p align="center">
+  <img src="assets/sprint-4/sprint-backlog-4.png" alt="Tablero de Trello del Sprint 4 de PetStock" width="850">
+</p>
+
+<p align="center">
+  <em>Figura. Tablero de Trello correspondiente al Sprint Backlog 4 de PetStock.</em>
+</p>
+
+| Sprint # | Sprint 4 |
+|---|---|
+| User Stories / Technical Stories | Work-Item / Task |
+
+| Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|---:|---|---|
+| TS02 / TS03 (US09 / US10) | API Registro de Usuarios / API Autenticación e Inicio de Sesión | T01 | Cifrado BCrypt y generación de JWT | Implementar `HashingService` con BCrypt para proteger contraseñas y `TokenService` con JWT en los Web Services del bounded context IAM. | 5 | Quispe Palomino, Tony Jhunior | Done |
+| US10 / US12 | Iniciar sesión / Cerrar sesión de forma segura | T01 | Middleware de autorización | Implementar `RequestAuthorizationMiddleware` y los atributos `[Authorize]` y `[AllowAnonymous]` para proteger los endpoints de la API. | 4 | Quispe Palomino, Tony Jhunior | Done |
+| US10 / US12 | Iniciar sesión / Cerrar sesión de forma segura | T02 | Interceptor de token y sesión expirada | Configurar interceptores en `http-common.js` y `error.interceptor.js` para enviar el header `Authorization: Bearer` y redirigir a `/login` ante respuestas 401. | 3 | Valladolid Jiménez, Arturo Fernando | Done |
+| US04 / US09 | Conocer el plan de suscripción / Registro de cuenta con términos y condiciones | T01 | Sección de llamados a la acción por segmento | Implementar la sección `#segmentos` dirigiendo a tiendas de consumo frecuente y tiendas premium hacia el registro de la Web App. | 3 | Mendoza Boluarte, Pierre Alessandro | Done |
+| US05 | Visualizar las funcionalidades de la plataforma | T01 | Sección de videos embebidos | Crear la sección `#videos` con reproductores responsivos para *About the Product* y *About the Team*. | 2 | Mendoza Boluarte, Pierre Alessandro | Done |
+| US07 | Acceder a información adicional y pie de página | T01 | SEO, accesibilidad y traducción de modales | Agregar meta etiquetas SEO, sincronizar `lang`, traducir los modales del footer con principios éticos ACM/IEEE y liberar `v1.0.0` en GitHub Pages. | 4 | Mendoza Boluarte, Pierre Alessandro | Done |
+| US09 | Registro de cuenta con términos y condiciones | T01 | Vista de términos y bienvenida por segmento | Implementar la vista pública `/terms` en la Web Application, enlazarla desde el pie de página y mostrar la bienvenida según el parámetro `segment` en el registro. | 3 | Valladolid Jiménez, Arturo Fernando | Done |
+| US20 | Consultar historial de transacciones de clientes | T01 | Vista de clientes e historial | Desarrollar el módulo `src/customer/` en la Web Application con búsqueda de clientes y consulta de su historial de compras. | 4 | Valladolid Jiménez, Arturo Fernando | Done |
+| — | Tarea técnica complementaria: Web Services Testing | T01 | Pruebas unitarias de dominio | Crear el proyecto `PetStock.API.Tests` con xUnit e implementar pruebas unitarias para los agregados `ProductStock`, `CashShift`, `CashReconciliation` y `Sale`. | 5 | Gutierrez Tume, Stanley Jeremy | Done |
+| — | Tarea técnica complementaria: Web Services Testing | T02 | Pruebas de aceptación HTTP | Implementar pruebas de aceptación end-to-end por HTTP cubriendo registro, inicio de sesión, consultas autenticadas y rechazo sin token (401). | 4 | Gutierrez Tume, Stanley Jeremy | Done |
+| — | Tarea técnica complementaria: Cash Shifts | T03 | Vista y cuadre de caja en Web App | Desarrollar el módulo `src/cash-shifts/` en Vue 3 para apertura de turno, cálculo de monto esperado, cierre de caja y registro de conciliaciones. | 5 | Gutierrez Tume, Stanley Jeremy | Done |
+| — | Tarea técnica complementaria: External Service | T04 | Tipo de cambio PEN/USD en Catálogo | Integrar la API externa `ExchangeRate-API` en el módulo de catálogo para mostrar precios referenciales en dólares estadounidenses. | 3 | Valladolid Jiménez, Arturo Fernando | Done |
+| — | Tarea técnica de diseño: Landing Page | T05 | Rediseño visual y responsive de la Landing | Incorporar tipografías de marca, capturas reales del producto y estilos adaptables en todas las secciones de la Landing Page. | 5 | Mendoza Boluarte, Pierre Alessandro | Done |
+| — | Tarea técnica transversal: Releases y despliegue | T06 | Versionado semántico y redeploy en Render | Generar los releases `v1.1.0` (Frontend) y `v2.0.0` (Backend), configurar `TokenSettings__Secret` y desplegar en Render con datos de demostración. | 4 | Valladolid Jiménez, Arturo Fernando | Done |
+| — | Tarea de gestión del Sprint 4 | T07 | Planificación, matriz LACX y backlog | Documentar el Sprint Planning 4, la matriz de liderazgo y el Sprint Backlog 4 en el informe del proyecto. | 3 | Mendoza Moreano, Mariel Lucero | Done |
+| — | Tarea de gestión y cierre de entrega | T08 | Insights, Student Outcome, bibliografía y entrega | Completar las métricas de colaboración, conclusiones de Student Outcome, bibliografía en APA 7, Performance Report y exportación final del TB2. | 4 | Mendoza Moreano, Mariel Lucero | Done |
+
+
+**Relación con las historias del capítulo 3.1:** Las tareas del Sprint 4 se vinculan directamente con las historias de usuario **US04, US05, US07, US09, US10, US12 y US20**, así como con las historias técnicas **TS02 y TS03** correspondientes a la seguridad de registro y autenticación. Las actividades de pruebas automatizadas (`PetStock.API.Tests`), la vista de gestión de turnos de caja (`Cash Shifts`), el consumo del servicio externo de tipo de cambio (`ExchangeRate-API`), el rediseño visual, los despliegues finales y la gestión del sprint se documentan como tareas técnicas o de gestión complementarias al no contar con identificadores independientes en la sección 3.1.
+
+
+El tablero mostrado refleja **16 tareas** planificadas para el cierre del proyecto. Los **13 story points** calculados en el Sprint Planning corresponden a la suma de las historias de usuario asociadas a las funcionalidades completadas en esta iteración (**US04: 2, US05: 1, US07: 1, US09: 3, US10: 2, US12: 1, US20: 3**) y no equivalen a la suma de las horas estimadas.
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
