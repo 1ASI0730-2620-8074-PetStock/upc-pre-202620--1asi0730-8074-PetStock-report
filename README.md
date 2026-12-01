@@ -55,13 +55,13 @@ Arturo Fernando Valladolid Jiménez<br><br>
 Pierre Alessandro Mendoza Boluarte<br><br>
 Gutierrez Tume Stanley Jeremy
 </td>
-<td class="c5" style="border: 1px solid black;">Se han incluído los siguientes capítulos:
+<td class="c5" style="border: 1px solid black;">Se han incluido los siguientes capítulos:
 
 - Capítulo I: Introducción
 - Capítulo II: Requirements Elicitation & Analysis
 - Capítulo III: Requirements Specification
 - Capítulo IV: Product Design
-- Avance del Capítulo V: Product Implementation, - Validation & Deployment hasta el punto 5.2.2.8
+- Avance del Capítulo V: Product Implementation, Validation & Deployment hasta el punto 5.2.1.8
 - Avance de Conclusiones, Bibliografía y Anexos</td>
 </tr>
 <tr class="c7">
@@ -74,8 +74,9 @@ Arturo Fernando Valladolid Jiménez<br><br>
 Pierre Alessandro Mendoza Boluarte<br><br>
 Gutierrez Tume Stanley Jeremy
 </td>
-<td class="c5" style="border: 1px solid black;">Se han incluído los siguientes capítulos:
-- Avance del Capítulo V: Product Implementation, - Validation & Deployment hasta el punto 5.2.1.8
+<td class="c5" style="border: 1px solid black;">Se han incluido los siguientes capítulos:
+
+- Avance del Capítulo V: Product Implementation, Validation & Deployment hasta el punto 5.2.2.8
 - Avance de Conclusiones, Bibliografía y Anexos</td>
 </tr>
 
@@ -89,7 +90,7 @@ Arturo Fernando Valladolid Jiménez<br><br>
 Pierre Alessandro Mendoza Boluarte<br><br>
 Gutierrez Tume Stanley Jeremy
 </td>
-<td class="c5" style="border: 1px solid black;">Se han incluído los siguientes capítulos:
+<td class="c5" style="border: 1px solid black;">Se han incluido los siguientes capítulos:
 
 - Corrección de 4.6.1 (9 Bounded Contexts) y actualización de 4.8.1 (diagrama de base de datos)
 - Avance del Capítulo V: Product Implementation, Validation & Deployment hasta el punto 5.2.3.8
@@ -107,7 +108,13 @@ Arturo Fernando Valladolid Jiménez<br><br>
 Pierre Alessandro Mendoza Boluarte<br><br>
 Gutierrez Tume Stanley Jeremy
 </td>
-<td class="c5" style="border: 1px solid black;"><!-- Pendiente (Integrante 1): describir los cambios de TB2 --></td>
+<td class="c5" style="border: 1px solid black;">Se han incluido las siguientes actualizaciones y secciones finales:
+
+- Completado del Sprint 4 (sección 5.2.4: Sprint Planning, matriz LACX, Sprint Backlog, evidencias de desarrollo, ejecución, documentación de servicios, despliegue e insights de colaboración)
+- Redacción de Lean UX Hypothesis Statements (sección 1.2.2.3)
+- Actualización de diagramas C4 (secciones 4.6.2 y 4.6.3), diagramas de clases de IAM (sección 4.7.1), diagrama de base de datos (sección 4.8.1), wireframes/mock-ups (secciones 4.3.1 y 4.3.2) y etiquetas SEO (sección 4.2.3) por rediseño de la Landing Page
+- Reordenamiento y redacción final del capítulo Conclusiones y recomendaciones, Student Outcome (TB2) y Bibliografía en formato APA 7
+- Actualización de enlaces de videos (sección 5.4 y Anexo A), corrección de numeración y tabla de contenido</td>
 </tr>
 
 </table>
