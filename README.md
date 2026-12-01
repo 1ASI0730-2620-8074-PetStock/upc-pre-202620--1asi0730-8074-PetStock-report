@@ -3105,11 +3105,26 @@ A continuación, se presentan las analíticas de contribución de los repositori
 
 ### 5.2.4. Sprint 4
 
-<!-- Pendiente (Integrante 1): introducción del Sprint 4 -->
+En el Sprint 4, el equipo se enfocó en consolidar la seguridad, calidad y experiencia integral de PetStock mediante la implementación de autenticación basada en tokens, pruebas automatizadas, el cierre de las vistas pendientes en la aplicación web y el rediseño de la Landing Page. Asimismo, se realizaron los despliegues finales y la actualización integral del informe para la entrega del TB2.
 
 #### 5.2.4.1. Sprint Planning 4
 
-<!-- Pendiente (Integrante 1) -->
+A continuación, se presenta el resumen de la reunión de Sprint Planning del Sprint 4, realizada de manera virtual a través de Discord. Durante la sesión, el equipo definió el Sprint Goal enfocado en el cierre del producto, distribuyó los paquetes de trabajo y estableció las historias y tareas técnicas a completar para la entrega final.
+
+| **Sprint #** | Sprint 4 |
+|---|---|
+| **Sprint Planning Background** | |
+| **Date** | 2026-11-25 |
+| **Time** | 7:30 PM - 9:00 PM |
+| **Location** | Discord |
+| **Prepared By** | Mendoza Moreano, Mariel Lucero |
+| **Attendees (to planning meeting)** | Mendoza Moreano, Mariel Lucero<br>Quispe Palomino, Tony Jhunior<br>Valladolid Jiménez, Arturo Fernando<br>Mendoza Boluarte, Pierre Alessandro<br>Gutierrez Tume, Stanley Jeremy |
+| **Sprint n – 1 Review Summary** | Durante el Sprint 3 (entrega AV2), se entregó la primera versión funcional de los Web Services desplegada en Render junto con la integración inicial de la Web Application hacia la API RESTful. Como resultado de la revisión, el docente indicó la necesidad de incorporar los videos en la Landing Page, corregir los permisos de acceso a los enlaces de video y reorganizar el capítulo final del informe presentando primero las conclusiones y luego las recomendaciones. |
+| **Sprint n – 1 Retrospective Summary** | Como aciertos del Sprint 3, el equipo destacó la correcta integración de los bounded contexts entre el frontend y el backend, así como la comunicación fluida durante los despliegues iniciales. Como oportunidades de mejora, se identificó la necesidad de dividir el trabajo final en paquetes independientes para evitar bloqueos, verificar con anticipación los permisos de los recursos compartidos y reforzar la cobertura de pruebas y seguridad antes del cierre. |
+| **Sprint Goal & User Stories** | |
+| **Sprint n Goal** | Our focus is on releasing a secure and complete version of PetStock across the Landing Page, the Web Application and the Web Services. We believe it delivers safer access to store data, cash shift control and clearer product information to pet shop owners and staff of both segments. This will be confirmed when a store owner signs in with a protected account, opens and closes a cash shift, and reaches the application from the segment call-to-action of the Landing Page. |
+| **Sprint n Velocity** | <!-- Pendiente: completar tras calcular Story Points en 5.2.4.3 --> |
+| **Sum of Story Points** | <!-- Pendiente: completar tras calcular Story Points en 5.2.4.3 --> |
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
 
@@ -3661,7 +3676,6 @@ Salazar Herrada, E. (2026, 29 de junio). *Perú ejecuta su primer censo nacional
 | Entrega | Video de exposición |
 | :--- | :--- |
 | AV1 | [Video de exposición AV1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202420147_upc_edu_pe/IQDfy8O8fQcXT7tPTdZ9Q7MVAaYAWVEP2djFOZJK5r0Y_54?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6Ik1yRmlsZXNMaW5rQ29weSJ9fQ&e=QssXfS) |
-| TB1 | <!-- Pendiente: enlace del video de exposición TB1 --> |
 | AV2 | [Video de exposición AV2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQBGkODshoksQJPYlrAA15JXAT2nXy_i-eBmMtkhEKoOqW8?e=NpteRs&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 | TB2 | <!-- Pendiente (Integrante 1, al final): enlace del video de exposición TB2 --> |
 
