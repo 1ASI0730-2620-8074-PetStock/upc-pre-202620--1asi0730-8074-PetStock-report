@@ -47,7 +47,7 @@ Gutierrez Tume Stanley Jeremy - U202118152
 
 <tr class="c7">
 <td class="c5" style="border: 1px solid black;">AV1</td>
-<td class="c5" style="border: 1px solid black;">24/09/2026</td>
+<td class="c5" style="border: 1px solid black;">14/09/2026</td>
 <td class="c5" style="border: 1px solid black;">
 Mariel Lucero Mendoza Moreano<br><br>
 Tony Jhunior Quispe Palomino<br><br>
@@ -116,8 +116,10 @@ Gutierrez Tume Stanley Jeremy
 - Reordenamiento y redacción final del capítulo Conclusiones y recomendaciones, Student Outcome (TB2) y Bibliografía en formato APA 7
 - Actualización de enlaces de videos (sección 5.4 y Anexo A), corrección de numeración y tabla de contenido</td>
 </tr>
-
 </table>
+
+<div style="page-break-before: always;"></div>
+
 
 # Project Report Collaboration Insights
 
@@ -128,11 +130,23 @@ Para realizar el informe de este proyecto, utilizaremos un repositorio llamado �
 
 A continuación, capturas del procesos, commits  y elaboración de nuestro proyecto en cada entrega.
 
-**Entrega Nº1: TB1**
+**Entrega Nº1: AV1**
 
 Para la elaboración de este informe, primero utilizamos un documento de google donde podíamos ver los avances en simultáneo. Posteriormente, una vez terminado, realizamos commits en el repositorio del project report en GitHub. A continuación, mostraremos analíticas de participación:
 
+![Collaboration Insights AV1](assets/insights/insights-av1.jpg)
 
+**Entrega Nº2: TB1**
+
+Realizamos commits en el repositorio del project report en GitHub. A continuación, mostraremos analíticas de participación:
+
+![Collaboration Insights TB1](assets/insights/insights-tb1.PNG)
+
+**Entrega Nº3: AV2**
+
+Realizamos commits en el repositorio del project report en GitHub. A continuación, mostraremos analíticas de participación:
+
+![Collaboration Insights AV2](assets/insights/insights-av2.PNG)
 
 <div style="page-break-before: always;"></div>
 
