@@ -315,6 +315,9 @@ Asumí la responsabilidad de organizar y estructurar el flujo de trabajo para el
 av2:<br>
 En el marco del liderazgo compartido del equipo, asumí la responsabilidad de guiar el desarrollo de IAM y Cash Shifts. Aporté a la dirección organizativa definiendo los endpoints y la estructura del guion de entrevistas para el informe. Además, coordiné con mis compañeros para liberar a tiempo la autenticación de usuarios, destrabando el avance de los demás módulos hacia los objetivos del sprint.
 <br>
+tb2:<br>
+Asumí el liderazgo en la gestión documental del Sprint 4, documentando la matriz de liderazgo (LACX), revisando los avances integrados en las ramas del informe y validando la coherencia entre los entregables técnicos del equipo y la documentación final del proyecto.
+<br>
 <br>
 Arturo Fernando Valladolid Jiménez<br>
 av1:<br>
@@ -356,11 +359,14 @@ Lidere la revisión y corrección del modelo de base de datos orientado al módu
 av1:<br>
 Como equipo, concluimos que logramos trabajar de manera coordinada, compartiendo responsabilidades, ideas y decisiones durante el desarrollo del proyecto. Cada integrante asumió un rol y aportó desde sus conocimientos y habilidades, permitiéndonos apoyarnos mutuamente y avanzar hacia los objetivos del proyecto. 
 
-tp:<br>
+tb1:<br>
 Como equipo, concluimos que demostramos un verdadero trabajo en equipo y un liderazgo compartido al coordinar e integrar con éxito cada uno de los módulos clave del sistema: gestión de productos, catálogo/inventario con alertas de bajo stock, perfil de usuario, registro de ventas directas, historial de transacciones por cliente y el módulo dinámico de reportes semanales. 
 
 av2:<br>
 Como equipo, ejercimos un liderazgo conjunto y coordinado para dirigir el desarrollo técnico del backend y la integración con la aplicación web. Nos articulamos para tomar decisiones clave sobre la arquitectura por bounded contexts y la estandarización del código, asegurando que los módulos más interdependientes estuvieran disponibles a tiempo. A través de esta dirección compartida, logramos alinear el trabajo de todos los integrantes y cumplir con éxito los objetivos de la iteración.
+
+tb2:<br>
+Como equipo, consolidamos un liderazgo compartido organizando el Sprint 4 en paquetes técnicos independientes asignados según las fortalezas de cada integrante (seguridad IAM, pruebas automatizadas y módulo de caja en backend, integración web y servicios externos en frontend, rediseño responsivo en la landing page y gestión Scrum del informe). Cada miembro asumió la responsabilidad directa sobre el diseño, validación y calidad de sus entregables, tomando decisiones técnicas autónomas pero alineadas con la arquitectura global del proyecto. Asimismo, las revisiones cruzadas de Pull Requests y las reuniones de seguimiento permitieron resolver bloqueos de integración de forma conjunta, asegurando la estabilidad de los despliegues finales.
 </th>
 </tr>
 <tr>
@@ -378,7 +384,11 @@ Fomenté un entorno de trabajo colaborativo e inclusivo en el equipo, facilitand
 <br><br>
 av2:<br>
 Promoví un entorno colaborativo e inclusivo en el Sprint 3 al disponibilizar anticipadamente los endpoints de autenticación (IAM) para que mis compañeros pudieran avanzar e integrar sus módulos sin bloqueos. Establecí metas claras al priorizar las User Stories de usuarios y cajas, planifiqué las tareas estructurando cada endpoint con sus respectivas validaciones y pruebas, y cumplí los objetivos acordados al entregar el backend funcional y su integración frontend dentro de los plazos establecidos
-<br><br>
+<br>
+tb2:<br>
+Planifiqué y documenté el Sprint Planning 4 y el Sprint Backlog 4 (13 story points y 16 tareas en Kanban), además de consolidar el registro de versiones, las métricas de colaboración en GitHub, las conclusiones del Student Outcome y la bibliografía en formato APA 7 para asegurar el cumplimiento puntual de la entrega TB2.
+<br>
+<br>
 Arturo Fernando Valladolid Jiménez<br>
 av1:<br>
 Participé en la organización de los entregables relacionados con la experiencia del usuario, la Landing Page y la documentación técnica del proyecto. A través del Product Backlog, estructuré las funcionalidades y tareas según su prioridad, lo que facilitó que el equipo identificara qué actividades debían completarse para cada avance. Los Lean UX Problem Statements y el Impact Mapping nos ayudaron a mantener una meta compartida al momento de tomar decisiones sobre la navegación, los contenidos y el diseño de la Landing Page. Asimismo, preparé los wireframes, mockups y vistas previas para que mis compañeros pudieran revisar la propuesta antes de su implementación.<br><br>
@@ -394,7 +404,7 @@ Participé activamente en la planificación de las actividades para el informe y
 tb1:<br>
 Trabaje de acuerdo a las tareas que se nos asignaron en el Sprint 2 , asi mismo segui el flujo de trabajo de branches para tener mayor control sobre el proyeto, para luego solicitar los pull request una vez acabada la tarea,de esta forma pude concluir mis tareas y que se integrara con los demas , validando siempre si habia algun error y corrigiendolo a tiempo.<br><br>
 
-tb1:<br>
+av2:<br>
 Cumpli con mis responsabilidades de acuerdo a las tareas que se nos asignaron en el Sprint 3 ,siguiendo el flujo de trabajo de branches para tener mayor control sobre el proyeto y poder comprobar que mi parte se acoplaba a la reazalida por mi equipo, para luego solicitar los pull request una vez acabada la tarea,de esta forma pude concluir mis tareas y que se integrara con los demas , validando siempre si habia algun error y corrigiendolo a tiempo.<br><br>
 
 
@@ -423,6 +433,9 @@ Como equipo, logramos consolidar un entorno de trabajo altamente colaborativo e 
 
 av2:<br>
 Como equipo, promovimos un entorno de trabajo colaborativo e inclusivo mediante la división clara de responsabilidades por bounded contexts y el soporte mutuo durante la integración de los módulos. Establecimos metas ambiciosas para el Sprint 3 centradas en el desarrollo de la primera versión del backend RESTful y su despliegue junto con la aplicación web y la landing page. Planificamos metódicamente las tareas adoptando estándares estrictos de desarrollo, como Conventional Commits en inglés y revisiones mediante pull requests hacia develop. Como resultado de esta gestión articulada y el liderazgo distribuido, logramos cumplir con la totalidad de los objetivos técnicos y académicos en los plazos fijados.
+
+tb2:<br>
+Como equipo, establecimos metas claras en el Sprint Planning 4 (13 story points y 16 tareas distribuidas en el tablero Kanban) y planificamos nuestras actividades mediante ramas de trabajo aisladas bajo GitFlow para evitar conflictos de código y dependencias bloqueantes. Mantuvimos una comunicación abierta y respetuosa a través de canales síncronos y asíncronos, facilitando el apoyo mutuo entre los frentes de backend, frontend, landing page y documentación. Gracias a esta planificación estructurada y al compromiso colectivo con los plazos acordados, cumplimos satisfactoriamente todos los objetivos funcionales, de despliegue en producción y de entrega final del TB2.
 </tr>
 </tbody>
 </table>
