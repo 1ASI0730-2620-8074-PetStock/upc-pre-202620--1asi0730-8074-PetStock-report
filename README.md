@@ -4145,11 +4145,21 @@ En general, PetStock presenta una estructura que permite realizar los principale
 
 ## 5.4. Video About-the-Product
 
+En el video **About-the-Product** (duración: `00:02:21`), se presenta la propuesta de valor de **PetStock** para pequeñas tiendas de mascotas que aún gestionan sus operaciones en cuadernos u hojas de cálculo desordenadas. A través de un recorrido por la Landing Page y la Web Application, se muestran las herramientas clave para centralizar el control de inventario, registrar ventas y compras, gestionar clientes, controlar la caja diaria y consultar reportes con alertas inteligentes de stock.
+
+**Pauta de secciones:**
+
+* **`00:00:00` – `00:00:18` | Problemática y propuesta de valor:** Presentación de los problemas operativos (cuadres de caja lentos y quiebres de stock inesperados) y presentación de PetStock como solución digital.
+* **`00:00:19` – `00:00:57` | Recorrido por la Landing Page y plan de suscripción:** Presentación de beneficios principales, reseñas, funcionamiento en tres pasos, plan mensual de S/ 39.90 y selección de perfil de tienda para el registro.
+* **`00:00:58` – `00:01:47` | Operación en la Web Application:** Navegación por el dashboard principal, registro de productos y proveedores, registro e historial de ventas, y registro de compras para reposición de inventario.
+* **`00:01:48` – `00:02:21` | Control de caja, clientes, analítica y llamado a la acción:** Gestión de turnos de caja, historial de compras por cliente, reportes de ventas/movimientos con alertas de stock y cierre invitando a iniciar la prueba gratuita
+
 <p align="center">
-  <img src="assets/sprint-3/video-the-product.PNG" alt="Video About-the-Product" width="600"/>
+  <img src="assets/sprint-3/the-product.PNG" alt="Video About-the-Product" width="600"/>
   <br>
+  <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQB_SG5DSlLVQL9DjVYLjz96AYQWagS5y_J14VChfPRg8OE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=tasQmm">Video About-the-Product (Microsoft Stream)</a> |
+  <a href="https://youtu.be/dj4c4DBLbdc?si=ShQVLCR21Hz06i5R">Video About-the-Product (YouTube)</a>
 </p>
-  <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQAIWzXKkI2SQ67QW7etgeX6Aaj8xtMGIOUzF5YW8Nvvtz4?e=W2cV8y&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Video About-the-Product</a>
 
 
 <div style="page-break-before: always;"></div>
