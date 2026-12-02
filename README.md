@@ -339,6 +339,9 @@ Realice el desarrollo del bounded context de Analytics para el Web Application-F
 av2:<br>
 Para el sprint 3 desarrolle los bounded contexts de Purchasing y Analytics para la Web Application , asimismo documente la web service realize pruebas para comprobar los endpoints de este.<br><br>
 
+tb2:<br>
+Durante el Sprint 4, asumí la responsabilidad del rediseño de la Landing Page de PetStock, coordinando mis actividades con los demás integrantes para asegurar que los cambios visuales fueran compatibles con la Web Application y la propuesta general del proyecto. Implementé mejoras en la jerarquía visual, incorporé capturas de las funcionalidades, agregué las secciones de videos y desarrollé los CTA por segmento. Asimismo, coordiné la integración de estos cambios mediante ramas, Pull Requests y revisiones en conjunto con el equipo, contribuyendo a que la versión final de la Landing Page estuviera alineada con los objetivos del producto y lista para su despliegue.<br><br>
+
 
 Gutierrez Tume,Stanley Jeremy<br>
 av1:<br>
@@ -419,6 +422,9 @@ Trabaje de acuerdo a las tareas que se nos asignaron en el Sprint 2 , asi mismo 
 
 av2:<br>
 Cumpli con mis responsabilidades de acuerdo a las tareas que se nos asignaron en el Sprint 3 ,siguiendo el flujo de trabajo de branches para tener mayor control sobre el proyeto y poder comprobar que mi parte se acoplaba a la reazalida por mi equipo, para luego solicitar los pull request una vez acabada la tarea,de esta forma pude concluir mis tareas y que se integrara con los demas , validando siempre si habia algun error y corrigiendolo a tiempo.<br><br>
+
+tb2:<br>
+Planifiqué y ejecuté las tareas asignadas para el rediseño de la Landing Page durante el Sprint 4, organizando mi trabajo mediante ramas y Pull Requests para facilitar la integración con los demás aportes del equipo. También documenté los avances correspondientes al wireframe, mock-up, meta tags y evidencia de despliegue de los tres productos. Validé los cambios realizados en distintos tamaños de pantalla y coordiné con mis compañeros la integración de la Landing Page con la Web Application y los Web Services, cumpliendo con las tareas asignadas dentro del plazo establecido.<br><br>
 
 
 Gutierrez Tume,Stanley Jeremy<br>
@@ -1512,15 +1518,27 @@ Para garantizar el posicionamiento en buscadores y una estructuración correcta 
 
 >Landing Page
 
-* Title (`<title>`): PetStock | Software de Gestión de Inventario y Ventas para Pet Shops
+* Title (`<title>`): PetStock | Inventory and sales management for pet shops. Define el título principal de la Landing Page, utilizado en la pestaña del navegador y en los resultados de búsqueda.
 
-* Autor (`<meta name="author" content="Nexora">`): Identifica formalmente a Nexora como la empresa que desarrolla la plataforma
+* Autor (`<meta name="author" content="Nexora">`): Identifica formalmente a Nexora como la empresa que desarrolla la plataforma.
 
-* Charset (`<meta charset="UTF-8">`): Se usa para especificar que conjunto de caracteres se está usando en este caso los caracteres latinos así garantizamos que la tipografía se vea bien
+* Charset (`<meta charset="UTF-8">`): Se utiliza para especificar el conjunto de caracteres empleado por la página, permitiendo representar correctamente caracteres especiales y textos en español e inglés.
 
-* Meta Description (`<meta name="description" content="...">`): Define la descripción de la página para los motores de búsqueda ejemplo:"Sistema para tiendas de mascotas en Perú. Administra tu inventario…"
+* Viewport (`<meta name="viewport" content="width=device-width, initial-scale=1.0">`): Permite que la Landing Page adapte correctamente su contenido a diferentes tamaños de pantalla, siendo fundamental para la visualización responsive en dispositivos móviles.
 
-* Meta Keywords (`<meta name="keywords" content="...">`): Especifica las palabras clave para el posicionamiento puede ser "software tienda mascotas, sistema inventario pet shop,gestión de proveedores, PetStock".
+* Meta Description (`<meta name="description" content="PetStock helps pet shops in Peru control inventory, sales, purchases and cash shifts from one simple web application.">`): Define la descripción de la página para los motores de búsqueda. Comunica que PetStock ayuda a las tiendas de mascotas en Perú a controlar inventario, ventas, compras y turnos de caja desde una aplicación web.
+
+* Meta Keywords (`<meta name="keywords" content="pet shop inventory, pet store sales, stock alerts, cash shift, Peru, PetStock">`): Especifica palabras clave relacionadas con la plataforma, como inventario para pet shops, ventas, alertas de stock, turnos de caja, Perú y PetStock.
+
+* Open Graph Title (`<meta property="og:title" content="PetStock">`): Define el título que se muestra cuando la Landing Page es compartida en plataformas compatibles con Open Graph.
+
+* Open Graph Description (`<meta property="og:description" content="Inventory and sales management for pet shops.">`): Define la descripción utilizada al compartir la Landing Page en plataformas que utilizan metadatos Open Graph.
+
+* Open Graph Image (`<meta property="og:image" content="assets/Dashboard.png">`): Define la imagen representativa utilizada al compartir la Landing Page mediante plataformas compatibles con Open Graph. En este caso, se utiliza `Dashboard.png`.
+
+* Favicon (`<link rel="icon" type="image/png" href="assets/logo-petstock.png">`): Define el icono que identifica a PetStock en la pestaña del navegador.
+
+* Idioma (`<html lang="en">`): Define el inglés como idioma inicial del documento. La Landing Page cuenta además con un sistema de internacionalización que permite cambiar dinámicamente entre inglés y español.
 
 >Aplicacion web 
 
@@ -1682,54 +1700,24 @@ La pantalla Editar perfil permite modificar nombres, apellidos, correo electrón
 ### 4.3.1. Landing Page Wireframe
 
 <p align="center">
-  <img src="assets/wireframes/landscape-wireframe-landing.png" alt="Landing Page Wireframe - Landscape">
+  <img src="assets/wireframes/PetStock — Desktop low-fidelity wireframe.png" alt="Landing Page Wireframe - Desktop">
 </p>
 
 <p align="center">
-  <img src="assets/wireframes/header-wireframe-mobile.png" alt="Header Wireframe - Mobile">
+  <img src="assets/wireframes/PetStock — Mobile low-fidelity wireframe.png" alt="Landing Page Wireframe - Mobile">
 </p>
 
-<p align="center">
-  <img src="assets/wireframes/section1-wireframe-mobile.png" alt="Section 1 Wireframe - Mobile">
-</p>
+**El rediseño de la Landing Page de PetStock se enfocó en mejorar la jerarquía visual, la organización del contenido y la comunicación de la propuesta de valor. Se reorganizaron los elementos de la página para facilitar la identificación de las principales funcionalidades y beneficios de la plataforma, incorporando CTA diferenciados según el segmento de usuario. Asimismo, se añadieron las secciones de vistas previas y videos para complementar la información presentada y permitir una mejor comprensión de las funcionalidades de la aplicación.**
 
-<p align="center">
-  <img src="assets/wireframes/section2-wireframe-mobile.png" alt="Section 2 Wireframe - Mobile">
-</p>
-
-<p align="center">
-  <img src="assets/wireframes/section3-wireframe-mobile.png" alt="Section 3 Wireframe - Mobile">
-</p>
-
-<p align="center">
-  <img src="assets/wireframes/section4-wireframe-mobile.png" alt="Section 4 Wireframe - Mobile">
-</p>
-
-<p align="center">
-  <img src="assets/wireframes/section5-wireframe-mobile.png" alt="Section 5 Wireframe - Mobile">
-</p>
-
-<p align="center">
-  <img src="assets/wireframes/section6-wireframe-mobile.png" alt="Section 6 Wireframe - Mobile">
-</p>
-
-<p align="center">
-  <img src="assets/wireframes/section7-wireframe-mobile.png" alt="Section 7 Wireframe - Mobile">
-</p>
-
-<p align="center">
-  <img src="assets/wireframes/section8-wireframe-mobile.png" alt="Section 8 Wireframe - Mobile">
-</p>
-
-<p align="center">
-  <img src="assets/wireframes/section9-wireframe-mobile.png" alt="Section 9 Wireframe - Mobile">
-</p>
+**Desde el punto de vista de la experiencia de usuario, se implementó una estructura responsive que permite adaptar la Landing Page a dispositivos desktop y mobile. También se mantuvo la funcionalidad de internacionalización entre español e inglés y se consideraron aspectos de accesibilidad, navegación y legibilidad. En conjunto, estos cambios buscan proporcionar una interfaz más clara, consistente y accesible, alineada con los objetivos de comunicación y presentación de PetStock.**
 
 ### 4.3.2. Landing Page Mock-up.
 
 <p align="center">
-  <img src="assets/landing-mockup/landing-mockup.png" alt="Landing Page Mock-up">
+  <img src="assets/landing-mockup/Landing-Petstock.png" alt="Landing Page Mock-up">
 </p>
+
+
 
 ## 4.4. Web Applications UX/UI Design
 
@@ -3609,7 +3597,52 @@ La validación de estas funcionalidades en el entorno de producción se encuentr
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
-<!-- Pendiente (Integrante 5) -->
+Durante el Sprint 4 se realizó el despliegue de los tres productos que conforman la solución PetStock: la Landing Page, la Web Application y los Web Services. Cada producto fue publicado en su respectiva plataforma de despliegue, permitiendo verificar su disponibilidad y funcionamiento en un entorno accesible para los usuarios.
+
+#### Landing Page
+
+La Landing Page de PetStock fue desplegada mediante GitHub Pages utilizando la versión `v1.0.0`. El despliegue permite acceder públicamente a la página informativa de la solución, incluyendo el rediseño visual, las imágenes de las funcionalidades, los llamados a la acción por segmento, la sección de videos, la internacionalización entre español e inglés y el diseño responsive.
+
+**Plataforma de despliegue:** GitHub Pages  
+**Versión:** `v1.0.0`  
+**URL:** https://1asi0730-2620-8074-petstock.github.io/LandingPage/
+
+El proceso de despliegue consistió en integrar los cambios desarrollados en el repositorio de la Landing Page y publicar la versión estable mediante GitHub Pages. Posteriormente, se verificó el acceso a la URL pública y la correcta visualización de las principales secciones de la página en diferentes tamaños de pantalla.
+
+**Evidencia de despliegue:**  
+![alt text](assets/sprint-4/evidencia-deployment-landing.png)
+
+![alt text](assets/sprint-4/evidencia-landing-desplegada.png)
+
+#### Web Application
+
+La Web Application de PetStock fue desplegada en Render utilizando la versión `v1.1.0`. El despliegue permite acceder a las funcionalidades de la aplicación web desarrolladas para la gestión del negocio, incluyendo las vistas correspondientes a los diferentes segmentos de usuario.
+
+**Plataforma de despliegue:** Render  
+**Versión:** `v1.1.0`  
+**URL:** https://petstock-frontend.onrender.com
+
+El proceso de despliegue consistió en publicar la versión correspondiente de la aplicación en Render y verificar que el servicio se encuentre disponible y pueda ejecutarse correctamente desde el entorno desplegado.
+
+**Evidencia de despliegue:**  
+![alt text](assets/sprint-4/web-application-evidence.png)
+
+#### Web Services
+
+Los Web Services de PetStock fueron desplegados en Render utilizando la versión `v2.0.0`. Los servicios proporcionan los endpoints REST utilizados por la Web Application para la comunicación y gestión de la información de la solución.
+
+**Plataforma de despliegue:** Render  
+**Versión:** `v2.0.0`  
+**URL:** https://petstock-web-services.onrender.com/scalar
+
+El proceso de despliegue consistió en publicar la versión correspondiente de los servicios backend en Render y verificar su disponibilidad. Asimismo, se configuraron las variables necesarias para el funcionamiento seguro de la aplicación, manteniendo ocultos los valores sensibles utilizados por el sistema.
+
+**Evidencia de despliegue:**  
+![alt text](assets/sprint-4/web-service-evidence.png)
+
+#### Verificación del despliegue
+
+Finalmente, se verificó que los tres productos se encuentren publicados en sus respectivos entornos y disponibles para su utilización. La Landing Page se encuentra publicada mediante GitHub Pages, mientras que la Web Application y los Web Services se encuentran desplegados mediante Render.
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
