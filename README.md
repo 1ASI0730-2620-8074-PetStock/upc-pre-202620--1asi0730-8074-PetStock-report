@@ -658,7 +658,7 @@ Creemos que lograremos reducir en al menos un 20 % los quiebres de stock si Edua
 
 **Hipótesis 4: Módulo de ventas**
 
-Creemos que lograremos reducir en al menos un 4.7.1. Class Diagrams30 % el tiempo dedicado a las tareas administrativas si Eduardo Salazar y Ximena Díaz pueden registrar sus ventas de manera rápida y ordenada con el módulo de ventas de PetStock.
+Creemos que lograremos reducir en al menos un 30 % el tiempo dedicado a las tareas administrativas si Eduardo Salazar y Ximena Díaz pueden registrar sus ventas de manera rápida y ordenada con el módulo de ventas de PetStock.
 
 **Hipótesis 5: Módulo de clientes**
 
