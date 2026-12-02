@@ -354,13 +354,19 @@ Contribuí al desarrollo del Lean UX Canvas, donde ayudé a definir el problema,
 <br>
 tb1:<br>
 Lidere la revisión y corrección del modelo de base de datos orientado al módulo de ventas, dirigiendo técnicamente la implementación de las funcionalidades clave del Sprint 2, las cuales abarcan el registro de ventas directas (US18), la asignación de clientes recurrentes al proceso de compra (US19) y la consulta detallada del historial transaccional (US20).
+<br><br>
+av2:<br>
+Participé en el desarrollo del backend de PetStock correspondiente al módulo de ventas, aportando a la implementación de los servicios REST y a su integración con la arquitectura por bounded contexts definida por el equipo. Coordiné mis aportes con los demás integrantes para contribuir al cumplimiento de los objetivos del Sprint 3.
+<br><br>
+tb2:<br>
+Durante el Sprint 4, asumí la responsabilidad de implementar el hashing de contraseñas mediante BCrypt, la autenticación JWT y la protección de los endpoints REST de PetStock. Coordiné con el líder del equipo la integración de mis ocho commits del backend en develop mediante el Pull Request #18 y comuniqué los requerimientos pendientes para la integración con el frontend y el despliegue. Asimismo, actualicé los diagramas de clases, el diseño de base de datos y la documentación técnica para facilitar la comprensión de los cambios realizados.
 </th>
 <th>
 av1:<br>
 Como equipo, concluimos que logramos trabajar de manera coordinada, compartiendo responsabilidades, ideas y decisiones durante el desarrollo del proyecto. Cada integrante asumió un rol y aportó desde sus conocimientos y habilidades, permitiéndonos apoyarnos mutuamente y avanzar hacia los objetivos del proyecto. 
 
 tb1:<br>
-Como equipo, concluimos que demostramos un verdadero trabajo en equipo y un liderazgo compartido al coordinar e integrar con éxito cada uno de los módulos clave del sistema: gestión de productos, catálogo/inventario con alertas de bajo stock, perfil de usuario, registro de ventas directas, historial de transacciones por cliente y el módulo dinámico de reportes semanales. 
+Como equipo, concluimos que demostramos un verdadero trabajo en equipo y un liderazgo compartido al coordinar e integrar con éxito cada uno de los módulos clave del sistema: gestión de productos, catálogo/inventario con alertas de bajo stock, perfil de usuario, registro de ventas directas, historial de transacciones por cliente y el módulo dinámico de reportes semanales.
 
 av2:<br>
 Como equipo, ejercimos un liderazgo conjunto y coordinado para dirigir el desarrollo técnico del backend y la integración con la aplicación web. Nos articulamos para tomar decisiones clave sobre la arquitectura por bounded contexts y la estandarización del código, asegurando que los módulos más interdependientes estuvieran disponibles a tiempo. A través de esta dirección compartida, logramos alinear el trabajo de todos los integrantes y cumplir con éxito los objetivos de la iteración.
@@ -412,7 +418,7 @@ Gutierrez Tume,Stanley Jeremy<br>
 av1:<br>
 Apliqué el flujo de trabajo colaborativo establecido por el equipo (ramas, Pull Requests y Conventional Commits) tanto en el repositorio del informe como en el del Landing Page, cumpliendo con los entregables asignados dentro de los plazos establecidos para esta entrega.<br><br>
 tb1:<br>
-Apliqué el flujo de trabajo colaborativo establecido por el equipo (ramas por feature, Pull Requests y Conventional Commits) para integrar mis correcciones al catálogo e inventario, cumpliendo con los entregables asignados dentro del plazo establecido para esta entrega. Validé exhaustivamente el funcionamiento end-to-end de mi módulo (registro de productos, proveedores, alertas de stock) antes de integrarlo, y documenté los hallazgos para mantener informado al equipo sobre el estado real de la aplicación. 
+Apliqué el flujo de trabajo colaborativo establecido por el equipo (ramas por feature, Pull Requests y Conventional Commits) para integrar mis correcciones al catálogo e inventario, cumpliendo con los entregables asignados dentro del plazo establecido para esta entrega. Validé exhaustivamente el funcionamiento end-to-end de mi módulo (registro de productos, proveedores, alertas de stock) antes de integrarlo, y documenté los hallazgos para mantener informado al equipo sobre el estado real de la aplicación.
 <br><br>
 av2:<br>
 Planifiqué y completé dentro del plazo establecido el desarrollo de los 13 endpoints asignados a mi bounded context, siguiendo el flujo de trabajo del equipo (ramas feature, Pull Requests y Conventional Commits), y validé exhaustivamente cada endpoint mediante pruebas manuales (.http) antes de integrarlo a develop. Conecté el frontend de Catalog e Inventory a la API real, reemplazando la Fake API utilizada hasta el Sprint 2, y documenté el diagrama de base de datos actualizado (sección 4.8.1) con las 19 tablas generadas por el esquema real.
@@ -423,6 +429,12 @@ Participé en la planificación y desarrollo de actividades relacionadas con la 
 
 tb1:<br>
 Fomente un entorno colaborativo al planificar y coordinar con el equipo la corrección de la base de datos y la división de tareas para el módulo de ventas, asegurando el cumplimiento de las entregas de interfaz de venta, asignación de clientes e historial transaccional.
+<br><br>
+av2:<br>
+Organicé las actividades asignadas al módulo de ventas durante el Sprint 3, siguiendo la distribución de responsabilidades y las convenciones de desarrollo establecidas por el equipo. Contribuí al avance conjunto del backend mediante el desarrollo de mis tareas y la coordinación de su integración con los demás módulos.
+<br><br>
+tb2:<br>
+Planifiqué y ejecuté las tareas de seguridad IAM del Sprint 4 mediante una rama feature y Conventional Commits, integrando mis ocho contribuciones del backend en develop. Verifiqué el registro de usuarios, el hashing de contraseñas y la autenticación JWT mediante pruebas locales en Scalar y MySQL Workbench, y comprobé la ejecución exitosa de 14 pruebas unitarias y 5 pruebas de aceptación. Documenté los resultados en el informe y comuniqué al equipo los pendientes de integración y despliegue para facilitar la continuidad del trabajo colaborativo.
 </th>
 <th>
 av1:<br>
@@ -441,6 +453,7 @@ Como equipo, establecimos metas claras en el Sprint Planning 4 (13 story points 
 </table>
 
 <div style="page-break-before: always;"></div>
+
 
 # Capítulo I: Introducción
 
@@ -628,6 +641,46 @@ Debe mostrar la información importante de manera comprensible y responder rápi
 9. **El módulo de Perfil y Configuración permitirá** actualizar la información personal del usuario y los datos del negocio, manteniendo la información administrativa actualizada.
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
+
+En esta sección se presentan las hipótesis de Lean UX de PetStock, elaboradas a partir de las Business Outcome Assumptions, User Outcome and Benefit Assumptions y Feature Assumptions definidas anteriormente. Estas hipótesis relacionan los resultados de negocio esperados con las necesidades de nuestros User Personas, Eduardo Salazar y Ximena Díaz, y las funcionalidades propuestas para la plataforma.
+
+**Hipótesis 1: Gestión de productos**
+
+Creemos que lograremos reducir en al menos un 30 % el tiempo dedicado a las tareas administrativas si Eduardo Salazar y Ximena Díaz pueden registrar, editar, organizar y consultar sus productos de manera eficiente con la funcionalidad de gestión de productos de PetStock.
+
+**Hipótesis 2: Módulo de inventario**
+
+Creemos que lograremos reducir en al menos un 20 % los quiebres de stock si Eduardo Salazar y Ximena Díaz obtienen un mayor control sobre las existencias disponibles con el módulo de inventario, mediante el registro de entradas y salidas de productos.
+
+**Hipótesis 3: Alertas de stock mínimo**
+
+Creemos que lograremos reducir en al menos un 20 % los quiebres de stock si Eduardo Salazar y Ximena Díaz identifican oportunamente los productos que necesitan reposición con el sistema de alertas de stock mínimo.
+
+**Hipótesis 4: Módulo de ventas**
+
+Creemos que lograremos reducir en al menos un 4.7.1. Class Diagrams30 % el tiempo dedicado a las tareas administrativas si Eduardo Salazar y Ximena Díaz pueden registrar sus ventas de manera rápida y ordenada con el módulo de ventas de PetStock.
+
+**Hipótesis 5: Módulo de clientes**
+
+Creemos que lograremos aumentar la retención de clientes de PetStock en al menos un 20 % si Eduardo Salazar y Ximena Díaz pueden organizar la información de sus compradores y consultar su historial de compras con el módulo de clientes.
+
+**Hipótesis 6: Módulo de reportes**
+
+Creemos que lograremos que al menos el 70 % de nuestros clientes utilice PetStock de manera recurrente durante su jornada laboral si Eduardo Salazar y Ximena Díaz pueden analizar el comportamiento de sus ventas, compras e inventario y tomar mejores decisiones con el módulo de reportes.
+
+**Hipótesis 7: Dashboard**
+
+Creemos que lograremos que al menos el 70 % de nuestros clientes utilice PetStock de manera recurrente durante su jornada laboral si Eduardo Salazar y Ximena Díaz pueden conocer rápidamente la situación de sus negocios con un Dashboard que centralice los indicadores de ventas, inventario y alertas.
+
+**Hipótesis 8: Interfaz sencilla y navegación organizada**
+
+Creemos que lograremos que al menos el 10 % de los usuarios interesados se convierta en clientes de pago si Eduardo Salazar y Ximena Díaz pueden acceder y gestionar la información de sus negocios sin requerir conocimientos técnicos avanzados con una interfaz sencilla, intuitiva y una navegación organizada.
+
+**Hipótesis 9: Módulo de Perfil y Configuración**
+
+Creemos que lograremos mantener una tasa de cancelación mensual inferior al 10 % si Eduardo Salazar y Ximena Díaz pueden gestionar sus datos personales y preferencias para adaptar la plataforma a sus necesidades con el módulo de Perfil y Configuración.
+
+Estas hipótesis permitirán orientar la validación de PetStock mediante entrevistas, pruebas de usabilidad y la evaluación de los indicadores de negocio establecidos, con el propósito de comprobar si las funcionalidades propuestas generan los beneficios esperados para nuestros segmentos objetivo.
 
 #### 1.2.2.4. Lean UX Canvas.
 
@@ -846,7 +899,7 @@ Las entrevistas constituyen la principal técnica de investigación cualitativa 
   </tr>
   <tr>
     <td><b>Enlace (Anexo n.º –)</b></td>
-    <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQBNWv2B8S8OTZJPggxgAslPAarxSqgp5bYKIKIhboc4k9c?e=6F0Lb0&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Entrevista 2-Seg 1</a></td>
+    <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQBNWv2B8S8OTZJPggxgAslPAaXqxPBSUsBy7Y1A-bsLn_M">Entrevista 2-Seg 1</a></td>
   </tr>
   <tr>
     <td><b>Resumen</b></td>
@@ -960,7 +1013,7 @@ Las entrevistas constituyen la principal técnica de investigación cualitativa 
   </tr>
   <tr>
     <td><b>Enlace (Anexo n.º –)</b></td>
-    <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQBdCYPW_kzGR6SmaSAEX7eXAVf6hgWV6JKt2k18xJmRAIE?e=O2wXFK&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Entrevista 5-Seg 2</a></td>
+    <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQBdCYPW_kzGR6SmaSAEX7eXAVf6hgWV6JKt2k18xJmRAIE">Entrevista 5-Seg 2</a></td>
   </tr>
   <tr>
     <td><b>Resumen</b></td>
@@ -1910,10 +1963,28 @@ El diagrama presenta la descomposición interna del container RESTful API en 9 C
 Los diagramas de clases representan la estructura interna, los atributos, los métodos y las relaciones de las entidades, stores, componentes y servicios de la API que sustentan la lógica de negocio de PetStock.
 
 #### Bounded Context 1: Identity & Access Management
-Agrupa los componentes, stores, entidades y servicios encargados de la autenticación, el registro de cuentas y la gestión de sesiones de los usuarios en la plataforma.
 
-![Identity & Access Bounded Context](assets/ClassDiagrams/Bounded-Context1.png)
+Agrupa los componentes, stores, entidades y servicios encargados de la autenticación, el registro de cuentas, la gestión de sesiones y el control de acceso de los usuarios en la plataforma PetStock.
 
+Durante el Sprint 4, se actualizó el diagrama de clases de este Bounded Context para incorporar los nuevos componentes de seguridad implementados en el backend, manteniendo la arquitectura por capas y los principios de Domain-Driven Design (DDD).
+
+Los principales componentes incorporados son:
+
+- **IHashingService:** interfaz que define las operaciones de hashing y verificación de contraseñas.
+- **HashingService:** implementación del servicio de hashing mediante BCrypt, evitando el almacenamiento de contraseñas en texto plano.
+- **ITokenService:** interfaz que define las operaciones de generación y validación de tokens JWT.
+- **TokenService:** servicio responsable de generar y validar los tokens de acceso de los usuarios.
+- **TokenSettings:** clase encargada de gestionar la configuración de seguridad de los tokens JWT.
+- **RequestAuthorizationMiddleware:** componente encargado de validar los tokens recibidos en las peticiones HTTP e identificar al usuario autenticado.
+- **RequestAuthorizationMiddlewareExtensions:** extensión que permite registrar el middleware en el pipeline de la aplicación.
+- **AuthorizeAttribute:** atributo encargado de restringir el acceso a los endpoints protegidos.
+- **AllowAnonymousAttribute:** atributo que permite el acceso público a las operaciones de registro e inicio de sesión.
+
+El siguiente diagrama presenta las clases originales del frontend y los componentes actualizados del backend. Los elementos resaltados en verde corresponden a las nuevas funcionalidades de autenticación y seguridad implementadas durante el Sprint 4.
+
+![Identity & Access Management Updated Class Diagram](assets/ClassDiagrams/new_Bounded-Context1.png)
+
+Esta implementación permite proteger los servicios REST de PetStock mediante autenticación JWT y mejorar la seguridad de las credenciales de los usuarios mediante BCrypt. Su funcionamiento fue validado mediante pruebas locales utilizando Scalar y MySQL. La integración final con el frontend y el despliegue se encuentran pendientes de coordinación con el equipo.
 #### Bounded Context 2: Catalog & Supplier Management
 Administra el catálogo general de productos, la clasificación por categorías y el registro de los proveedores encargados de abastecer la tienda.
 
@@ -1958,10 +2029,29 @@ Administra los datos personales del perfil del usuario, las preferencias del sis
 
 ## 4.8. Database Design
 
+## 4.8. Database Design
+
 ### 4.8.1. Database Diagrams
+
 El diseño de la base de datos de PetStock se ha estructurado de forma relacional y normalizada, reflejando de manera directa las entidades, atributos y relaciones definidos en el modelado por dominios (DDD) y los diagramas de clases del sistema. La arquitectura relacional integra 19 tablas principales que permiten gestionar de forma centralizada la seguridad, el catálogo de productos, el inventario en tiempo real, el punto de venta (POS), la gestión de clientes (CRM), las órdenes de compra a proveedores, las operaciones de caja y los reportes analíticos del negocio.
 
 El esquema de la base de datos es generado automáticamente por Entity Framework Core a partir del modelo de dominio definido en el código, mediante la migración `InitialSchema`. Todos los nombres de tablas siguen la convención snake_case en plural (por ejemplo, `products`, `stock_alerts`, `purchase_orders`), y cada tabla incluye los campos de auditoría `created_at` y `updated_at`, los cuales son completados automáticamente por el sistema en cada operación de creación o actualización.
+
+Durante el Sprint 4, se incorporaron mejoras de seguridad en el Bounded Context Identity & Access Management (IAM), mediante la implementación de hashing de contraseñas con BCrypt y autenticación mediante JSON Web Tokens (JWT).
+
+Estas mejoras utilizan la estructura existente de las siguientes tablas:
+
+- **users:** el campo `password`, definido como `VARCHAR(255)`, almacena el hash generado mediante BCrypt para las nuevas cuentas, evitando guardar sus contraseñas en texto plano. Los hashes generados durante las pruebas tienen una longitud de 60 caracteres.
+
+- **sessions:** el campo `token`, definido como `VARCHAR(255)`, almacena el token JWT generado después de un inicio de sesión exitoso. El campo `expires_at` registra su fecha y hora de expiración, mientras que `user_id` establece la relación con el usuario correspondiente. Los tokens generados tienen una vigencia de ocho horas.
+
+La relación entre las tablas `users` y `sessions` se mantiene como uno a muchos (1:N), permitiendo asociar múltiples sesiones a un mismo usuario.
+
+No fue necesario modificar la estructura de la base de datos ni generar nuevas migraciones para esta implementación, debido a que los campos existentes son compatibles con el almacenamiento de los hashes BCrypt y los tokens JWT generados actualmente.
+
+La implementación fue validada en una base de datos local de pruebas mediante MySQL Workbench y Scalar, comprobando el registro de usuarios, el almacenamiento de contraseñas mediante hashing, la generación de tokens JWT y el acceso a endpoints protegidos.
+
+Las cuentas antiguas que aún contienen contraseñas en texto plano requieren un proceso de migración o restablecimiento de credenciales antes de utilizar el nuevo mecanismo de autenticación.
 
 A continuación, se presenta el diagrama completo de la base de datos con las 19 tablas y sus llaves foráneas, organizado a partir de los bounded contexts del sistema:
 
@@ -3222,7 +3312,95 @@ El tablero mostrado refleja **16 tareas** planificadas para el cierre del proyec
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
-<!-- Pendiente (Integrante 2) -->
+Durante el Sprint 4, el equipo de Nexora incorporó mejoras en la seguridad de los Web Services de PetStock mediante la implementación del hashing de contraseñas con BCrypt y la autenticación mediante JSON Web Tokens (JWT) en el Bounded Context Identity & Access Management (IAM).
+
+Esta implementación permite realizar el registro de usuarios y el inicio de sesión mediante endpoints públicos, mientras que los demás servicios REST protegidos requieren un token JWT válido para acceder a sus recursos.
+
+La documentación de los Web Services se realiza mediante OpenAPI y Scalar, herramientas que permiten visualizar los endpoints disponibles, los métodos HTTP, los parámetros de entrada y las estructuras de respuesta de cada servicio.
+
+**Documentación de los Web Services**
+
+- Entorno local: http://localhost:5238/scalar/
+- Entorno de producción: https://petstock-web-services.onrender.com/scalar
+- Repositorio Backend: https://github.com/1ASI0730-2620-8074-PetStock/Backend
+
+**Endpoints de autenticación y autorización**
+
+| Endpoint | Verbo HTTP | Sintaxis | Parámetros | Response |
+|---|---|---|---|---|
+| Registro de usuario | POST | /api/v1/users | firstName, lastName, email, password, phone, role | 201 Created |
+| Inicio de sesión | POST | /api/v1/sessions | email, password | 201 Created / 401 Unauthorized |
+| Consulta de productos | GET | /api/v1/products | Authorization: Bearer {token} | 200 OK / 401 Unauthorized |
+| Servicios REST protegidos | GET, POST, PUT, DELETE | /api/v1/... | Token JWT y parámetros correspondientes a cada operación | Respuesta según la operación / 401 Unauthorized |
+
+**Evidencias de funcionamiento de los Web Services**
+
+Las siguientes evidencias corresponden a las pruebas realizadas durante el Sprint 4 utilizando Scalar y una base de datos MySQL en el entorno local.
+
+##### Inicio de sesión exitoso
+
+Se realizó una petición POST al endpoint `/api/v1/sessions` utilizando las credenciales de un usuario previamente registrado.
+
+El servidor respondió con el código HTTP 201 Created, retornando el identificador de la sesión, el identificador del usuario, el token JWT y su fecha de expiración.
+
+Esta prueba permitió verificar el funcionamiento del mecanismo de autenticación implementado.
+
+![Successful JWT Sign In](assets/sprint-4/iam-sign-in.png)
+
+##### Acceso a un endpoint protegido sin token JWT
+
+Se realizó una petición GET al endpoint `/api/v1/products` sin proporcionar el encabezado Authorization.
+
+El servidor respondió con el código HTTP 401 Unauthorized, demostrando que el mecanismo de seguridad restringe el acceso a los recursos protegidos cuando no se presenta un token de autenticación válido.
+
+![Unauthorized Request Without JWT](assets/sprint-4/iam-without-token.png)
+
+##### Acceso a un endpoint protegido con token JWT
+
+Se realizó nuevamente una petición GET al endpoint `/api/v1/products`, incorporando el token JWT obtenido durante el inicio de sesión mediante el encabezado `Authorization: Bearer {token}`.
+
+El servidor respondió con el código HTTP 200 OK, permitiendo el acceso al recurso solicitado. La respuesta contiene una lista vacía debido a que la base de datos de pruebas no contaba con productos registrados.
+
+Esta prueba permitió comprobar el correcto funcionamiento del middleware de autorización y la validación de tokens JWT.
+
+![Authorized Request With JWT](assets/sprint-4/iam-with-token.png)
+
+**Resultados de las pruebas realizadas**
+
+| Prueba | Resultado esperado | Resultado obtenido | Estado |
+|---|---|---|---|
+| Registro de usuario | 201 Created | 201 Created | Exitoso |
+| Hashing de contraseña con BCrypt | Hash de 60 caracteres | Hash de 60 caracteres | Exitoso |
+| Inicio de sesión con credenciales correctas | 201 Created y token JWT | 201 Created y token JWT | Exitoso |
+| Inicio de sesión con contraseña incorrecta | 401 Unauthorized | 401 Unauthorized | Exitoso |
+| Acceso a productos sin token JWT | 401 Unauthorized | 401 Unauthorized | Exitoso |
+| Acceso a productos con token JWT inválido | 401 Unauthorized | 401 Unauthorized | Exitoso |
+| Acceso a productos con token JWT válido | 200 OK | 200 OK | Exitoso |
+| Pruebas unitarias | 14 pruebas exitosas | 14 de 14 | Exitoso |
+| Pruebas de aceptación | 5 pruebas exitosas | 5 de 5 | Exitoso |
+
+**Development Evidence — Backend IAM**
+
+La implementación de autenticación mediante JWT y hashing de contraseñas mediante BCrypt se desarrolló en la rama `feature/iam-jwt-authentication` y posteriormente se integró en la rama `develop` del repositorio Backend de PetStock.
+
+Los cambios realizados fueron organizados mediante Conventional Commits, manteniendo la trazabilidad de las funcionalidades implementadas durante el Sprint 4.
+
+| Commit ID | Commit Message |
+|---|---|
+| 21b9184 | chore(iam): add bcrypt and jwt packages |
+| 746cae6 | feat(iam): add hashing and token service contracts |
+| 8397b37 | feat(iam): add bcrypt hashing and jwt token services |
+| b489cc1 | feat(iam): hash passwords and issue jwt on sign in |
+| e1efe5d | feat(iam): add request authorization middleware |
+| 949270f | feat(iam): require authentication on web services endpoints |
+| 9f934ac | docs(iam): add authorization header to sample requests |
+| 8bea60d | docs(iam): update changelog for jwt authentication |
+
+Los resultados obtenidos durante las pruebas permitieron comprobar el funcionamiento de la autenticación mediante JWT, la protección de los endpoints REST y el almacenamiento seguro de las contraseñas mediante BCrypt.
+
+Estas mejoras fortalecen la seguridad de los Web Services de PetStock y contribuyen a proteger el acceso a los recursos de la plataforma.
+
+La validación de estas funcionalidades en el entorno de producción se encuentra pendiente de la configuración y el redespliegue correspondiente.
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
