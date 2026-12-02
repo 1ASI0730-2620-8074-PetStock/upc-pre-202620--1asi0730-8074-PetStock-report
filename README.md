@@ -645,7 +645,7 @@ Creemos que lograremos reducir en al menos un 20 % los quiebres de stock si Edua
 
 **Hipótesis 4: Módulo de ventas**
 
-Creemos que lograremos reducir en al menos un 30 % el tiempo dedicado a las tareas administrativas si Eduardo Salazar y Ximena Díaz pueden registrar sus ventas de manera rápida y ordenada con el módulo de ventas de PetStock.
+Creemos que lograremos reducir en al menos un 4.7.1. Class Diagrams30 % el tiempo dedicado a las tareas administrativas si Eduardo Salazar y Ximena Díaz pueden registrar sus ventas de manera rápida y ordenada con el módulo de ventas de PetStock.
 
 **Hipótesis 5: Módulo de clientes**
 
@@ -1950,10 +1950,28 @@ El diagrama presenta la descomposición interna del container RESTful API en 9 C
 Los diagramas de clases representan la estructura interna, los atributos, los métodos y las relaciones de las entidades, stores, componentes y servicios de la API que sustentan la lógica de negocio de PetStock.
 
 #### Bounded Context 1: Identity & Access Management
-Agrupa los componentes, stores, entidades y servicios encargados de la autenticación, el registro de cuentas y la gestión de sesiones de los usuarios en la plataforma.
 
-![Identity & Access Bounded Context](assets/ClassDiagrams/Bounded-Context1.png)
+Agrupa los componentes, stores, entidades y servicios encargados de la autenticación, el registro de cuentas, la gestión de sesiones y el control de acceso de los usuarios en la plataforma PetStock.
 
+Durante el Sprint 4, se actualizó el diagrama de clases de este Bounded Context para incorporar los nuevos componentes de seguridad implementados en el backend, manteniendo la arquitectura por capas y los principios de Domain-Driven Design (DDD).
+
+Los principales componentes incorporados son:
+
+- **IHashingService:** interfaz que define las operaciones de hashing y verificación de contraseñas.
+- **HashingService:** implementación del servicio de hashing mediante BCrypt, evitando el almacenamiento de contraseñas en texto plano.
+- **ITokenService:** interfaz que define las operaciones de generación y validación de tokens JWT.
+- **TokenService:** servicio responsable de generar y validar los tokens de acceso de los usuarios.
+- **TokenSettings:** clase encargada de gestionar la configuración de seguridad de los tokens JWT.
+- **RequestAuthorizationMiddleware:** componente encargado de validar los tokens recibidos en las peticiones HTTP e identificar al usuario autenticado.
+- **RequestAuthorizationMiddlewareExtensions:** extensión que permite registrar el middleware en el pipeline de la aplicación.
+- **AuthorizeAttribute:** atributo encargado de restringir el acceso a los endpoints protegidos.
+- **AllowAnonymousAttribute:** atributo que permite el acceso público a las operaciones de registro e inicio de sesión.
+
+El siguiente diagrama presenta las clases originales del frontend y los componentes actualizados del backend. Los elementos resaltados en verde corresponden a las nuevas funcionalidades de autenticación y seguridad implementadas durante el Sprint 4.
+
+![Identity & Access Management Updated Class Diagram](assets/ClassDiagrams/new_Bounded-Context1.png)
+
+Esta implementación permite proteger los servicios REST de PetStock mediante autenticación JWT y mejorar la seguridad de las credenciales de los usuarios mediante BCrypt. Su funcionamiento fue validado mediante pruebas locales utilizando Scalar y MySQL. La integración final con el frontend y el despliegue se encuentran pendientes de coordinación con el equipo.
 #### Bounded Context 2: Catalog & Supplier Management
 Administra el catálogo general de productos, la clasificación por categorías y el registro de los proveedores encargados de abastecer la tienda.
 
