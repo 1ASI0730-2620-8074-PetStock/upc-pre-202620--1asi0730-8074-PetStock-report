@@ -348,7 +348,10 @@ tb1:<br>
 Contribuí en  el bounded context de Catalog & Inventory dentro del Sprint 2, implementando el formulario de registro de productos con sus validaciones y la vista de alertas de stock bajo. Verifiqué de forma integral el funcionamiento de la Web Application junto con la Fake API embebida por el equipo, identificando y corrigiendo inconsistencias en el mapeo de datos entre los endpoints y las entidades del dominio (catálogo, inventario y proveedores). Coordiné con mis compañeros la integración de mis módulos con el dashboard y el resto de la aplicación, asegurando que la navegación y el diseño fueran consistentes con lo desarrollado por el equipo.
 <br><br>
 av2:<br>
-Durante el Sprint 3, lideré la implementación del backend REST de los bounded contexts de Catalog e Inventory (proveedores, productos, inventario y alertas de stock), coordinando con el equipo la definición de los contratos de API para mantener compatibilidad con el frontend construido en sprints anteriores. Apoyé además en la verificación de la integración de mis endpoints con el resto del sistema, validando de forma conjunta que el flujo completo (frontend, backend y base de datos) funcionara correctamente.
+Durante el Sprint 3, lideré la implementación del backend REST de los bounded contexts de Catalog e Inventory (proveedores, productos, inventario y alertas de stock), coordinando con el equipo la definición de los contratos de API para mantener compatibilidad con el frontend construido en sprints anteriores.Apoyé además en la verificación de la integración de mis endpoints con el resto del sistema, validando de forma conjunta que el flujo completo (frontend, backend y base de datos) funcionara correctamente.
+<br><br>
+tb2:<br>
+Durante esta entrega final, asumí la responsabilidad técnica de construir el proyecto de pruebas automatizadas del backend y la vista de Gestión de Turnos de Caja en el frontend, coordinando con mis compañeros la verificación de los endpoints ya existentes antes de integrar mi módulo. Además, lideré la reescritura del capítulo de Conclusiones y recomendaciones, contrastando los resultados reales de la validación con las hipótesis planteadas al inicio del proyecto.
 <br><br>
 Quispe Palomino, Tony Jhunior<br>
 av1:<br>
@@ -426,6 +429,9 @@ Apliqué el flujo de trabajo colaborativo establecido por el equipo (ramas por f
 <br><br>
 av2:<br>
 Planifiqué y completé dentro del plazo establecido el desarrollo de los 13 endpoints asignados a mi bounded context, siguiendo el flujo de trabajo del equipo (ramas feature, Pull Requests y Conventional Commits), y validé exhaustivamente cada endpoint mediante pruebas manuales (.http) antes de integrarlo a develop. Conecté el frontend de Catalog e Inventory a la API real, reemplazando la Fake API utilizada hasta el Sprint 2, y documenté el diagrama de base de datos actualizado (sección 4.8.1) con las 19 tablas generadas por el esquema real.
+<br><br>
+tb2:<br>
+Planifiqué y completé dentro del plazo establecido las tres tareas de mi paquete (pruebas del backend, vista de Caja en el frontend y las secciones del informe), siguiendo el flujo de trabajo del equipo (ramas feature, Pull Requests y Conventional Commits). Verifiqué exhaustivamente el funcionamiento end-to-end de mi módulo antes de integrarlo, documentando los resultados para mantener informado al equipo sobre el estado real de la entrega.
 <br><br>
 Quispe Palomino, Tony Jhunior<br>
 av1:<br>
@@ -2114,6 +2120,23 @@ Para mantener un historial claro, consistente y facilitar la generación automá
   *(ej. `docs(chapter5): add software configuration management sections`)*
 * **`style`**: Cambios de formato que no afectan la lógica del código (espacios, indentación, etc.)
 
+**Estrategia de Pruebas (Testing)**
+Para garantizar la calidad y estabilidad de los Web Services, el proyecto incorpora un proyecto de pruebas automatizadas (`PetStock.API.Tests`) basado en el framework **xUnit**, ubicado en el repositorio de Backend. Este proyecto contiene dos tipos de pruebas:
+* **Pruebas unitarias**: validan la lógica de negocio de los agregados de dominio (Inventory, Cash Shifts, Sales) de forma aislada, sin depender de la base de datos.
+* **Pruebas de aceptación**: ejecutan peticiones HTTP reales contra una instancia en ejecución de la API para validar los flujos principales del sistema (registro, inicio de sesión, consulta y creación de productos), identificadas mediante la categoría `Acceptance`.
+
+Para ejecutar las pruebas localmente:
+```bash
+# Ejecutar todas las pruebas
+dotnet test
+
+# Ejecutar solo las pruebas unitarias
+dotnet test --filter "Category!=Acceptance"
+
+# Ejecutar solo las pruebas de aceptación (requiere la API corriendo en localhost)
+dotnet test --filter "Category=Acceptance"
+```
+
 ### 5.1.3. Source Code Style Guide & Conventions
 
 Para el desarrollo de la solución, el equipo adopta estrictamente el idioma inglés para toda la nomenclatura del código fuente como variables, clases, métodos, archivos y comentarios en los lenguajes utilizados: HTML, CSS, JavaScript y C#. Además, se adoptan las siguientes convenciones estándar de la industria para asegurar la calidad y mantenibilidad del software:
@@ -3309,8 +3332,67 @@ El tablero mostrado refleja **16 tareas** planificadas para el cierre del proyec
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
-<!-- Pendiente (Integrante 3) -->
+Durante el Sprint 4, el equipo incorporó autenticación obligatoria mediante JSON Web Tokens y hashing de contraseñas con BCrypt en los Web Services, junto con un proyecto de pruebas automatizadas (`PetStock.API.Tests`) basado en xUnit. En paralelo, la Web Application integró la vista de Gestión de Turnos de Caja, el módulo de Clientes, el servicio de tipo de cambio, y el rediseño de las vistas de Login y registro; mientras que la Landing Page incorporó una sección de videos junto con un rediseño visual completo. Todo el trabajo se realizó en ramas `feature/*` o `fix/*` creadas desde `develop`, integradas mediante Pull Requests.
 
+
+**Web Services (Backend)**
+
+| Repository | Branch | Commit Id | Commit Message | Autor | Committed on |
+|---|---|---|---|---|---|
+| Backend | feature/web-services-tests | fabdee3 | test(shared): add web services test project | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Backend | feature/web-services-tests | 89a275e | test(inventory): add product stock unit tests | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Backend | feature/web-services-tests | e74eef7 | test(cash-shifts): add cash shift and reconciliation unit tests | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Backend | feature/web-services-tests | c9e2db9 | test(sales): add sale unit tests | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Backend | feature/web-services-tests | f354044 | test(shared): add http acceptance tests for main scenarios | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Backend | feature/web-services-tests | d58b5b7 | docs(shared): document how to run the tests | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | 21b9184 | chore(iam): add bcrypt and jwt packages | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | 746cae6 | feat(iam): add hashing and token service contracts | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | 8397b37 | feat(iam): add bcrypt hashing and jwt token services | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | b489cc1 | feat(iam): hash passwords and issue jwt on sign in | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | e1efe5d | feat(iam): add request authorization middleware | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | 949270f | feat(iam): require authentication on web services endpoints | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | 9f934ac | docs(iam): add authorization header to sample requests | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | 8bea60d | docs(iam): update changelog for jwt authentication | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | release/2.0.0 | 52a0c35 | chore(release): bump web services version to 2.0.0 | Valladolid Jiménez, Arturo Fernando | 02/12/2026 |
+| Backend | fix/supplier-phone-comment | c2cc729 | docs(catalog): update supplier phone comment | Valladolid Jiménez, Arturo Fernando | 02/12/2026 |
+
+**Web Application (Frontend)**
+
+| Repository | Branch | Commit Id | Commit Message | Autor | Committed on |
+|---|---|---|---|---|---|
+| Frontend | feature/api-authorization-header | d7c3126 | feat(shared): send bearer token on every api request | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/api-authorization-header | a882cbf | feat(shared): redirect to login when the session expires | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/api-authorization-header | 0e17d8b | fix(iam): send token when loading the signed in user and translate messages | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/catalog-exchange-rate | fa27cd0 | feat(catalog): add exchange rate api service | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/catalog-exchange-rate | 5c82ae2 | feat(catalog): show product prices in us dollars | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/customers-view | 8cec552 | feat(customers): add customers module with purchase history | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/terms-and-segment-welcome | 655fa76 | chore(shared): remove empty placeholder views | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/terms-and-segment-welcome | 118f547 | feat(shared): add terms and conditions view and app footer | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/terms-and-segment-welcome | 480cb11 | feat(iam): show segment welcome message on register | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | fix/accessibility-attributes | 664d0ea | fix(shared): improve accessibility attributes | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/cash-shifts-view | 8c94bd4 | feat(cash-shifts): add cash shift entities and api service | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Frontend | feature/cash-shifts-view | f77d99c | feat(cash-shifts): add cash shifts store | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Frontend | feature/cash-shifts-view | d1937db | feat(cash-shifts): add cash shifts view with open and close flow | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Frontend | feature/cash-shifts-view | 1755ed0 | feat(cash-shifts): add cash shifts route, menu item and translations | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Frontend | feature/login-redesign | 740483c | feat(iam): redesign login view with an animated paw of crates | Valladolid Jiménez, Arturo Fernando | 02/12/2026 |
+| Frontend | feature/login-redesign | 1b55835 | feat(iam): apply the login design to the register view | Valladolid Jiménez, Arturo Fernando | 02/12/2026 |
+| Frontend | feature/login-redesign | 983167b | style(iam): remove left border from segment welcome message | Valladolid Jiménez, Arturo Fernando | 02/12/2026 |
+| Frontend | release/1.1.0 | b93759a | chore(release): bump web application version to 1.1.0 | Valladolid Jiménez, Arturo Fernando | 02/12/2026 |
+
+**Landing Page**
+
+| Repository | Branch | Commit Id | Commit Message | Autor | Committed on |
+|---|---|---|---|---|---|
+| LandingPage | fix/i18n-header | acc77f4 | fix(i18n): update module header with the project name | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| LandingPage | feature/landing-visual-redesign | dc15ccb | feat(landing): redesign landing page visual structure | Mendoza Boluarte, Pierre Alessandro | 01/12/2026 |
+| LandingPage | feature/landing-visual-redesign | 9afcd3d | feat(landing): add problem section and improve visual layout | Mendoza Boluarte, Pierre Alessandro | 01/12/2026 |
+| LandingPage | feature/landing-visual-redesign | c248afd | feat(landing): add testimonials | Mendoza Boluarte, Pierre Alessandro | 01/12/2026 |
+| LandingPage | feature/landing-visual-redesign | 0f68978 | feat(landing): improve i18n footer videos and accessibility | Mendoza Boluarte, Pierre Alessandro | 01/12/2026 |
+| LandingPage | feature/landing-visual-redesign | fdbd162 | feat: add PetStock landing assets | Mendoza Boluarte, Pierre Alessandro | 02/12/2026 |
+| LandingPage | feature/landing-visual-redesign | a5ad338 | style: redesign landing page and responsive layout | Mendoza Boluarte, Pierre Alessandro | 02/12/2026 |
+| LandingPage | feature/landing-visual-redesign | 6a8331e | feat: update landing page content and interactions | Mendoza Boluarte, Pierre Alessandro | 02/12/2026 |
+| LandingPage | feature/landing-visual-redesign | 431655f | docs: update landing page documentation | Mendoza Boluarte, Pierre Alessandro | 02/12/2026 |
+| LandingPage | feature/landing-visual-redesign | 5b4047e | feat: add product video | Mendoza Boluarte, Pierre Alessandro | 02/12/2026 |
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
 En el Sprint 4, la Web Application de PetStock pasó a la versión 1.1.0 y se integró con la versión 2.0.0 de los Web Services, que ahora exigen autenticación con JSON Web Tokens (JWT). También se incorporó un servicio externo de terceros, ExchangeRate-API, para mostrar precios referenciales en dólares, y se agregaron las vistas de Caja, Clientes y Términos y condiciones.
@@ -4014,14 +4096,18 @@ En general, PetStock presenta una estructura que permite realizar los principale
 
 ### Conclusiones
 
-<!-- Pendiente (Integrante 3): reescribir contrastando problem statement, assumptions e hypothesis statements con los resultados de la validación -->
+- La validación con usuarios confirmó el problem statement planteado al inicio del proyecto: el 100% de los dueños de tienda entrevistados, en ambos segmentos objetivo, declaró no contar con un sistema digital para gestionar su inventario, ventas y clientes, dependiendo de cuadernos, hojas de cálculo desconectadas o incluso de la memoria del propio dueño (como en el caso de Gabriela Díaz, en el segmento de boutiques premium). Esto confirma que la brecha identificada en los Lean UX Problem Statements responde a una necesidad real y no a un supuesto sin verificar.
+- Las hypothesis statements relacionadas con el control de inventario se validaron con datos concretos: Araceli reportó hasta 3 quiebres de stock semanales y Mateo al menos 1, confirmando que el módulo de alertas de stock mínimo es la funcionalidad más crítica y demandada, tal como se planteó en el Lean UX Canvas (reducir en 20% los quiebres de stock). De forma similar, la lentitud en el cierre de caja fue mencionada por el 100% de los entrevistados del segmento 1, lo que valida la hipótesis sobre el módulo de ventas y respalda directamente la incorporación de la funcionalidad de Gestión de Turnos de Caja implementada en esta entrega, al automatizar el cálculo del monto esperado y reducir el tiempo del cuadre manual.
+- En el segmento 2 (tiendas premium), las entrevistas revelaron una disposición total a migrar hacia una plataforma en la nube, siempre que sea intuitiva y no requiera entrenamientos complejos, confirmando la assumption de negocio sobre la adopción digital. Sin embargo, la ausencia de atributos específicos para productos premium (marca, edición limitada), identificada en la evaluación heurística, muestra que algunas feature assumptions deben refinarse para este segmento en una futura iteración.
 
 - El proyecto PetStock responde de forma efectiva a las brechas digitales y operativas de las MYPEs y tiendas boutique del sector de mascotas en el Perú. A través de un enfoque centrado en el usuario, la plataforma resuelve problemas críticos como el desabastecimiento, la falta de control de lotes y las ineficiencias de la gestión manual mediante una arquitectura ágil, accesible y optimizada para dispositivos móviles. La definición del diseño —sustentada en principios de usabilidad, patrones de escaneo visual y accesos directos desde el Dashboard— garantiza rutas cortas para tareas cotidianas como ventas, consulta de stock y reposición directa con proveedores. Además, la planificación por Sprints y la estructuración del repositorio bajo estándares de control de versiones aseguran una base técnica escalable, colaborativa y lista para la puesta en producción.
 - El desarrollo del Frontend para el sistema PetStock logró consolidar un ecosistema visual integral, moderno e intuitivo, orientado a optimizar la gestión operativa de tiendas de mascotas. A través de la maquetación y dinamización de sus pantallas principales, se construyó un flujo de usuario homogéneo y fluido que abarca todo el ciclo de negocio
 
 ### Recomendaciones
 
-<!-- Pendiente (Integrante 3): recomendaciones sobre los siguientes pasos del roadmap -->
+- Dado que las alertas de stock mínimo fueron validadas como la funcionalidad más crítica por los usuarios (hasta 3 quiebres de stock semanales reportados), se recomienda priorizar en el roadmap la incorporación de notificaciones automáticas vía correo electrónico o push, en lugar de depender solo de la revisión manual del Dashboard.
+- Se recomienda incorporar atributos adicionales al catálogo de productos (marca, edición limitada, fecha de vencimiento), identificados como necesarios tanto en la evaluación heurística como en las entrevistas del segmento de tiendas premium, para ampliar la adopción en ese segmento específico.
+- Se recomienda extender el módulo de Gestión de Turnos de Caja con reportes históricos de diferencias (sobrantes/faltantes) por usuario, dado que el cierre de caja fue identificado como uno de los procesos más lentos y propensos a error en ambos segmentos entrevistados.
 
 - Se recomienda mantener una constante recolección de feedback directo de los administradores y personal de las tiendas de mascotas durante sus primeras semanas de uso. Esto permitirá realizar ajustes rápidos en la interfaz, simplificar aún más los pasos del Dashboard y garantizar que la plataforma se adapte perfectamente al ritmo de trabajo diario de las MYPEs.
 - Se recomienda continuar con la evolución del sistema PetStock implementando un plan de pruebas de integración continua (CI/CD) para garantizar la estabilidad de las comunicaciones entre las pantallas del Frontend y la API del Backend. Asimismo, se aconseja optimizar el módulo de almacenamiento de imágenes e inventarios mediante servicios en la nube (como AWS S3 o Cloudinary) para acelerar la carga de los catálogos de productos y reportes, escalando la infraestructura hacia una PWA (Progressive Web App) que permita al personal operar el sistema de ventas desde dispositivos móviles en el punto de venta.
