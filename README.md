@@ -2016,10 +2016,29 @@ Administra los datos personales del perfil del usuario, las preferencias del sis
 
 ## 4.8. Database Design
 
+## 4.8. Database Design
+
 ### 4.8.1. Database Diagrams
+
 El diseño de la base de datos de PetStock se ha estructurado de forma relacional y normalizada, reflejando de manera directa las entidades, atributos y relaciones definidos en el modelado por dominios (DDD) y los diagramas de clases del sistema. La arquitectura relacional integra 19 tablas principales que permiten gestionar de forma centralizada la seguridad, el catálogo de productos, el inventario en tiempo real, el punto de venta (POS), la gestión de clientes (CRM), las órdenes de compra a proveedores, las operaciones de caja y los reportes analíticos del negocio.
 
 El esquema de la base de datos es generado automáticamente por Entity Framework Core a partir del modelo de dominio definido en el código, mediante la migración `InitialSchema`. Todos los nombres de tablas siguen la convención snake_case en plural (por ejemplo, `products`, `stock_alerts`, `purchase_orders`), y cada tabla incluye los campos de auditoría `created_at` y `updated_at`, los cuales son completados automáticamente por el sistema en cada operación de creación o actualización.
+
+Durante el Sprint 4, se incorporaron mejoras de seguridad en el Bounded Context Identity & Access Management (IAM), mediante la implementación de hashing de contraseñas con BCrypt y autenticación mediante JSON Web Tokens (JWT).
+
+Estas mejoras utilizan la estructura existente de las siguientes tablas:
+
+- **users:** el campo `password`, definido como `VARCHAR(255)`, almacena el hash generado mediante BCrypt para las nuevas cuentas, evitando guardar sus contraseñas en texto plano. Los hashes generados durante las pruebas tienen una longitud de 60 caracteres.
+
+- **sessions:** el campo `token`, definido como `VARCHAR(255)`, almacena el token JWT generado después de un inicio de sesión exitoso. El campo `expires_at` registra su fecha y hora de expiración, mientras que `user_id` establece la relación con el usuario correspondiente. Los tokens generados tienen una vigencia de ocho horas.
+
+La relación entre las tablas `users` y `sessions` se mantiene como uno a muchos (1:N), permitiendo asociar múltiples sesiones a un mismo usuario.
+
+No fue necesario modificar la estructura de la base de datos ni generar nuevas migraciones para esta implementación, debido a que los campos existentes son compatibles con el almacenamiento de los hashes BCrypt y los tokens JWT generados actualmente.
+
+La implementación fue validada en una base de datos local de pruebas mediante MySQL Workbench y Scalar, comprobando el registro de usuarios, el almacenamiento de contraseñas mediante hashing, la generación de tokens JWT y el acceso a endpoints protegidos.
+
+Las cuentas antiguas que aún contienen contraseñas en texto plano requieren un proceso de migración o restablecimiento de credenciales antes de utilizar el nuevo mecanismo de autenticación.
 
 A continuación, se presenta el diagrama completo de la base de datos con las 19 tablas y sus llaves foráneas, organizado a partir de los bounded contexts del sistema:
 
