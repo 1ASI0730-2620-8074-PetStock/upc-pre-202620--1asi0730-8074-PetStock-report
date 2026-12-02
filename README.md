@@ -1935,23 +1935,23 @@ Durante el refinamiento, se identificaron además policies de integración entre
 
 ### 4.6.2. Software Architecture Context Diagram
 
-<img width="940" height="344" alt="image" src="https://github.com/user-attachments/assets/3f188a2f-0449-4cb4-a422-de044b54c1f2" />
+<img width="940" alt="Diagrama de contexto de PetStock" src="./assets/sprint-4/c4/petstock-context-diagram.png" />
 
 El diagrama muestra a PetStock como sistema central, rodeado por sus dos actores: el Administrador de tienda, quien gestiona las operaciones diarias del negocio, y el Visitante, quien consulta información a través del Landing Page. PetStock también consume ExchangeRate-API, un servicio externo de terceros que publica el tipo de cambio entre monedas; con él la aplicación muestra, de forma referencial, el equivalente en dólares de los precios y de los totales de venta.
 
 
 ### 4.6.3. Software Architecture Container Diagrams
 
-<img width="940" height="365" alt="image" src="https://github.com/user-attachments/assets/761317b2-5c24-4826-84a0-560003642652" />
+<img width="940" alt="Diagrama de contenedores de PetStock" src="./assets/sprint-4/c4/petstock-container-diagram.png" />
 
 El diagrama descompone a PetStock en 4 containers independientes, cada uno constituyendo una unidad de despliegue autónoma: el Landing Page, la Web Application, el RESTful API y la Base de Datos. La Web Application se comunica con el API mediante peticiones JSON sobre HTTPS, mientras que el API es responsable de la persistencia de datos. Además, la Web Application consulta directamente a ExchangeRate-API el tipo de cambio PEN/USD mediante HTTPS/JSON; esta petición no pasa por el RESTful API ni envía el token de sesión o datos de la tienda.
 
 ### 4.6.4. Software Architecture Components Diagrams
 
 
-En esta sección se detalla el diseño orientado a objetos de la aplicación web PetStock, estructurado mediante diagramas de clases por capas (*Presentation*, *Application*, *Domain* e *Infrastructure*) para cada uno de los Bounded Contexts definidos en la arquitectura orientada a dominios (DDD).
+En esta sección se presenta el diagrama de componentes del container RESTful API, que muestra cómo se organiza internamente el backend de PetStock y cómo se comunica con la Web Application y con la Base de Datos.
 
-<img width="938" height="1164" alt="image" src="https://github.com/user-attachments/assets/dc6ac10b-8008-47ac-8cf8-c58c7c697eb7" />
+<img width="940" alt="Diagrama de componentes del RESTful API de PetStock" src="./assets/sprint-4/c4/petstock-component-diagram.png" />
 
 
 El diagrama presenta la descomposición interna del container RESTful API en 9 Controllers, cada uno alineado con un Bounded Context identificado en el Design-Level EventStorming (Identity & Access, Catalog & Supplier, Purchasing & Receiving, Inventory & Stock, Sales & Checkout, Cash Management, Customer, Business Analytics y Profile & Configuration). Adicionalmente, se identifica un Service de aplicación, el Auth Service, encargado de la validación de credenciales y de la generación de tokens JWT. La capa de Repositories, implementada con Entity Framework Core, centraliza el acceso a la Base de Datos para todos los Controllers. 
