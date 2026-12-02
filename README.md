@@ -629,6 +629,46 @@ Debe mostrar la información importante de manera comprensible y responder rápi
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
+En esta sección se presentan las hipótesis de Lean UX de PetStock, elaboradas a partir de las Business Outcome Assumptions, User Outcome and Benefit Assumptions y Feature Assumptions definidas anteriormente. Estas hipótesis relacionan los resultados de negocio esperados con las necesidades de nuestros User Personas, Eduardo Salazar y Ximena Díaz, y las funcionalidades propuestas para la plataforma.
+
+**Hipótesis 1: Gestión de productos**
+
+Creemos que lograremos reducir en al menos un 30 % el tiempo dedicado a las tareas administrativas si Eduardo Salazar y Ximena Díaz pueden registrar, editar, organizar y consultar sus productos de manera eficiente con la funcionalidad de gestión de productos de PetStock.
+
+**Hipótesis 2: Módulo de inventario**
+
+Creemos que lograremos reducir en al menos un 20 % los quiebres de stock si Eduardo Salazar y Ximena Díaz obtienen un mayor control sobre las existencias disponibles con el módulo de inventario, mediante el registro de entradas y salidas de productos.
+
+**Hipótesis 3: Alertas de stock mínimo**
+
+Creemos que lograremos reducir en al menos un 20 % los quiebres de stock si Eduardo Salazar y Ximena Díaz identifican oportunamente los productos que necesitan reposición con el sistema de alertas de stock mínimo.
+
+**Hipótesis 4: Módulo de ventas**
+
+Creemos que lograremos reducir en al menos un 30 % el tiempo dedicado a las tareas administrativas si Eduardo Salazar y Ximena Díaz pueden registrar sus ventas de manera rápida y ordenada con el módulo de ventas de PetStock.
+
+**Hipótesis 5: Módulo de clientes**
+
+Creemos que lograremos aumentar la retención de clientes de PetStock en al menos un 20 % si Eduardo Salazar y Ximena Díaz pueden organizar la información de sus compradores y consultar su historial de compras con el módulo de clientes.
+
+**Hipótesis 6: Módulo de reportes**
+
+Creemos que lograremos que al menos el 70 % de nuestros clientes utilice PetStock de manera recurrente durante su jornada laboral si Eduardo Salazar y Ximena Díaz pueden analizar el comportamiento de sus ventas, compras e inventario y tomar mejores decisiones con el módulo de reportes.
+
+**Hipótesis 7: Dashboard**
+
+Creemos que lograremos que al menos el 70 % de nuestros clientes utilice PetStock de manera recurrente durante su jornada laboral si Eduardo Salazar y Ximena Díaz pueden conocer rápidamente la situación de sus negocios con un Dashboard que centralice los indicadores de ventas, inventario y alertas.
+
+**Hipótesis 8: Interfaz sencilla y navegación organizada**
+
+Creemos que lograremos que al menos el 10 % de los usuarios interesados se convierta en clientes de pago si Eduardo Salazar y Ximena Díaz pueden acceder y gestionar la información de sus negocios sin requerir conocimientos técnicos avanzados con una interfaz sencilla, intuitiva y una navegación organizada.
+
+**Hipótesis 9: Módulo de Perfil y Configuración**
+
+Creemos que lograremos mantener una tasa de cancelación mensual inferior al 10 % si Eduardo Salazar y Ximena Díaz pueden gestionar sus datos personales y preferencias para adaptar la plataforma a sus necesidades con el módulo de Perfil y Configuración.
+
+Estas hipótesis permitirán orientar la validación de PetStock mediante entrevistas, pruebas de usabilidad y la evaluación de los indicadores de negocio establecidos, con el propósito de comprobar si las funcionalidades propuestas generan los beneficios esperados para nuestros segmentos objetivo.
+
 #### 1.2.2.4. Lean UX Canvas.
 
 | 1. Business Problem | 5. Solutions | 2. Business Outcomes |
