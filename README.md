@@ -47,7 +47,7 @@ Gutierrez Tume Stanley Jeremy - U202118152
 
 <tr class="c7">
 <td class="c5" style="border: 1px solid black;">AV1</td>
-<td class="c5" style="border: 1px solid black;">24/09/2026</td>
+<td class="c5" style="border: 1px solid black;">14/09/2026</td>
 <td class="c5" style="border: 1px solid black;">
 Mariel Lucero Mendoza Moreano<br><br>
 Tony Jhunior Quispe Palomino<br><br>
@@ -55,13 +55,13 @@ Arturo Fernando Valladolid Jiménez<br><br>
 Pierre Alessandro Mendoza Boluarte<br><br>
 Gutierrez Tume Stanley Jeremy
 </td>
-<td class="c5" style="border: 1px solid black;">Se han incluído los siguientes capítulos:
+<td class="c5" style="border: 1px solid black;">Se han incluido los siguientes capítulos:
 
 - Capítulo I: Introducción
 - Capítulo II: Requirements Elicitation & Analysis
 - Capítulo III: Requirements Specification
 - Capítulo IV: Product Design
-- Avance del Capítulo V: Product Implementation, - Validation & Deployment hasta el punto 5.2.2.8
+- Avance del Capítulo V: Product Implementation, Validation & Deployment hasta el punto 5.2.1.8
 - Avance de Conclusiones, Bibliografía y Anexos</td>
 </tr>
 <tr class="c7">
@@ -74,8 +74,9 @@ Arturo Fernando Valladolid Jiménez<br><br>
 Pierre Alessandro Mendoza Boluarte<br><br>
 Gutierrez Tume Stanley Jeremy
 </td>
-<td class="c5" style="border: 1px solid black;">Se han incluído los siguientes capítulos:
-- Avance del Capítulo V: Product Implementation, - Validation & Deployment hasta el punto 5.2.1.8
+<td class="c5" style="border: 1px solid black;">Se han incluido los siguientes capítulos:
+
+- Avance del Capítulo V: Product Implementation, Validation & Deployment hasta el punto 5.2.2.8
 - Avance de Conclusiones, Bibliografía y Anexos</td>
 </tr>
 
@@ -89,7 +90,7 @@ Arturo Fernando Valladolid Jiménez<br><br>
 Pierre Alessandro Mendoza Boluarte<br><br>
 Gutierrez Tume Stanley Jeremy
 </td>
-<td class="c5" style="border: 1px solid black;">Se han incluído los siguientes capítulos:
+<td class="c5" style="border: 1px solid black;">Se han incluido los siguientes capítulos:
 
 - Corrección de 4.6.1 (9 Bounded Contexts) y actualización de 4.8.1 (diagrama de base de datos)
 - Avance del Capítulo V: Product Implementation, Validation & Deployment hasta el punto 5.2.3.8
@@ -107,10 +108,18 @@ Arturo Fernando Valladolid Jiménez<br><br>
 Pierre Alessandro Mendoza Boluarte<br><br>
 Gutierrez Tume Stanley Jeremy
 </td>
-<td class="c5" style="border: 1px solid black;"><!-- Pendiente (Integrante 1): describir los cambios de TB2 --></td>
-</tr>
+<td class="c5" style="border: 1px solid black;">Se han incluido las siguientes actualizaciones y secciones finales:
 
+- Completado del Sprint 4 (sección 5.2.4: Sprint Planning, matriz LACX, Sprint Backlog, evidencias de desarrollo, ejecución, documentación de servicios, despliegue e insights de colaboración)
+- Redacción de Lean UX Hypothesis Statements (sección 1.2.2.3)
+- Actualización de diagramas C4 (secciones 4.6.2 y 4.6.3), diagramas de clases de IAM (sección 4.7.1), diagrama de base de datos (sección 4.8.1), wireframes/mock-ups (secciones 4.3.1 y 4.3.2) y etiquetas SEO (sección 4.2.3) por rediseño de la Landing Page
+- Reordenamiento y redacción final del capítulo Conclusiones y recomendaciones, Student Outcome (TB2) y Bibliografía en formato APA 7
+- Actualización de enlaces de videos (sección 5.4 y Anexo A), corrección de numeración y tabla de contenido</td>
+</tr>
 </table>
+
+<div style="page-break-before: always;"></div>
+
 
 # Project Report Collaboration Insights
 
@@ -121,11 +130,23 @@ Para realizar el informe de este proyecto, utilizaremos un repositorio llamado �
 
 A continuación, capturas del procesos, commits  y elaboración de nuestro proyecto en cada entrega.
 
-**Entrega Nº1: TB1**
+**Entrega Nº1: AV1**
 
 Para la elaboración de este informe, primero utilizamos un documento de google donde podíamos ver los avances en simultáneo. Posteriormente, una vez terminado, realizamos commits en el repositorio del project report en GitHub. A continuación, mostraremos analíticas de participación:
 
+![Collaboration Insights AV1](assets/insights/insights-av1.jpg)
 
+**Entrega Nº2: TB1**
+
+Realizamos commits en el repositorio del project report en GitHub. A continuación, mostraremos analíticas de participación:
+
+![Collaboration Insights TB1](assets/insights/insights-tb1.PNG)
+
+**Entrega Nº3: AV2**
+
+Realizamos commits en el repositorio del project report en GitHub. A continuación, mostraremos analíticas de participación:
+
+![Collaboration Insights AV2](assets/insights/insights-av2.PNG)
 
 <div style="page-break-before: always;"></div>
 
@@ -294,6 +315,9 @@ Asumí la responsabilidad de organizar y estructurar el flujo de trabajo para el
 av2:<br>
 En el marco del liderazgo compartido del equipo, asumí la responsabilidad de guiar el desarrollo de IAM y Cash Shifts. Aporté a la dirección organizativa definiendo los endpoints y la estructura del guion de entrevistas para el informe. Además, coordiné con mis compañeros para liberar a tiempo la autenticación de usuarios, destrabando el avance de los demás módulos hacia los objetivos del sprint.
 <br>
+tb2:<br>
+Asumí el liderazgo en la gestión documental del Sprint 4, documentando la matriz de liderazgo (LACX), revisando los avances integrados en las ramas del informe y validando la coherencia entre los entregables técnicos del equipo y la documentación final del proyecto.
+<br>
 <br>
 Arturo Fernando Valladolid Jiménez<br>
 av1:<br>
@@ -335,11 +359,14 @@ Lidere la revisión y corrección del modelo de base de datos orientado al módu
 av1:<br>
 Como equipo, concluimos que logramos trabajar de manera coordinada, compartiendo responsabilidades, ideas y decisiones durante el desarrollo del proyecto. Cada integrante asumió un rol y aportó desde sus conocimientos y habilidades, permitiéndonos apoyarnos mutuamente y avanzar hacia los objetivos del proyecto. 
 
-tp:<br>
+tb1:<br>
 Como equipo, concluimos que demostramos un verdadero trabajo en equipo y un liderazgo compartido al coordinar e integrar con éxito cada uno de los módulos clave del sistema: gestión de productos, catálogo/inventario con alertas de bajo stock, perfil de usuario, registro de ventas directas, historial de transacciones por cliente y el módulo dinámico de reportes semanales. 
 
 av2:<br>
 Como equipo, ejercimos un liderazgo conjunto y coordinado para dirigir el desarrollo técnico del backend y la integración con la aplicación web. Nos articulamos para tomar decisiones clave sobre la arquitectura por bounded contexts y la estandarización del código, asegurando que los módulos más interdependientes estuvieran disponibles a tiempo. A través de esta dirección compartida, logramos alinear el trabajo de todos los integrantes y cumplir con éxito los objetivos de la iteración.
+
+tb2:<br>
+Como equipo, consolidamos un liderazgo compartido organizando el Sprint 4 en paquetes técnicos independientes asignados según las fortalezas de cada integrante (seguridad IAM, pruebas automatizadas y módulo de caja en backend, integración web y servicios externos en frontend, rediseño responsivo en la landing page y gestión Scrum del informe). Cada miembro asumió la responsabilidad directa sobre el diseño, validación y calidad de sus entregables, tomando decisiones técnicas autónomas pero alineadas con la arquitectura global del proyecto. Asimismo, las revisiones cruzadas de Pull Requests y las reuniones de seguimiento permitieron resolver bloqueos de integración de forma conjunta, asegurando la estabilidad de los despliegues finales.
 </th>
 </tr>
 <tr>
@@ -357,7 +384,11 @@ Fomenté un entorno de trabajo colaborativo e inclusivo en el equipo, facilitand
 <br><br>
 av2:<br>
 Promoví un entorno colaborativo e inclusivo en el Sprint 3 al disponibilizar anticipadamente los endpoints de autenticación (IAM) para que mis compañeros pudieran avanzar e integrar sus módulos sin bloqueos. Establecí metas claras al priorizar las User Stories de usuarios y cajas, planifiqué las tareas estructurando cada endpoint con sus respectivas validaciones y pruebas, y cumplí los objetivos acordados al entregar el backend funcional y su integración frontend dentro de los plazos establecidos
-<br><br>
+<br>
+tb2:<br>
+Planifiqué y documenté el Sprint Planning 4 y el Sprint Backlog 4 (13 story points y 16 tareas en Kanban), además de consolidar el registro de versiones, las métricas de colaboración en GitHub, las conclusiones del Student Outcome y la bibliografía en formato APA 7 para asegurar el cumplimiento puntual de la entrega TB2.
+<br>
+<br>
 Arturo Fernando Valladolid Jiménez<br>
 av1:<br>
 Participé en la organización de los entregables relacionados con la experiencia del usuario, la Landing Page y la documentación técnica del proyecto. A través del Product Backlog, estructuré las funcionalidades y tareas según su prioridad, lo que facilitó que el equipo identificara qué actividades debían completarse para cada avance. Los Lean UX Problem Statements y el Impact Mapping nos ayudaron a mantener una meta compartida al momento de tomar decisiones sobre la navegación, los contenidos y el diseño de la Landing Page. Asimismo, preparé los wireframes, mockups y vistas previas para que mis compañeros pudieran revisar la propuesta antes de su implementación.<br><br>
@@ -373,7 +404,7 @@ Participé activamente en la planificación de las actividades para el informe y
 tb1:<br>
 Trabaje de acuerdo a las tareas que se nos asignaron en el Sprint 2 , asi mismo segui el flujo de trabajo de branches para tener mayor control sobre el proyeto, para luego solicitar los pull request una vez acabada la tarea,de esta forma pude concluir mis tareas y que se integrara con los demas , validando siempre si habia algun error y corrigiendolo a tiempo.<br><br>
 
-tb1:<br>
+av2:<br>
 Cumpli con mis responsabilidades de acuerdo a las tareas que se nos asignaron en el Sprint 3 ,siguiendo el flujo de trabajo de branches para tener mayor control sobre el proyeto y poder comprobar que mi parte se acoplaba a la reazalida por mi equipo, para luego solicitar los pull request una vez acabada la tarea,de esta forma pude concluir mis tareas y que se integrara con los demas , validando siempre si habia algun error y corrigiendolo a tiempo.<br><br>
 
 
@@ -402,6 +433,9 @@ Como equipo, logramos consolidar un entorno de trabajo altamente colaborativo e 
 
 av2:<br>
 Como equipo, promovimos un entorno de trabajo colaborativo e inclusivo mediante la división clara de responsabilidades por bounded contexts y el soporte mutuo durante la integración de los módulos. Establecimos metas ambiciosas para el Sprint 3 centradas en el desarrollo de la primera versión del backend RESTful y su despliegue junto con la aplicación web y la landing page. Planificamos metódicamente las tareas adoptando estándares estrictos de desarrollo, como Conventional Commits en inglés y revisiones mediante pull requests hacia develop. Como resultado de esta gestión articulada y el liderazgo distribuido, logramos cumplir con la totalidad de los objetivos técnicos y académicos en los plazos fijados.
+
+tb2:<br>
+Como equipo, establecimos metas claras en el Sprint Planning 4 (13 story points y 16 tareas distribuidas en el tablero Kanban) y planificamos nuestras actividades mediante ramas de trabajo aisladas bajo GitFlow para evitar conflictos de código y dependencias bloqueantes. Mantuvimos una comunicación abierta y respetuosa a través de canales síncronos y asíncronos, facilitando el apoyo mutuo entre los frentes de backend, frontend, landing page y documentación. Gracias a esta planificación estructurada y al compromiso colectivo con los plazos acordados, cumplimos satisfactoriamente todos los objetivos funcionales, de despliegue en producción y de entrega final del TB2.
 </tr>
 </tbody>
 </table>
@@ -2509,9 +2543,6 @@ A lo largo del Sprint 3, el equipo estableció los Web Services que formarían p
 | Mendoza Boluarte, Pierre Alessandro | pierreale2302 | C | C | C | L | C |
 | Gutierrez Tume, Stanley Jeremy | Stan-gt213891 | C | L | C | C | C |
 
-
-
-
 #### 5.2.3.3. Sprint Backlog 3
 
 El Sprint 3 tuvo como objetivo implementar los Web Services de PetStock con ASP.NET Core, Entity Framework Core y MySQL, y conectar la Web Application con los servicios reales. De acuerdo con el Sprint Planning 3, se estableció una planificación de **43 story points**, distribuida entre los bounded contexts asignados a los cinco integrantes.
@@ -3105,19 +3136,81 @@ A continuación, se presentan las analíticas de contribución de los repositori
 
 ### 5.2.4. Sprint 4
 
-<!-- Pendiente (Integrante 1): introducción del Sprint 4 -->
+En el Sprint 4, el equipo se enfocó en consolidar la seguridad, calidad y experiencia integral de PetStock mediante la implementación de autenticación basada en tokens, pruebas automatizadas, el cierre de las vistas pendientes en la aplicación web y el rediseño de la Landing Page. Asimismo, se realizaron los despliegues finales y la actualización integral del informe para la entrega del TB2.
 
 #### 5.2.4.1. Sprint Planning 4
 
-<!-- Pendiente (Integrante 1) -->
+A continuación, se presenta el resumen de la reunión de Sprint Planning del Sprint 4, realizada de manera virtual a través de Discord. Durante la sesión, el equipo definió el Sprint Goal enfocado en el cierre del producto, distribuyó los paquetes de trabajo y estableció las historias y tareas técnicas a completar para la entrega final.
+
+| **Sprint #** | Sprint 4 |
+|---|---|
+| **Sprint Planning Background** | |
+| **Date** | 2026-11-25 |
+| **Time** | 7:30 PM - 9:00 PM |
+| **Location** | Discord |
+| **Prepared By** | Mendoza Moreano, Mariel Lucero |
+| **Attendees (to planning meeting)** | Mendoza Moreano, Mariel Lucero<br>Quispe Palomino, Tony Jhunior<br>Valladolid Jiménez, Arturo Fernando<br>Mendoza Boluarte, Pierre Alessandro<br>Gutierrez Tume, Stanley Jeremy |
+| **Sprint n – 1 Review Summary** | Durante el Sprint 3 (entrega AV2), se entregó la primera versión funcional de los Web Services desplegada en Render junto con la integración inicial de la Web Application hacia la API RESTful. Como resultado de la revisión, el docente indicó la necesidad de incorporar los videos en la Landing Page, corregir los permisos de acceso a los enlaces de video y reorganizar el capítulo final del informe presentando primero las conclusiones y luego las recomendaciones. |
+| **Sprint n – 1 Retrospective Summary** | Como aciertos del Sprint 3, el equipo destacó la correcta integración de los bounded contexts entre el frontend y el backend, así como la comunicación fluida durante los despliegues iniciales. Como oportunidades de mejora, se identificó la necesidad de dividir el trabajo final en paquetes independientes para evitar bloqueos, verificar con anticipación los permisos de los recursos compartidos y reforzar la cobertura de pruebas y seguridad antes del cierre. |
+| **Sprint Goal & User Stories** | |
+| **Sprint n Goal** | Our focus is on releasing a secure and complete version of PetStock across the Landing Page, the Web Application and the Web Services. We believe it delivers safer access to store data, cash shift control and clearer product information to pet shop owners and staff of both segments. This will be confirmed when a store owner signs in with a protected account, opens and closes a cash shift, and reaches the application from the segment call-to-action of the Landing Page. |
+| **Sprint n Velocity** | 13|
+| **Sum of Story Points** | 13 |
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
+A lo largo del Sprint 4, el equipo organizó el trabajo en paquetes independientes para asegurar el cierre integral de la aplicación web, los servicios web, la Landing Page y la documentación del proyecto. A continuación, se presenta la matriz de liderazgo y colaboración (LACX) correspondiente a esta iteración:
 
-<!-- Pendiente (Integrante 1) -->
+| Team Member (Last Name, First Name) | GitHub Username | IAM Security (JWT y BCrypt) | Web Services Testing & Cash Shifts (Web App) | Web App Integration & External Service | Landing Page Redesign | Report & Delivery Management |
+|---|---|:---:|:---:|:---:|:---:|:---:|
+| Mendoza Moreano, Mariel Lucero | MarielLucero | C | C | C | C | L |
+| Quispe Palomino, Tony Jhunior | GonzJunior18p | L | C | C | C | C |
+| Valladolid Jiménez, Arturo Fernando | artuvall | C | C | L | C | C |
+| Mendoza Boluarte, Pierre Alessandro | pierreale2302 | C | C | C | L | C |
+| Gutierrez Tume, Stanley Jeremy | Stan-gt213891 | C | L | C | C | C |
 
 #### 5.2.4.3. Sprint Backlog 4
+El Sprint 4 tuvo como objetivo consolidar la seguridad, calidad y experiencia integral de PetStock mediante la autenticación basada en JWT y BCrypt, las pruebas automatizadas de los Web Services, la implementación de las vistas de Caja y Clientes en la Web Application, el consumo de un servicio externo y el rediseño completo de la Landing Page. De acuerdo con el Sprint Planning 4, se estableció una planificación de **13 story points**, distribuida entre los paquetes de trabajo asignados a los cinco integrantes.
 
-<!-- Pendiente (Integrante 1) -->
+Para organizar el trabajo se vincularon las tareas con las **User Stories (US)** y **Technical Stories (TS)** definidas en la sección 3.1 del informe. Aquellas actividades de seguridad interna, pruebas automatizadas, integración con servicios de terceros, vistas complementarias (Caja) y despliegues finales que no cuentan con una historia independiente en la sección 3.1 se registran como tareas técnicas complementarias.
+
+**Tablero de Trello:** [Sprint 4 - PetStock](https://trello.com/invite/b/6aaca42ac82240adfcf7dc68/ATTI277556f456eaf3cba779b95f380128b5EC41FD67/petstock)
+
+<p align="center">
+  <img src="assets/sprint-4/sprint-backlog-4.png" alt="Tablero de Trello del Sprint 4 de PetStock" width="850">
+</p>
+
+<p align="center">
+  <em>Figura. Tablero de Trello correspondiente al Sprint Backlog 4 de PetStock.</em>
+</p>
+
+| Sprint # | Sprint 4 |
+|---|---|
+| User Stories / Technical Stories | Work-Item / Task |
+
+| Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|---:|---|---|
+| TS02 / TS03 (US09 / US10) | API Registro de Usuarios / API Autenticación e Inicio de Sesión | T01 | Cifrado BCrypt y generación de JWT | Implementar `HashingService` con BCrypt para proteger contraseñas y `TokenService` con JWT en los Web Services del bounded context IAM. | 5 | Quispe Palomino, Tony Jhunior | Done |
+| US10 / US12 | Iniciar sesión / Cerrar sesión de forma segura | T01 | Middleware de autorización | Implementar `RequestAuthorizationMiddleware` y los atributos `[Authorize]` y `[AllowAnonymous]` para proteger los endpoints de la API. | 4 | Quispe Palomino, Tony Jhunior | Done |
+| US10 / US12 | Iniciar sesión / Cerrar sesión de forma segura | T02 | Interceptor de token y sesión expirada | Configurar interceptores en `http-common.js` y `error.interceptor.js` para enviar el header `Authorization: Bearer` y redirigir a `/login` ante respuestas 401. | 3 | Valladolid Jiménez, Arturo Fernando | Done |
+| US04 / US09 | Conocer el plan de suscripción / Registro de cuenta con términos y condiciones | T01 | Sección de llamados a la acción por segmento | Implementar la sección `#segmentos` dirigiendo a tiendas de consumo frecuente y tiendas premium hacia el registro de la Web App. | 3 | Mendoza Boluarte, Pierre Alessandro | Done |
+| US05 | Visualizar las funcionalidades de la plataforma | T01 | Sección de videos embebidos | Crear la sección `#videos` con reproductores responsivos para *About the Product* y *About the Team*. | 2 | Mendoza Boluarte, Pierre Alessandro | Done |
+| US07 | Acceder a información adicional y pie de página | T01 | SEO, accesibilidad y traducción de modales | Agregar meta etiquetas SEO, sincronizar `lang`, traducir los modales del footer con principios éticos ACM/IEEE y liberar `v1.0.0` en GitHub Pages. | 4 | Mendoza Boluarte, Pierre Alessandro | Done |
+| US09 | Registro de cuenta con términos y condiciones | T01 | Vista de términos y bienvenida por segmento | Implementar la vista pública `/terms` en la Web Application, enlazarla desde el pie de página y mostrar la bienvenida según el parámetro `segment` en el registro. | 3 | Valladolid Jiménez, Arturo Fernando | Done |
+| US20 | Consultar historial de transacciones de clientes | T01 | Vista de clientes e historial | Desarrollar el módulo `src/customer/` en la Web Application con búsqueda de clientes y consulta de su historial de compras. | 4 | Valladolid Jiménez, Arturo Fernando | Done |
+| — | Tarea técnica complementaria: Web Services Testing | T01 | Pruebas unitarias de dominio | Crear el proyecto `PetStock.API.Tests` con xUnit e implementar pruebas unitarias para los agregados `ProductStock`, `CashShift`, `CashReconciliation` y `Sale`. | 5 | Gutierrez Tume, Stanley Jeremy | Done |
+| — | Tarea técnica complementaria: Web Services Testing | T02 | Pruebas de aceptación HTTP | Implementar pruebas de aceptación end-to-end por HTTP cubriendo registro, inicio de sesión, consultas autenticadas y rechazo sin token (401). | 4 | Gutierrez Tume, Stanley Jeremy | Done |
+| — | Tarea técnica complementaria: Cash Shifts | T03 | Vista y cuadre de caja en Web App | Desarrollar el módulo `src/cash-shifts/` en Vue 3 para apertura de turno, cálculo de monto esperado, cierre de caja y registro de conciliaciones. | 5 | Gutierrez Tume, Stanley Jeremy | Done |
+| — | Tarea técnica complementaria: External Service | T04 | Tipo de cambio PEN/USD en Catálogo | Integrar la API externa `ExchangeRate-API` en el módulo de catálogo para mostrar precios referenciales en dólares estadounidenses. | 3 | Valladolid Jiménez, Arturo Fernando | Done |
+| — | Tarea técnica de diseño: Landing Page | T05 | Rediseño visual y responsive de la Landing | Incorporar tipografías de marca, capturas reales del producto y estilos adaptables en todas las secciones de la Landing Page. | 5 | Mendoza Boluarte, Pierre Alessandro | Done |
+| — | Tarea técnica transversal: Releases y despliegue | T06 | Versionado semántico y redeploy en Render | Generar los releases `v1.1.0` (Frontend) y `v2.0.0` (Backend), configurar `TokenSettings__Secret` y desplegar en Render con datos de demostración. | 4 | Valladolid Jiménez, Arturo Fernando | Done |
+| — | Tarea de gestión del Sprint 4 | T07 | Planificación, matriz LACX y backlog | Documentar el Sprint Planning 4, la matriz de liderazgo y el Sprint Backlog 4 en el informe del proyecto. | 3 | Mendoza Moreano, Mariel Lucero | Done |
+| — | Tarea de gestión y cierre de entrega | T08 | Insights, Student Outcome, bibliografía y entrega | Completar las métricas de colaboración, conclusiones de Student Outcome, bibliografía en APA 7, Performance Report y exportación final del TB2. | 4 | Mendoza Moreano, Mariel Lucero | Done |
+
+
+**Relación con las historias del capítulo 3.1:** Las tareas del Sprint 4 se vinculan directamente con las historias de usuario **US04, US05, US07, US09, US10, US12 y US20**, así como con las historias técnicas **TS02 y TS03** correspondientes a la seguridad de registro y autenticación. Las actividades de pruebas automatizadas (`PetStock.API.Tests`), la vista de gestión de turnos de caja (`Cash Shifts`), el consumo del servicio externo de tipo de cambio (`ExchangeRate-API`), el rediseño visual, los despliegues finales y la gestión del sprint se documentan como tareas técnicas o de gestión complementarias al no contar con identificadores independientes en la sección 3.1.
+
+
+El tablero mostrado refleja **16 tareas** planificadas para el cierre del proyecto. Los **13 story points** calculados en el Sprint Planning corresponden a la suma de las historias de usuario asociadas a las funcionalidades completadas en esta iteración (**US04: 2, US05: 1, US07: 1, US09: 3, US10: 2, US12: 1, US20: 3**) y no equivalen a la suma de las horas estimadas.
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
@@ -3646,11 +3739,25 @@ En general, PetStock presenta una estructura que permite realizar los principale
 
 # Bibliografía
 
-<!-- Pendiente (Integrante 1): completar referencias en formato APA -->
+Brown, S. (s.f.). *The C4 model for visualising software architecture*. Recuperado el 1 de diciembre de 2026, de https://c4model.com/
+
+Conventional Commits. (s.f.). *Conventional Commits 1.0.0*. Recuperado el 1 de diciembre de 2026, de https://www.conventionalcommits.org/en/v1.0.0/
+
 
 Instituto Nacional de Estadística e Informática. (2025, 2 de julio). *INEI incluirá la tenencia de mascotas en hogares en sus mediciones a partir de julio*. Gobierno del Perú. https://www.gob.pe/institucion/inei/noticias/1193475-inei-incluira-la-tenencia-de-mascotas-en-hogares-en-sus-mediciones-a-partir-de-julio
 
+Microsoft. (s.f.). *ASP.NET Core documentation*. Microsoft Learn. Recuperado el 1 de diciembre de 2026, de https://learn.microsoft.com/en-us/aspnet/core/
+
+Microsoft. (s.f.). *Entity Framework Core documentation*. Microsoft Learn. Recuperado el 1 de diciembre de 2026, de https://learn.microsoft.com/en-us/ef/core/
+
+
+PrimeTek Informatics. (s.f.). *PrimeVue UI component library documentation*. Recuperado el 1 de diciembre de 2026, de https://primevue.org/
+
 Salazar Herrada, E. (2026, 29 de junio). *Perú ejecuta su primer censo nacional de mascotas: ¿Cómo evoluciona el portafolio de alimentos para animales de compañía?* Infobae. https://www.infobae.com/peru/2026/06/29/peru-ejecuta-su-primer-censo-nacional-de-mascotas-como-evoluciona-el-portafolio-de-alimentos-para-animales-de-compania/
+
+Schwaber, K., & Sutherland, J. (2020). *The Scrum Guide: The definitive guide to Scrum: The rules of the game*. Scrum.org. https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf
+
+You, E. (s.f.). *Vue.js documentation*. Recuperado el 1 de diciembre de 2026, de https://vuejs.org/guide/introduction.html
 
 <div style="page-break-before: always;"></div>
 
@@ -3661,7 +3768,6 @@ Salazar Herrada, E. (2026, 29 de junio). *Perú ejecuta su primer censo nacional
 | Entrega | Video de exposición |
 | :--- | :--- |
 | AV1 | [Video de exposición AV1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202420147_upc_edu_pe/IQDfy8O8fQcXT7tPTdZ9Q7MVAaYAWVEP2djFOZJK5r0Y_54?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6Ik1yRmlsZXNMaW5rQ29weSJ9fQ&e=QssXfS) |
-| TB1 | <!-- Pendiente: enlace del video de exposición TB1 --> |
 | AV2 | [Video de exposición AV2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQBGkODshoksQJPYlrAA15JXAT2nXy_i-eBmMtkhEKoOqW8?e=NpteRs&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 | TB2 | <!-- Pendiente (Integrante 1, al final): enlace del video de exposición TB2 --> |
 
