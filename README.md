@@ -3308,7 +3308,129 @@ El tablero mostrado refleja **16 tareas** planificadas para el cierre del proyec
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
-<!-- Pendiente (Integrante 4) -->
+En el Sprint 4, la Web Application de PetStock pasó a la versión 1.1.0 y se integró con la versión 2.0.0 de los Web Services, que ahora exigen autenticación con JSON Web Tokens (JWT). También se incorporó un servicio externo de terceros, ExchangeRate-API, para mostrar precios referenciales en dólares, y se agregaron las vistas de Caja, Clientes y Términos y condiciones.
+
+Las capturas se tomaron sobre los productos desplegados en Render (`https://petstock-frontend.onrender.com` y `https://petstock-web-services.onrender.com`) con una cuenta de demostración creada para el Sprint Review. Los productos, proveedores y clientes que aparecen son datos de prueba.
+
+##### Términos y condiciones
+
+Vista pública de Términos y condiciones, a la que se llega desde el pie de página de la aplicación, del inicio de sesión y del registro. Además del texto de la Landing Page, incluye secciones basadas en el Código de Ética y Práctica Profesional de la Ingeniería de Software de ACM/IEEE.
+
+![Vista de términos y condiciones](./assets/sprint-4/execution/01-terms.png)
+
+##### Registro por segmento
+
+Cuando el usuario llega desde el call-to-action de la Landing Page con el parámetro `?segment=premium` o `?segment=frequent`, el formulario de registro muestra un mensaje de bienvenida para su segmento.
+
+![Vista de registro con bienvenida para el segmento premium](./assets/sprint-4/execution/02-register-premium-segment.png)
+
+##### Inicio de sesión
+
+Vista de inicio de sesión rediseñada con PrimeVue. La ilustración del panel se completa a medida que el usuario llena los campos, y si las credenciales son incorrectas se muestra un mensaje de error.
+
+![Vista de inicio de sesión](./assets/sprint-4/execution/03-login.png)
+
+##### Ingreso exitoso
+
+Cuando el endpoint `POST /api/v1/sessions` valida las credenciales y devuelve el token JWT, la aplicación muestra una pantalla de confirmación antes de abrir el dashboard.
+
+![Pantalla de ingreso exitoso](./assets/sprint-4/execution/04-login-success.png)
+
+##### Envío del token en cada petición
+
+Pestaña Network del navegador con una petición a `https://petstock-web-services.onrender.com/api/v1/inventories`. La cabecera `Authorization: Bearer` confirma que la Web Application envía el token en cada petición a los endpoints protegidos; el valor del token se ocultó en la captura. Si el API responde 401 porque el token venció o no es válido, la aplicación cierra la sesión y vuelve al inicio de sesión.
+
+![Cabecera Authorization con el token JWT en la pestaña Network](./assets/sprint-4/execution/05-network-bearer-token.png)
+
+##### Registro de producto con precio en dólares
+
+Formulario de registro de producto del bounded context Catalog. Debajo del precio de venta aparece su equivalente referencial en dólares, calculado con el tipo de cambio que entrega ExchangeRate-API, junto con la atribución que pide el proveedor y la fecha de actualización.
+
+![Vista de registro de producto con el precio en dólares](./assets/sprint-4/execution/06-register-product-usd.jpg)
+
+##### Registro de compra
+
+Formulario de compra a proveedores del bounded context Purchasing. El total se calcula con la cantidad recibida y el costo por unidad, y al registrar la compra el stock del producto aumenta.
+
+![Vista de registro de compra](./assets/sprint-4/execution/07-purchase-form.jpg)
+
+##### Historial de compras
+
+Historial de las compras registradas, con el proveedor, el producto, las unidades recibidas y el costo de cada compra.
+
+![Vista del historial de compras](./assets/sprint-4/execution/08-purchase-history.jpg)
+
+##### Productos con stock bajo
+
+Vista del bounded context Inventory con las alertas de los productos que están en el mínimo requerido o por debajo, calculadas con el stock que dejaron las compras.
+
+![Vista de productos con stock bajo](./assets/sprint-4/execution/09-low-stock-alerts.jpg)
+
+##### Apertura de caja
+
+Vista de Caja, donde el usuario abre un turno con un monto de apertura. El turno queda asociado al usuario que inició sesión.
+
+![Vista de caja con el turno abierto](./assets/sprint-4/execution/10-cash-shift-open.jpg)
+
+##### Registro de venta con total en dólares
+
+Venta en efectivo a un cliente registrado, del bounded context Sales. El resumen muestra el total en soles y su equivalente referencial en dólares con la atribución de ExchangeRate-API.
+
+![Vista de registro de venta con el total en dólares](./assets/sprint-4/execution/11-sale-usd.jpg)
+
+##### Historial de ventas
+
+Historial de las ventas registradas, con el cliente, la fecha, el producto, las unidades y el total de cada venta.
+
+![Vista del historial de ventas](./assets/sprint-4/execution/12-sale-history.jpg)
+
+##### Turno de caja con ventas
+
+El turno abierto acumula las ventas en efectivo y calcula el monto esperado como la suma del monto de apertura y esas ventas. Las ventas con tarjeta o Yape no se suman al efectivo de la caja.
+
+![Vista de caja con las ventas en efectivo del turno](./assets/sprint-4/execution/13-cash-shift-with-sales.jpg)
+
+##### Cierre y cuadre de caja
+
+Al cerrar el turno, el usuario ingresa el monto contado. El sistema registra el cuadre de caja y lo muestra en el historial de turnos con la diferencia entre el monto esperado y el contado.
+
+![Vista de caja con el turno cerrado y el cuadre](./assets/sprint-4/execution/14-cash-shift-closed.jpg)
+
+##### Clientes
+
+Vista del bounded context Customers con un buscador por nombre o correo y la cantidad de compras de cada cliente.
+
+![Vista de clientes](./assets/sprint-4/execution/15-customers.jpg)
+
+##### Historial de compras de un cliente
+
+Al elegir un cliente, un diálogo muestra su número de compras, el total gastado y el detalle de cada venta.
+
+![Historial de compras de un cliente](./assets/sprint-4/execution/16-customer-history.jpg)
+
+##### Reportes
+
+Vista del bounded context Analytics con las ventas por día de la semana, los productos más vendidos, los productos con menos movimiento y el resumen del inventario, calculados con los datos registrados.
+
+![Vista de reportes](./assets/sprint-4/execution/17-analytics.jpg)
+
+##### Mi perfil
+
+Vista del perfil con los datos del usuario que inició sesión y la opción para cerrar sesión.
+
+![Vista de mi perfil](./assets/sprint-4/execution/18-profile.jpg)
+
+##### Vista en celular
+
+La Web Application se adapta a pantallas angostas: el menú lateral se reemplaza por un botón de menú y los formularios y las tarjetas se ordenan en una sola columna.
+
+![Vista de productos con stock bajo en celular](./assets/sprint-4/execution/19-mobile-low-stock.jpg)
+
+![Vista de registro de venta en celular](./assets/sprint-4/execution/20-mobile-sale.jpg)
+
+##### Video de navegación
+
+<!-- Pendiente (Integrante 4): captura y link del video de navegación del Sprint 4 -->
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
