@@ -3294,7 +3294,7 @@ Para organizar el trabajo se vincularon las tareas con las **User Stories (US)**
 **Tablero de Trello:** [Sprint 4 - PetStock](https://trello.com/invite/b/6aaca42ac82240adfcf7dc68/ATTI277556f456eaf3cba779b95f380128b5EC41FD67/petstock)
 
 <p align="center">
-  <img src="assets/sprint-4/sprint-backlog-4.png" alt="Tablero de Trello del Sprint 4 de PetStock" width="850">
+  <img src="assets/sprint-4/sprint-backlog-4.PNG" alt="Tablero de Trello del Sprint 4 de PetStock" width="850">
 </p>
 
 <p align="center">
@@ -3613,7 +3613,38 @@ La validación de estas funcionalidades en el entorno de producción se encuentr
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
-<!-- Pendiente (Integrante 1) -->
+**Entrega Landing Page:**
+En el Sprint 4, el desarrollo de la Landing Page se centró en su rediseño visual integral, incorporando llamados a la acción por segmento objetivo, la sección de videos del producto y del equipo, mejoras de SEO y accesibilidad, y la traducción completa de los contenidos antes de liberar la versión v1.0.0 en GitHub Pages. A continuación, se presentan las métricas de contribución y los Pull Requests integrados en dicho repositorio.
+
+<p align="center">
+  <img src="assets/sprint-4/insights-landing.PNG" alt="Landing Page Contributors" width="750">
+</p>
+
+<p align="center">
+  <img src="assets/sprint-4/pull-landing.PNG" alt="Landing Page Pull" width="750">
+</p>
+
+**Entrega Frontend:**
+En el Sprint 4, el desarrollo de la Web Application se enfocó en integrar la autenticación mediante tokens JWT en las peticiones HTTP, implementar los módulos de gestión de caja y clientes, consumir el servicio externo de tipo de cambio e incorporar la vista pública de términos y condiciones antes de desplegar la versión v1.1.0 en Render. A continuación, se presentan las métricas de contribución y los Pull Requests integrados en este repositorio.
+
+<p align="center">
+  <img src="assets/sprint-4/insights-frontend.PNG" alt="Frontend Contributors" width="750">
+</p>
+
+<p align="center">
+  <img src="assets/sprint-4/pull-frontend.PNG" alt="Frontend Pull" width="750">
+</p>
+
+**Entrega Backend:**
+En el Sprint 4, el desarrollo de los Web Services se centró en fortalecer la seguridad mediante el cifrado de contraseñas con BCrypt y la autenticación por tokens JWT, además de incorporar pruebas unitarias de dominio y pruebas de aceptación por HTTP antes de liberar la versión v2.0.0 en Render. A continuación, se presentan las métricas de contribución y los Pull Requests integrados en este repositorio.
+
+<p align="center">
+  <img src="assets/sprint-4/insights-backend.PNG" alt="Backend Contributors" width="750">
+</p>
+
+<p align="center">
+  <img src="assets/sprint-4/pull-backend.PNG" alt="Backend Pull" width="750">
+</p>
 
 ## 5.3. Validation Interviews
 
