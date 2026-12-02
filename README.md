@@ -3299,7 +3299,95 @@ El tablero mostrado refleja **16 tareas** planificadas para el cierre del proyec
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
-<!-- Pendiente (Integrante 2) -->
+Durante el Sprint 4, el equipo de Nexora incorporó mejoras en la seguridad de los Web Services de PetStock mediante la implementación del hashing de contraseñas con BCrypt y la autenticación mediante JSON Web Tokens (JWT) en el Bounded Context Identity & Access Management (IAM).
+
+Esta implementación permite realizar el registro de usuarios y el inicio de sesión mediante endpoints públicos, mientras que los demás servicios REST protegidos requieren un token JWT válido para acceder a sus recursos.
+
+La documentación de los Web Services se realiza mediante OpenAPI y Scalar, herramientas que permiten visualizar los endpoints disponibles, los métodos HTTP, los parámetros de entrada y las estructuras de respuesta de cada servicio.
+
+**Documentación de los Web Services**
+
+- Entorno local: http://localhost:5238/scalar/
+- Entorno de producción: https://petstock-web-services.onrender.com/scalar
+- Repositorio Backend: https://github.com/1ASI0730-2620-8074-PetStock/Backend
+
+**Endpoints de autenticación y autorización**
+
+| Endpoint | Verbo HTTP | Sintaxis | Parámetros | Response |
+|---|---|---|---|---|
+| Registro de usuario | POST | /api/v1/users | firstName, lastName, email, password, phone, role | 201 Created |
+| Inicio de sesión | POST | /api/v1/sessions | email, password | 201 Created / 401 Unauthorized |
+| Consulta de productos | GET | /api/v1/products | Authorization: Bearer {token} | 200 OK / 401 Unauthorized |
+| Servicios REST protegidos | GET, POST, PUT, DELETE | /api/v1/... | Token JWT y parámetros correspondientes a cada operación | Respuesta según la operación / 401 Unauthorized |
+
+**Evidencias de funcionamiento de los Web Services**
+
+Las siguientes evidencias corresponden a las pruebas realizadas durante el Sprint 4 utilizando Scalar y una base de datos MySQL en el entorno local.
+
+##### Inicio de sesión exitoso
+
+Se realizó una petición POST al endpoint `/api/v1/sessions` utilizando las credenciales de un usuario previamente registrado.
+
+El servidor respondió con el código HTTP 201 Created, retornando el identificador de la sesión, el identificador del usuario, el token JWT y su fecha de expiración.
+
+Esta prueba permitió verificar el funcionamiento del mecanismo de autenticación implementado.
+
+![Successful JWT Sign In](assets/sprint-4/iam-sign-in.png)
+
+##### Acceso a un endpoint protegido sin token JWT
+
+Se realizó una petición GET al endpoint `/api/v1/products` sin proporcionar el encabezado Authorization.
+
+El servidor respondió con el código HTTP 401 Unauthorized, demostrando que el mecanismo de seguridad restringe el acceso a los recursos protegidos cuando no se presenta un token de autenticación válido.
+
+![Unauthorized Request Without JWT](assets/sprint-4/iam-without-token.png)
+
+##### Acceso a un endpoint protegido con token JWT
+
+Se realizó nuevamente una petición GET al endpoint `/api/v1/products`, incorporando el token JWT obtenido durante el inicio de sesión mediante el encabezado `Authorization: Bearer {token}`.
+
+El servidor respondió con el código HTTP 200 OK, permitiendo el acceso al recurso solicitado. La respuesta contiene una lista vacía debido a que la base de datos de pruebas no contaba con productos registrados.
+
+Esta prueba permitió comprobar el correcto funcionamiento del middleware de autorización y la validación de tokens JWT.
+
+![Authorized Request With JWT](assets/sprint-4/iam-with-token.png)
+
+**Resultados de las pruebas realizadas**
+
+| Prueba | Resultado esperado | Resultado obtenido | Estado |
+|---|---|---|---|
+| Registro de usuario | 201 Created | 201 Created | Exitoso |
+| Hashing de contraseña con BCrypt | Hash de 60 caracteres | Hash de 60 caracteres | Exitoso |
+| Inicio de sesión con credenciales correctas | 201 Created y token JWT | 201 Created y token JWT | Exitoso |
+| Inicio de sesión con contraseña incorrecta | 401 Unauthorized | 401 Unauthorized | Exitoso |
+| Acceso a productos sin token JWT | 401 Unauthorized | 401 Unauthorized | Exitoso |
+| Acceso a productos con token JWT inválido | 401 Unauthorized | 401 Unauthorized | Exitoso |
+| Acceso a productos con token JWT válido | 200 OK | 200 OK | Exitoso |
+| Pruebas unitarias | 14 pruebas exitosas | 14 de 14 | Exitoso |
+| Pruebas de aceptación | 5 pruebas exitosas | 5 de 5 | Exitoso |
+
+**Development Evidence — Backend IAM**
+
+La implementación de autenticación mediante JWT y hashing de contraseñas mediante BCrypt se desarrolló en la rama `feature/iam-jwt-authentication` y posteriormente se integró en la rama `develop` del repositorio Backend de PetStock.
+
+Los cambios realizados fueron organizados mediante Conventional Commits, manteniendo la trazabilidad de las funcionalidades implementadas durante el Sprint 4.
+
+| Commit ID | Commit Message |
+|---|---|
+| 21b9184 | chore(iam): add bcrypt and jwt packages |
+| 746cae6 | feat(iam): add hashing and token service contracts |
+| 8397b37 | feat(iam): add bcrypt hashing and jwt token services |
+| b489cc1 | feat(iam): hash passwords and issue jwt on sign in |
+| e1efe5d | feat(iam): add request authorization middleware |
+| 949270f | feat(iam): require authentication on web services endpoints |
+| 9f934ac | docs(iam): add authorization header to sample requests |
+| 8bea60d | docs(iam): update changelog for jwt authentication |
+
+Los resultados obtenidos durante las pruebas permitieron comprobar el funcionamiento de la autenticación mediante JWT, la protección de los endpoints REST y el almacenamiento seguro de las contraseñas mediante BCrypt.
+
+Estas mejoras fortalecen la seguridad de los Web Services de PetStock y contribuyen a proteger el acceso a los recursos de la plataforma.
+
+La validación de estas funcionalidades en el entorno de producción se encuentra pendiente de la configuración y el redespliegue correspondiente.
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
