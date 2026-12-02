@@ -4178,13 +4178,22 @@ En general, PetStock presenta una estructura que permite realizar los principale
 
 ## Video About-the-Team
 
-<!-- Pendiente (Integrante 1, al final): resumen, pauta de secciones con timing hh:mm:ss, URL de Microsoft Stream y URL de YouTube -->
+En el video **About-the-Team** (duración: `00:06:05`), cada integrante de la startup **Nexora** presenta su rol, las responsabilidades asumidas a lo largo del desarrollo de **PetStock** —desde la investigación UX y el diseño de arquitectura hasta la implementación del Backend, Frontend y despliegue en la nube— y las competencias técnicas y de trabajo colaborativo fortalecidas durante el proyecto
+
+**Pauta de secciones:**
+
+* **`00:00:00` – `00:01:02` | Presentación del Team Leader y liderazgo ágil (Mariel Lucero Mendoza Moreano):** Definición de supuestos Lean UX, User Personas, prototipado en Figma, implementación de los bounded contexts de IAM (registro e inicio de sesión) y Cash Shifts, y facilitación de Sprint Plannings.
+* **`00:01:03` – `00:02:13` | Modelado de dominio e inventario (Stanley Jeremy Gutierrez Tume):** Definición de arquitectura (User Stories, EventStorming, diagramas C4), desarrollo de los bounded contexts de Catalog e Inventory en Frontend y Backend (.NET Core + MySQL), alertas de bajo stock y diagrama de base de datos.
+* **`00:02:14` – `00:03:24` | Perfil de usuario, arquitectura y despliegue en la nube (Arturo Fernando Valladolid Jiménez):** Desarrollo de vistas previas de la Landing Page, módulo de Perfil y preferencias de usuario en Frontend y Backend, despliegue en TiDB Cloud y Render con Docker, y gestión de releases con GitFlow.
+* **`00:03:25` – `00:05:00` | Gestión de ventas y clientes (Tony Jhunior Quispe Palomino):** Implementación integral de los módulos de Ventas, Pagos, Clientes e Historial de Compras en Frontend y Backend (ASP.NET Core + MySQL), pruebas de integración de datos y trabajo colaborativo.
+* **`00:05:01` – `00:06:05` | Investigación UX, analítica y compras (Pierre Alessandro Mendoza Boluarte):** Elaboración de entrevistas y artefactos UX (User Journey, Empathy Mapping, Big Picture Storming), desarrollo del footer y FAQ de la Landing Page, implementación de los bounded contexts de Dashboard/Analytics y Purchasing, y balance del trabajo en equipo[cite: 8].
 
 <p align="center">
   <img src="assets/sprint-3/video-the-team.PNG" alt="Video About-the-Team" width="600"/>
   <br>
+<a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQB6QKRWKCnKRZr502EL98cbAR2BMw4vB00HpqhIDrJ1yPo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=c0ttq1">Video About-the-Team (Microsoft Stream)</a> |
+  <a href="https://youtu.be/_8SUuAcAFlk?si=SKwgIpk1rVUsTmVE">Video About-the-Team (YouTube)</a>
 </p>
-  <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQB6QKRWKCnKRZr502EL98cbAfdCWmvOct7FX3OEsbp0NmU?e=Ktq1Is&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Video About-the-Team</a>
 
 <div style="page-break-before: always;"></div>
 
