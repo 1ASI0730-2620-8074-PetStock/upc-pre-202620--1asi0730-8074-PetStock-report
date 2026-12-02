@@ -354,13 +354,19 @@ Contribuí al desarrollo del Lean UX Canvas, donde ayudé a definir el problema,
 <br>
 tb1:<br>
 Lidere la revisión y corrección del modelo de base de datos orientado al módulo de ventas, dirigiendo técnicamente la implementación de las funcionalidades clave del Sprint 2, las cuales abarcan el registro de ventas directas (US18), la asignación de clientes recurrentes al proceso de compra (US19) y la consulta detallada del historial transaccional (US20).
+<br><br>
+av2:<br>
+Participé en el desarrollo del backend de PetStock correspondiente al módulo de ventas, aportando a la implementación de los servicios REST y a su integración con la arquitectura por bounded contexts definida por el equipo. Coordiné mis aportes con los demás integrantes para contribuir al cumplimiento de los objetivos del Sprint 3.
+<br><br>
+tb2:<br>
+Durante el Sprint 4, asumí la responsabilidad de implementar el hashing de contraseñas mediante BCrypt, la autenticación JWT y la protección de los endpoints REST de PetStock. Coordiné con el líder del equipo la integración de mis ocho commits del backend en develop mediante el Pull Request #18 y comuniqué los requerimientos pendientes para la integración con el frontend y el despliegue. Asimismo, actualicé los diagramas de clases, el diseño de base de datos y la documentación técnica para facilitar la comprensión de los cambios realizados.
 </th>
 <th>
 av1:<br>
 Como equipo, concluimos que logramos trabajar de manera coordinada, compartiendo responsabilidades, ideas y decisiones durante el desarrollo del proyecto. Cada integrante asumió un rol y aportó desde sus conocimientos y habilidades, permitiéndonos apoyarnos mutuamente y avanzar hacia los objetivos del proyecto. 
 
 tb1:<br>
-Como equipo, concluimos que demostramos un verdadero trabajo en equipo y un liderazgo compartido al coordinar e integrar con éxito cada uno de los módulos clave del sistema: gestión de productos, catálogo/inventario con alertas de bajo stock, perfil de usuario, registro de ventas directas, historial de transacciones por cliente y el módulo dinámico de reportes semanales. 
+Como equipo, concluimos que demostramos un verdadero trabajo en equipo y un liderazgo compartido al coordinar e integrar con éxito cada uno de los módulos clave del sistema: gestión de productos, catálogo/inventario con alertas de bajo stock, perfil de usuario, registro de ventas directas, historial de transacciones por cliente y el módulo dinámico de reportes semanales.
 
 av2:<br>
 Como equipo, ejercimos un liderazgo conjunto y coordinado para dirigir el desarrollo técnico del backend y la integración con la aplicación web. Nos articulamos para tomar decisiones clave sobre la arquitectura por bounded contexts y la estandarización del código, asegurando que los módulos más interdependientes estuvieran disponibles a tiempo. A través de esta dirección compartida, logramos alinear el trabajo de todos los integrantes y cumplir con éxito los objetivos de la iteración.
@@ -412,7 +418,7 @@ Gutierrez Tume,Stanley Jeremy<br>
 av1:<br>
 Apliqué el flujo de trabajo colaborativo establecido por el equipo (ramas, Pull Requests y Conventional Commits) tanto en el repositorio del informe como en el del Landing Page, cumpliendo con los entregables asignados dentro de los plazos establecidos para esta entrega.<br><br>
 tb1:<br>
-Apliqué el flujo de trabajo colaborativo establecido por el equipo (ramas por feature, Pull Requests y Conventional Commits) para integrar mis correcciones al catálogo e inventario, cumpliendo con los entregables asignados dentro del plazo establecido para esta entrega. Validé exhaustivamente el funcionamiento end-to-end de mi módulo (registro de productos, proveedores, alertas de stock) antes de integrarlo, y documenté los hallazgos para mantener informado al equipo sobre el estado real de la aplicación. 
+Apliqué el flujo de trabajo colaborativo establecido por el equipo (ramas por feature, Pull Requests y Conventional Commits) para integrar mis correcciones al catálogo e inventario, cumpliendo con los entregables asignados dentro del plazo establecido para esta entrega. Validé exhaustivamente el funcionamiento end-to-end de mi módulo (registro de productos, proveedores, alertas de stock) antes de integrarlo, y documenté los hallazgos para mantener informado al equipo sobre el estado real de la aplicación.
 <br><br>
 av2:<br>
 Planifiqué y completé dentro del plazo establecido el desarrollo de los 13 endpoints asignados a mi bounded context, siguiendo el flujo de trabajo del equipo (ramas feature, Pull Requests y Conventional Commits), y validé exhaustivamente cada endpoint mediante pruebas manuales (.http) antes de integrarlo a develop. Conecté el frontend de Catalog e Inventory a la API real, reemplazando la Fake API utilizada hasta el Sprint 2, y documenté el diagrama de base de datos actualizado (sección 4.8.1) con las 19 tablas generadas por el esquema real.
@@ -423,6 +429,12 @@ Participé en la planificación y desarrollo de actividades relacionadas con la 
 
 tb1:<br>
 Fomente un entorno colaborativo al planificar y coordinar con el equipo la corrección de la base de datos y la división de tareas para el módulo de ventas, asegurando el cumplimiento de las entregas de interfaz de venta, asignación de clientes e historial transaccional.
+<br><br>
+av2:<br>
+Organicé las actividades asignadas al módulo de ventas durante el Sprint 3, siguiendo la distribución de responsabilidades y las convenciones de desarrollo establecidas por el equipo. Contribuí al avance conjunto del backend mediante el desarrollo de mis tareas y la coordinación de su integración con los demás módulos.
+<br><br>
+tb2:<br>
+Planifiqué y ejecuté las tareas de seguridad IAM del Sprint 4 mediante una rama feature y Conventional Commits, integrando mis ocho contribuciones del backend en develop. Verifiqué el registro de usuarios, el hashing de contraseñas y la autenticación JWT mediante pruebas locales en Scalar y MySQL Workbench, y comprobé la ejecución exitosa de 14 pruebas unitarias y 5 pruebas de aceptación. Documenté los resultados en el informe y comuniqué al equipo los pendientes de integración y despliegue para facilitar la continuidad del trabajo colaborativo.
 </th>
 <th>
 av1:<br>
@@ -441,6 +453,7 @@ Como equipo, establecimos metas claras en el Sprint Planning 4 (13 story points 
 </table>
 
 <div style="page-break-before: always;"></div>
+
 
 # Capítulo I: Introducción
 
