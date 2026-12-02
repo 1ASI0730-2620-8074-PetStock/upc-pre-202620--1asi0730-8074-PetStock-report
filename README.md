@@ -30,7 +30,7 @@ Mendoza Boluarte, Pierre Alessandro - u202320973
 
 Gutierrez Tume Stanley Jeremy - U202118152
 
-**Noviembre, 2026**
+**Diciembre, 2026**
 </div>
 
 <div style="page-break-before: always;"></div>
@@ -47,7 +47,7 @@ Gutierrez Tume Stanley Jeremy - U202118152
 
 <tr class="c7">
 <td class="c5" style="border: 1px solid black;">AV1</td>
-<td class="c5" style="border: 1px solid black;">24/09/2026</td>
+<td class="c5" style="border: 1px solid black;">14/09/2026</td>
 <td class="c5" style="border: 1px solid black;">
 Mariel Lucero Mendoza Moreano<br><br>
 Tony Jhunior Quispe Palomino<br><br>
@@ -55,19 +55,15 @@ Arturo Fernando Valladolid Jiménez<br><br>
 Pierre Alessandro Mendoza Boluarte<br><br>
 Gutierrez Tume Stanley Jeremy
 </td>
-<td class="c5" style="border: 1px solid black;">Se han incluído los siguientes capítulos:
+<td class="c5" style="border: 1px solid black;">Se han incluido los siguientes capítulos:
 
 - Capítulo I: Introducción
 - Capítulo II: Requirements Elicitation & Analysis
 - Capítulo III: Requirements Specification
 - Capítulo IV: Product Design
-- Avance del Capítulo V: Product Implementation, - Validation & Deployment hasta el punto 5.2.2.8
+- Avance del Capítulo V: Product Implementation, Validation & Deployment hasta el punto 5.2.1.8
 - Avance de Conclusiones, Bibliografía y Anexos</td>
 </tr>
-<tr class="c7">
-
-</tr>
-
 <tr class="c7">
 <td class="c5" style="border: 1px solid black;">TB1</td>
 <td class="c5" style="border: 1px solid black;">7/10/2026</td>
@@ -78,8 +74,9 @@ Arturo Fernando Valladolid Jiménez<br><br>
 Pierre Alessandro Mendoza Boluarte<br><br>
 Gutierrez Tume Stanley Jeremy
 </td>
-<td class="c5" style="border: 1px solid black;">Se han incluído los siguientes capítulos:
-- Avance del Capítulo V: Product Implementation, - Validation & Deployment hasta el punto 5.2.1.8
+<td class="c5" style="border: 1px solid black;">Se han incluido los siguientes capítulos:
+
+- Avance del Capítulo V: Product Implementation, Validation & Deployment hasta el punto 5.2.2.8
 - Avance de Conclusiones, Bibliografía y Anexos</td>
 </tr>
 
@@ -93,7 +90,7 @@ Arturo Fernando Valladolid Jiménez<br><br>
 Pierre Alessandro Mendoza Boluarte<br><br>
 Gutierrez Tume Stanley Jeremy
 </td>
-<td class="c5" style="border: 1px solid black;">Se han incluído los siguientes capítulos:
+<td class="c5" style="border: 1px solid black;">Se han incluido los siguientes capítulos:
 
 - Corrección de 4.6.1 (9 Bounded Contexts) y actualización de 4.8.1 (diagrama de base de datos)
 - Avance del Capítulo V: Product Implementation, Validation & Deployment hasta el punto 5.2.3.8
@@ -101,8 +98,28 @@ Gutierrez Tume Stanley Jeremy
 - Avance de Conclusiones, Bibliografía y Anexos</td>
 </tr>
 
+<tr class="c7">
+<td class="c5" style="border: 1px solid black;">TB2</td>
+<td class="c5" style="border: 1px solid black;">02/12/2026</td>
+<td class="c5" style="border: 1px solid black;">
+Mariel Lucero Mendoza Moreano<br><br>
+Tony Jhunior Quispe Palomino<br><br>
+Arturo Fernando Valladolid Jiménez<br><br>
+Pierre Alessandro Mendoza Boluarte<br><br>
+Gutierrez Tume Stanley Jeremy
+</td>
+<td class="c5" style="border: 1px solid black;">Se han incluido las siguientes actualizaciones y secciones finales:
 
+- Completado del Sprint 4 (sección 5.2.4: Sprint Planning, matriz LACX, Sprint Backlog, evidencias de desarrollo, ejecución, documentación de servicios, despliegue e insights de colaboración)
+- Redacción de Lean UX Hypothesis Statements (sección 1.2.2.3)
+- Actualización de diagramas C4 (secciones 4.6.2 y 4.6.3), diagramas de clases de IAM (sección 4.7.1), diagrama de base de datos (sección 4.8.1), wireframes/mock-ups (secciones 4.3.1 y 4.3.2) y etiquetas SEO (sección 4.2.3) por rediseño de la Landing Page
+- Reordenamiento y redacción final del capítulo Conclusiones y recomendaciones, Student Outcome (TB2) y Bibliografía en formato APA 7
+- Actualización de enlaces de videos (sección 5.4 y Anexo A), corrección de numeración y tabla de contenido</td>
+</tr>
 </table>
+
+<div style="page-break-before: always;"></div>
+
 
 # Project Report Collaboration Insights
 
@@ -113,11 +130,23 @@ Para realizar el informe de este proyecto, utilizaremos un repositorio llamado �
 
 A continuación, capturas del procesos, commits  y elaboración de nuestro proyecto en cada entrega.
 
-**Entrega Nº1: TB1**
+**Entrega Nº1: AV1**
 
 Para la elaboración de este informe, primero utilizamos un documento de google donde podíamos ver los avances en simultáneo. Posteriormente, una vez terminado, realizamos commits en el repositorio del project report en GitHub. A continuación, mostraremos analíticas de participación:
 
+![Collaboration Insights AV1](assets/insights/insights-av1.jpg)
 
+**Entrega Nº2: TB1**
+
+Realizamos commits en el repositorio del project report en GitHub. A continuación, mostraremos analíticas de participación:
+
+![Collaboration Insights TB1](assets/insights/insights-tb1.PNG)
+
+**Entrega Nº3: AV2**
+
+Realizamos commits en el repositorio del project report en GitHub. A continuación, mostraremos analíticas de participación:
+
+![Collaboration Insights AV2](assets/insights/insights-av2.PNG)
 
 <div style="page-break-before: always;"></div>
 
@@ -125,25 +154,29 @@ Para la elaboración de este informe, primero utilizamos un documento de google 
 
 ## Tabla de contenido
 
-### [Capítulo I: Introducción](#capítulo-i-introducción)
+**[Student Outcome](#student-outcome)**
+
+**[Capítulo I: Introducción](#capítulo-i-introducción)**
+
 - [1.1. Startup Profile](#11-startup-profile)
-    - [1.1.1 Descripción de la Startup](#111-descripción-de-la-startup)
-    - [1.1.2 Perfiles de integrantes del equipo](#112-perfiles-de-integrantes-del-equipo)
+    - [1.1.1 Descripción de la Startup (Startup: Nexora/Producto: PetStock)](#111-descripción-de-la-startup-startup-nexoraproducto-petstock)
+    - [1.1.2. Perfiles de integrantes del equipo](#112-perfiles-de-integrantes-del-equipo)
 - [1.2 Solution Profile](#12-solution-profile)
     - [1.2.1 Antecedentes y problemática](#121-antecedentes-y-problemática)
     - [1.2.2 Lean UX Process](#122-lean-ux-process)
         - [1.2.2.1. Lean UX Problem Statements](#1221-lean-ux-problem-statements)
         - [1.2.2.2. Lean UX Assumptions](#1222-lean-ux-assumptions)
         - [1.2.2.3. Lean UX Hypothesis Statements](#1223-lean-ux-hypothesis-statements)
-        - [1.2.2.4. Lean UX Canvas](#1224-lean-ux-canvas)
+        - [1.2.2.4. Lean UX Canvas.](#1224-lean-ux-canvas)
 - [1.3. Segmentos objetivo](#13-segmentos-objetivo)
 
-### [Capítulo II: Requirements Elicitation & Analysis](#capítulo-ii-requirements-elicitation--analysis)
-- [2.1. Competidores](#21-competidores)
-    - [2.1.1. Análisis competitivo](#211-análisis-competitivo)
-    - [2.1.2. Estrategias y tácticas frente a competidores](#212-estrategias-y-tácticas-frente-a-competidores)
-- [2.2. Entrevistas](#22-entrevistas)
-    - [2.2.1. Diseño de entrevistas](#211-análisis-competitivo)
+**[Capítulo II: Requirements Elicitation & Analysis](#capítulo-ii-requirements-elicitation--analysis)**
+
+- [2.1. Competidores.](#21-competidores)
+    - [2.1.1. Análisis competitivo.](#211-análisis-competitivo)
+    - [2.1.2. Estrategias y tácticas frente a competidores.](#212-estrategias-y-tácticas-frente-a-competidores)
+- [2.2. Entrevistas.](#22-entrevistas)
+    - [2.2.1. Diseño de entrevistas.](#221-diseño-de-entrevistas)
     - [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas)
     - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
 - [2.3. Needfinding](#23-needfinding)
@@ -154,12 +187,14 @@ Para la elaboración de este informe, primero utilizamos un documento de google 
 - [2.4. Big Picture Event Storming](#24-big-picture-event-storming)
 - [2.5. Ubiquitous Language](#25-ubiquitous-language)
 
-### [Capítulo III: Requirements Specification](#capítulo-iii-requirements-specification)
+**[Capítulo III: Requirements Specification](#capítulo-iii-requirements-specification)**
+
 - [3.1. User Stories](#31-user-stories)
 - [3.2. Impact Mapping](#32-impact-mapping)
-- [3.3. Product Backlog](#33-product-backlog)
+- [3.3 Product Backlog](#33-product-backlog)
 
-### [Capítulo IV: Product Design](#capítulo-iv-product-design)
+**[Capítulo IV: Product Design](#capítulo-iv-product-design)**
+
 - [4.1. Style Guidelines](#41-style-guidelines)
     - [4.1.1. General Style Guidelines](#411-general-style-guidelines)
     - [4.1.2. Web Style Guidelines](#412-web-style-guidelines)
@@ -171,7 +206,7 @@ Para la elaboración de este informe, primero utilizamos un documento de google 
     - [4.2.5. Navigation Systems](#425-navigation-systems)
 - [4.3. Landing Page UI Design](#43-landing-page-ui-design)
     - [4.3.1. Landing Page Wireframe](#431-landing-page-wireframe)
-    - [4.3.2. Landing Page Mock-up](#432-landing-page-mock-up)
+    - [4.3.2. Landing Page Mock-up.](#432-landing-page-mock-up)
 - [4.4. Web Applications UX/UI Design](#44-web-applications-uxui-design)
     - [4.4.1. Web Applications Wireframes](#441-web-applications-wireframes)
     - [4.4.2. Web Applications Wireflow Diagrams](#442-web-applications-wireflow-diagrams)
@@ -186,9 +221,10 @@ Para la elaboración de este informe, primero utilizamos un documento de google 
 - [4.7. Software Object-Oriented Design](#47-software-object-oriented-design)
     - [4.7.1. Class Diagrams](#471-class-diagrams)
 - [4.8. Database Design](#48-database-design)
-    - [4.8.1. Database Diagram](#481-database-diagram)
+    - [4.8.1. Database Diagrams](#481-database-diagrams)
 
-### [Capítulo V: Product Implementation, Validation & Deployment](#capítulo-v-product-implementation-validation--deployment)
+**[Capítulo V: Product Implementation, Validation & Deployment](#capítulo-v-product-implementation-validation--deployment)**
+
 - [5.1. Software Configuration Management](#51-software-configuration-management)
     - [5.1.1. Software Development Environment Configuration](#511-software-development-environment-configuration)
     - [5.1.2. Source Code Management](#512-source-code-management)
@@ -209,7 +245,7 @@ Para la elaboración de este informe, primero utilizamos un documento de google 
         - [5.2.2.2. Aspect Leaders and Collaborators](#5222-aspect-leaders-and-collaborators)
         - [5.2.2.3. Sprint Backlog 2](#5223-sprint-backlog-2)
         - [5.2.2.4. Development Evidence for Sprint Review](#5224-development-evidence-for-sprint-review)
-        - [5.2.2.5. Execution Evidence for Sprint Review](#5225-execution-evidence-for-sprint-review)
+        - [5.2.2.5. Execution Evidence for Sprint Review.](#5225-execution-evidence-for-sprint-review)
         - [5.2.2.6. Services Documentation Evidence for Sprint Review](#5226-services-documentation-evidence-for-sprint-review)
         - [5.2.2.7. Software Deployment Evidence for Sprint Review](#5227-software-deployment-evidence-for-sprint-review)
         - [5.2.2.8. Team Collaboration Insights during Sprint](#5228-team-collaboration-insights-during-sprint)
@@ -222,21 +258,32 @@ Para la elaboración de este informe, primero utilizamos un documento de google 
         - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
         - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
         - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+    - [5.2.4. Sprint 4](#524-sprint-4)
+        - [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-4)
+        - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+        - [5.2.4.3. Sprint Backlog 4](#5243-sprint-backlog-4)
+        - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+        - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
+        - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+        - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+        - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint)
 - [5.3. Validation Interviews](#53-validation-interviews)
     - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
     - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
     - [5.3.3. Evaluaciones según heurísticas](#533-evaluaciones-según-heurísticas)
 - [5.4. Video About-the-Product](#54-video-about-the-product)
-    
-### [Conclusion](#conclusiones)
 
-### [Video About-the-Team](#video-about-the-team)
+**[Conclusiones](#conclusiones)**
 
-### [Recomendacion](#recomendaciones)
+- [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+- [Video About-the-Team](#video-about-the-team)
 
-### [Bibliografía](#bibliografia)
+**[Bibliografía](#bibliografía)**
 
-### [Anexos](#anexo)
+**[Anexos](#anexos)**
+
+- [Anexo A. Videos de Exposiciones](#anexo-a-videos-de-exposiciones)
+- [Anexo B. Repositorios del proyecto](#anexo-b-repositorios-del-proyecto)
 
 <div style="page-break-before: always;"></div>
 
@@ -268,6 +315,9 @@ Asumí la responsabilidad de organizar y estructurar el flujo de trabajo para el
 av2:<br>
 En el marco del liderazgo compartido del equipo, asumí la responsabilidad de guiar el desarrollo de IAM y Cash Shifts. Aporté a la dirección organizativa definiendo los endpoints y la estructura del guion de entrevistas para el informe. Además, coordiné con mis compañeros para liberar a tiempo la autenticación de usuarios, destrabando el avance de los demás módulos hacia los objetivos del sprint.
 <br>
+tb2:<br>
+Asumí el liderazgo en la gestión documental del Sprint 4, documentando la matriz de liderazgo (LACX), revisando los avances integrados en las ramas del informe y validando la coherencia entre los entregables técnicos del equipo y la documentación final del proyecto.
+<br>
 <br>
 Arturo Fernando Valladolid Jiménez<br>
 av1:<br>
@@ -276,6 +326,8 @@ tb1:<br>
 Asumí el desarrollo del aspecto profile en la Web Application, encargándome de las vistas Mi perfil, Editar perfil y Cerrar sesión, con un formulario validado y una salida segura de la sesión hacia el login. Conecté mi módulo con la sesión de IAM y, integré el frontend en un layout compartido con rutas protegidas. Documenté la evidencia de ejecución del Sprint 2 (punto 5.2.2.5) con capturas de las vistas implementadas y el video de navegación.<br><br>
 av2:<br>
 Lideré la preparación técnica del Sprint 3: construí el Shared Kernel, el modelo de dominio de los 9 bounded contexts y la migración inicial de las 19 tablas, y dejé lista la rama develop con un bloque por bounded context para que todos pudieran implementar sus endpoints en paralelo. Desarrollé los endpoints de preferencias (/preferences), conecté la edición de perfil al API y me encargué del despliegue: la base de datos en TiDB Cloud, la API en Render con Docker y los releases de los Web Services y la Web Application.<br><br>
+tb2:<br>
+Lideré el aspecto de Web Application y servicio externo del Sprint 4. Integré la sesión con JWT en el frontend, de modo que cada petición envía el token y la aplicación vuelve al login cuando la sesión vence, y conecté ExchangeRate-API para mostrar precios y totales en dólares. Coordiné con Tony la publicación de los Web Services v2.0.0, incluida la configuración del secreto del JWT en Render, para que el frontend y el API pasaran a producción al mismo tiempo.<br><br>
 
 Mendoza Boluarte , Pierre Alessandro<br>
 av1:<br>
@@ -287,6 +339,9 @@ Realice el desarrollo del bounded context de Analytics para el Web Application-F
 av2:<br>
 Para el sprint 3 desarrolle los bounded contexts de Purchasing y Analytics para la Web Application , asimismo documente la web service realize pruebas para comprobar los endpoints de este.<br><br>
 
+tb2:<br>
+Durante el Sprint 4, asumí la responsabilidad del rediseño de la Landing Page de PetStock, coordinando mis actividades con los demás integrantes para asegurar que los cambios visuales fueran compatibles con la Web Application y la propuesta general del proyecto. Implementé mejoras en la jerarquía visual, incorporé capturas de las funcionalidades, agregué las secciones de videos y desarrollé los CTA por segmento. Asimismo, coordiné la integración de estos cambios mediante ramas, Pull Requests y revisiones en conjunto con el equipo, contribuyendo a que la versión final de la Landing Page estuviera alineada con los objetivos del producto y lista para su despliegue.<br><br>
+
 
 Gutierrez Tume,Stanley Jeremy<br>
 av1:<br>
@@ -296,7 +351,10 @@ tb1:<br>
 Contribuí en  el bounded context de Catalog & Inventory dentro del Sprint 2, implementando el formulario de registro de productos con sus validaciones y la vista de alertas de stock bajo. Verifiqué de forma integral el funcionamiento de la Web Application junto con la Fake API embebida por el equipo, identificando y corrigiendo inconsistencias en el mapeo de datos entre los endpoints y las entidades del dominio (catálogo, inventario y proveedores). Coordiné con mis compañeros la integración de mis módulos con el dashboard y el resto de la aplicación, asegurando que la navegación y el diseño fueran consistentes con lo desarrollado por el equipo.
 <br><br>
 av2:<br>
-Durante el Sprint 3, lideré la implementación del backend REST de los bounded contexts de Catalog e Inventory (proveedores, productos, inventario y alertas de stock), coordinando con el equipo la definición de los contratos de API para mantener compatibilidad con el frontend construido en sprints anteriores. Apoyé además en la verificación de la integración de mis endpoints con el resto del sistema, validando de forma conjunta que el flujo completo (frontend, backend y base de datos) funcionara correctamente.
+Durante el Sprint 3, lideré la implementación del backend REST de los bounded contexts de Catalog e Inventory (proveedores, productos, inventario y alertas de stock), coordinando con el equipo la definición de los contratos de API para mantener compatibilidad con el frontend construido en sprints anteriores.Apoyé además en la verificación de la integración de mis endpoints con el resto del sistema, validando de forma conjunta que el flujo completo (frontend, backend y base de datos) funcionara correctamente.
+<br><br>
+tb2:<br>
+Durante esta entrega final, asumí la responsabilidad técnica de construir el proyecto de pruebas automatizadas del backend y la vista de Gestión de Turnos de Caja en el frontend, coordinando con mis compañeros la verificación de los endpoints ya existentes antes de integrar mi módulo. Además, lideré la reescritura del capítulo de Conclusiones y recomendaciones, contrastando los resultados reales de la validación con las hipótesis planteadas al inicio del proyecto.
 <br><br>
 Quispe Palomino, Tony Jhunior<br>
 av1:<br>
@@ -304,16 +362,25 @@ Contribuí al desarrollo del Lean UX Canvas, donde ayudé a definir el problema,
 <br>
 tb1:<br>
 Lidere la revisión y corrección del modelo de base de datos orientado al módulo de ventas, dirigiendo técnicamente la implementación de las funcionalidades clave del Sprint 2, las cuales abarcan el registro de ventas directas (US18), la asignación de clientes recurrentes al proceso de compra (US19) y la consulta detallada del historial transaccional (US20).
+<br><br>
+av2:<br>
+Participé en el desarrollo del backend de PetStock correspondiente al módulo de ventas, aportando a la implementación de los servicios REST y a su integración con la arquitectura por bounded contexts definida por el equipo. Coordiné mis aportes con los demás integrantes para contribuir al cumplimiento de los objetivos del Sprint 3.
+<br><br>
+tb2:<br>
+Durante el Sprint 4, asumí la responsabilidad de implementar el hashing de contraseñas mediante BCrypt, la autenticación JWT y la protección de los endpoints REST de PetStock. Coordiné con el líder del equipo la integración de mis ocho commits del backend en develop mediante el Pull Request #18 y comuniqué los requerimientos pendientes para la integración con el frontend y el despliegue. Asimismo, actualicé los diagramas de clases, el diseño de base de datos y la documentación técnica para facilitar la comprensión de los cambios realizados.
 </th>
 <th>
 av1:<br>
 Como equipo, concluimos que logramos trabajar de manera coordinada, compartiendo responsabilidades, ideas y decisiones durante el desarrollo del proyecto. Cada integrante asumió un rol y aportó desde sus conocimientos y habilidades, permitiéndonos apoyarnos mutuamente y avanzar hacia los objetivos del proyecto. 
 
-tp:<br>
-Como equipo, concluimos que demostramos un verdadero trabajo en equipo y un liderazgo compartido al coordinar e integrar con éxito cada uno de los módulos clave del sistema: gestión de productos, catálogo/inventario con alertas de bajo stock, perfil de usuario, registro de ventas directas, historial de transacciones por cliente y el módulo dinámico de reportes semanales. 
+tb1:<br>
+Como equipo, concluimos que demostramos un verdadero trabajo en equipo y un liderazgo compartido al coordinar e integrar con éxito cada uno de los módulos clave del sistema: gestión de productos, catálogo/inventario con alertas de bajo stock, perfil de usuario, registro de ventas directas, historial de transacciones por cliente y el módulo dinámico de reportes semanales.
 
 av2:<br>
 Como equipo, ejercimos un liderazgo conjunto y coordinado para dirigir el desarrollo técnico del backend y la integración con la aplicación web. Nos articulamos para tomar decisiones clave sobre la arquitectura por bounded contexts y la estandarización del código, asegurando que los módulos más interdependientes estuvieran disponibles a tiempo. A través de esta dirección compartida, logramos alinear el trabajo de todos los integrantes y cumplir con éxito los objetivos de la iteración.
+
+tb2:<br>
+Como equipo, consolidamos un liderazgo compartido organizando el Sprint 4 en paquetes técnicos independientes asignados según las fortalezas de cada integrante (seguridad IAM, pruebas automatizadas y módulo de caja en backend, integración web y servicios externos en frontend, rediseño responsivo en la landing page y gestión Scrum del informe). Cada miembro asumió la responsabilidad directa sobre el diseño, validación y calidad de sus entregables, tomando decisiones técnicas autónomas pero alineadas con la arquitectura global del proyecto. Asimismo, las revisiones cruzadas de Pull Requests y las reuniones de seguimiento permitieron resolver bloqueos de integración de forma conjunta, asegurando la estabilidad de los despliegues finales.
 </th>
 </tr>
 <tr>
@@ -331,7 +398,11 @@ Fomenté un entorno de trabajo colaborativo e inclusivo en el equipo, facilitand
 <br><br>
 av2:<br>
 Promoví un entorno colaborativo e inclusivo en el Sprint 3 al disponibilizar anticipadamente los endpoints de autenticación (IAM) para que mis compañeros pudieran avanzar e integrar sus módulos sin bloqueos. Establecí metas claras al priorizar las User Stories de usuarios y cajas, planifiqué las tareas estructurando cada endpoint con sus respectivas validaciones y pruebas, y cumplí los objetivos acordados al entregar el backend funcional y su integración frontend dentro de los plazos establecidos
-<br><br>
+<br>
+tb2:<br>
+Planifiqué y documenté el Sprint Planning 4 y el Sprint Backlog 4 (13 story points y 16 tareas en Kanban), además de consolidar el registro de versiones, las métricas de colaboración en GitHub, las conclusiones del Student Outcome y la bibliografía en formato APA 7 para asegurar el cumplimiento puntual de la entrega TB2.
+<br>
+<br>
 Arturo Fernando Valladolid Jiménez<br>
 av1:<br>
 Participé en la organización de los entregables relacionados con la experiencia del usuario, la Landing Page y la documentación técnica del proyecto. A través del Product Backlog, estructuré las funcionalidades y tareas según su prioridad, lo que facilitó que el equipo identificara qué actividades debían completarse para cada avance. Los Lean UX Problem Statements y el Impact Mapping nos ayudaron a mantener una meta compartida al momento de tomar decisiones sobre la navegación, los contenidos y el diseño de la Landing Page. Asimismo, preparé los wireframes, mockups y vistas previas para que mis compañeros pudieran revisar la propuesta antes de su implementación.<br><br>
@@ -339,6 +410,8 @@ tb1:<br>
 Planifiqué mis tareas del Sprint 2 según el Sprint Backlog y las completé dentro del sprint (US11 y US12). Trabajé con ramas feature, pull requests hacia develop y commits convencionales, lo que permitió integrar mi módulo con los de mis compañeros sin perder su trabajo. Para facilitar el trabajo del equipo, dejé el frontend ejecutable con un solo comando (npm start) junto con la Fake API, y registré la evidencia del sprint para que todos pudieran revisarla.<br><br>
 av2:<br>
 Planifiqué el trabajo del sprint para que cada integrante avanzara sin depender de los demás, con guías por bounded context, convenciones comunes de ramas, commits y nombres de campos alineados con el frontend. Integré los aportes del equipo en develop, verifiqué que el backend y el frontend compilaran antes de cada release y registré la evidencia de desarrollo, despliegue y colaboración del sprint (5.2.3.4, 5.2.3.7 y 5.2.3.8).<br><br>
+tb2:<br>
+Seguí el flujo GitFlow del equipo con ramas feature, pull requests hacia develop y ramas release, y publiqué la Web Application v1.1.0 y los Web Services v2.0.0 con sus tags. Con los productos desplegados, recorrí el flujo completo en producción con datos limpios, documenté la evidencia de ejecución del Sprint 4 (5.2.4.5) y actualicé los diagramas C4 con la nueva vista de componentes. Los errores que encontré durante las pruebas los reporté a cada responsable para que pudieran corregirlos.<br><br>
 
 Mendoza Boluarte , Pierre Alessandro<br>
 av1:<br>
@@ -347,18 +420,24 @@ Participé activamente en la planificación de las actividades para el informe y
 tb1:<br>
 Trabaje de acuerdo a las tareas que se nos asignaron en el Sprint 2 , asi mismo segui el flujo de trabajo de branches para tener mayor control sobre el proyeto, para luego solicitar los pull request una vez acabada la tarea,de esta forma pude concluir mis tareas y que se integrara con los demas , validando siempre si habia algun error y corrigiendolo a tiempo.<br><br>
 
-tb1:<br>
+av2:<br>
 Cumpli con mis responsabilidades de acuerdo a las tareas que se nos asignaron en el Sprint 3 ,siguiendo el flujo de trabajo de branches para tener mayor control sobre el proyeto y poder comprobar que mi parte se acoplaba a la reazalida por mi equipo, para luego solicitar los pull request una vez acabada la tarea,de esta forma pude concluir mis tareas y que se integrara con los demas , validando siempre si habia algun error y corrigiendolo a tiempo.<br><br>
+
+tb2:<br>
+Planifiqué y ejecuté las tareas asignadas para el rediseño de la Landing Page durante el Sprint 4, organizando mi trabajo mediante ramas y Pull Requests para facilitar la integración con los demás aportes del equipo. También documenté los avances correspondientes al wireframe, mock-up, meta tags y evidencia de despliegue de los tres productos. Validé los cambios realizados en distintos tamaños de pantalla y coordiné con mis compañeros la integración de la Landing Page con la Web Application y los Web Services, cumpliendo con las tareas asignadas dentro del plazo establecido.<br><br>
 
 
 Gutierrez Tume,Stanley Jeremy<br>
 av1:<br>
 Apliqué el flujo de trabajo colaborativo establecido por el equipo (ramas, Pull Requests y Conventional Commits) tanto en el repositorio del informe como en el del Landing Page, cumpliendo con los entregables asignados dentro de los plazos establecidos para esta entrega.<br><br>
 tb1:<br>
-Apliqué el flujo de trabajo colaborativo establecido por el equipo (ramas por feature, Pull Requests y Conventional Commits) para integrar mis correcciones al catálogo e inventario, cumpliendo con los entregables asignados dentro del plazo establecido para esta entrega. Validé exhaustivamente el funcionamiento end-to-end de mi módulo (registro de productos, proveedores, alertas de stock) antes de integrarlo, y documenté los hallazgos para mantener informado al equipo sobre el estado real de la aplicación. 
+Apliqué el flujo de trabajo colaborativo establecido por el equipo (ramas por feature, Pull Requests y Conventional Commits) para integrar mis correcciones al catálogo e inventario, cumpliendo con los entregables asignados dentro del plazo establecido para esta entrega. Validé exhaustivamente el funcionamiento end-to-end de mi módulo (registro de productos, proveedores, alertas de stock) antes de integrarlo, y documenté los hallazgos para mantener informado al equipo sobre el estado real de la aplicación.
 <br><br>
 av2:<br>
 Planifiqué y completé dentro del plazo establecido el desarrollo de los 13 endpoints asignados a mi bounded context, siguiendo el flujo de trabajo del equipo (ramas feature, Pull Requests y Conventional Commits), y validé exhaustivamente cada endpoint mediante pruebas manuales (.http) antes de integrarlo a develop. Conecté el frontend de Catalog e Inventory a la API real, reemplazando la Fake API utilizada hasta el Sprint 2, y documenté el diagrama de base de datos actualizado (sección 4.8.1) con las 19 tablas generadas por el esquema real.
+<br><br>
+tb2:<br>
+Planifiqué y completé dentro del plazo establecido las tres tareas de mi paquete (pruebas del backend, vista de Caja en el frontend y las secciones del informe), siguiendo el flujo de trabajo del equipo (ramas feature, Pull Requests y Conventional Commits). Verifiqué exhaustivamente el funcionamiento end-to-end de mi módulo antes de integrarlo, documentando los resultados para mantener informado al equipo sobre el estado real de la entrega.
 <br><br>
 Quispe Palomino, Tony Jhunior<br>
 av1:<br>
@@ -366,6 +445,12 @@ Participé en la planificación y desarrollo de actividades relacionadas con la 
 
 tb1:<br>
 Fomente un entorno colaborativo al planificar y coordinar con el equipo la corrección de la base de datos y la división de tareas para el módulo de ventas, asegurando el cumplimiento de las entregas de interfaz de venta, asignación de clientes e historial transaccional.
+<br><br>
+av2:<br>
+Organicé las actividades asignadas al módulo de ventas durante el Sprint 3, siguiendo la distribución de responsabilidades y las convenciones de desarrollo establecidas por el equipo. Contribuí al avance conjunto del backend mediante el desarrollo de mis tareas y la coordinación de su integración con los demás módulos.
+<br><br>
+tb2:<br>
+Planifiqué y ejecuté las tareas de seguridad IAM del Sprint 4 mediante una rama feature y Conventional Commits, integrando mis ocho contribuciones del backend en develop. Verifiqué el registro de usuarios, el hashing de contraseñas y la autenticación JWT mediante pruebas locales en Scalar y MySQL Workbench, y comprobé la ejecución exitosa de 14 pruebas unitarias y 5 pruebas de aceptación. Documenté los resultados en el informe y comuniqué al equipo los pendientes de integración y despliegue para facilitar la continuidad del trabajo colaborativo.
 </th>
 <th>
 av1:<br>
@@ -376,11 +461,16 @@ Como equipo, logramos consolidar un entorno de trabajo altamente colaborativo e 
 
 av2:<br>
 Como equipo, promovimos un entorno de trabajo colaborativo e inclusivo mediante la división clara de responsabilidades por bounded contexts y el soporte mutuo durante la integración de los módulos. Establecimos metas ambiciosas para el Sprint 3 centradas en el desarrollo de la primera versión del backend RESTful y su despliegue junto con la aplicación web y la landing page. Planificamos metódicamente las tareas adoptando estándares estrictos de desarrollo, como Conventional Commits en inglés y revisiones mediante pull requests hacia develop. Como resultado de esta gestión articulada y el liderazgo distribuido, logramos cumplir con la totalidad de los objetivos técnicos y académicos en los plazos fijados.
+
+tb2:<br>
+Como equipo, establecimos metas claras en el Sprint Planning 4 (13 story points y 16 tareas distribuidas en el tablero Kanban) y planificamos nuestras actividades mediante ramas de trabajo aisladas bajo GitFlow para evitar conflictos de código y dependencias bloqueantes. Mantuvimos una comunicación abierta y respetuosa a través de canales síncronos y asíncronos, facilitando el apoyo mutuo entre los frentes de backend, frontend, landing page y documentación. Gracias a esta planificación estructurada y al compromiso colectivo con los plazos acordados, cumplimos satisfactoriamente todos los objetivos funcionales, de despliegue en producción y de entrega final del TB2.
+</th>
 </tr>
 </tbody>
 </table>
 
 <div style="page-break-before: always;"></div>
+
 
 # Capítulo I: Introducción
 
@@ -569,7 +659,47 @@ Debe mostrar la información importante de manera comprensible y responder rápi
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
-### 1.2.2.4. Lean UX Canvas.
+En esta sección se presentan las hipótesis de Lean UX de PetStock, elaboradas a partir de las Business Outcome Assumptions, User Outcome and Benefit Assumptions y Feature Assumptions definidas anteriormente. Estas hipótesis relacionan los resultados de negocio esperados con las necesidades de nuestros User Personas, Eduardo Salazar y Ximena Díaz, y las funcionalidades propuestas para la plataforma.
+
+**Hipótesis 1: Gestión de productos**
+
+Creemos que lograremos reducir en al menos un 30 % el tiempo dedicado a las tareas administrativas si Eduardo Salazar y Ximena Díaz pueden registrar, editar, organizar y consultar sus productos de manera eficiente con la funcionalidad de gestión de productos de PetStock.
+
+**Hipótesis 2: Módulo de inventario**
+
+Creemos que lograremos reducir en al menos un 20 % los quiebres de stock si Eduardo Salazar y Ximena Díaz obtienen un mayor control sobre las existencias disponibles con el módulo de inventario, mediante el registro de entradas y salidas de productos.
+
+**Hipótesis 3: Alertas de stock mínimo**
+
+Creemos que lograremos reducir en al menos un 20 % los quiebres de stock si Eduardo Salazar y Ximena Díaz identifican oportunamente los productos que necesitan reposición con el sistema de alertas de stock mínimo.
+
+**Hipótesis 4: Módulo de ventas**
+
+Creemos que lograremos reducir en al menos un 30 % el tiempo dedicado a las tareas administrativas si Eduardo Salazar y Ximena Díaz pueden registrar sus ventas de manera rápida y ordenada con el módulo de ventas de PetStock.
+
+**Hipótesis 5: Módulo de clientes**
+
+Creemos que lograremos aumentar la retención de clientes de PetStock en al menos un 20 % si Eduardo Salazar y Ximena Díaz pueden organizar la información de sus compradores y consultar su historial de compras con el módulo de clientes.
+
+**Hipótesis 6: Módulo de reportes**
+
+Creemos que lograremos que al menos el 70 % de nuestros clientes utilice PetStock de manera recurrente durante su jornada laboral si Eduardo Salazar y Ximena Díaz pueden analizar el comportamiento de sus ventas, compras e inventario y tomar mejores decisiones con el módulo de reportes.
+
+**Hipótesis 7: Dashboard**
+
+Creemos que lograremos que al menos el 70 % de nuestros clientes utilice PetStock de manera recurrente durante su jornada laboral si Eduardo Salazar y Ximena Díaz pueden conocer rápidamente la situación de sus negocios con un Dashboard que centralice los indicadores de ventas, inventario y alertas.
+
+**Hipótesis 8: Interfaz sencilla y navegación organizada**
+
+Creemos que lograremos que al menos el 10 % de los usuarios interesados se convierta en clientes de pago si Eduardo Salazar y Ximena Díaz pueden acceder y gestionar la información de sus negocios sin requerir conocimientos técnicos avanzados con una interfaz sencilla, intuitiva y una navegación organizada.
+
+**Hipótesis 9: Módulo de Perfil y Configuración**
+
+Creemos que lograremos mantener una tasa de cancelación mensual inferior al 10 % si Eduardo Salazar y Ximena Díaz pueden gestionar sus datos personales y preferencias para adaptar la plataforma a sus necesidades con el módulo de Perfil y Configuración.
+
+Estas hipótesis permitirán orientar la validación de PetStock mediante entrevistas, pruebas de usabilidad y la evaluación de los indicadores de negocio establecidos, con el propósito de comprobar si las funcionalidades propuestas generan los beneficios esperados para nuestros segmentos objetivo.
+
+#### 1.2.2.4. Lean UX Canvas.
 
 | 1. Business Problem | 5. Solutions | 2. Business Outcomes |
 | :--- | :--- | :--- |
@@ -630,9 +760,9 @@ Comercios minoristas dirigidos a un público que busca una mayor especializació
 
 
 
-## Capítulo II: Requirements Elicitation & Analysis
+# Capítulo II: Requirements Elicitation & Analysis
 
-### 2.1. Competidores.
+## 2.1. Competidores.
 En esta sección se identifican y describen los principales competidores directos e indirectos que operan en el dominio del problema que PetStock aborda: la gestión de inventarios, control de ventas y digitalización de procesos para pequeñas tiendas y establecimientos del sector retail de mascotas. Las alternativas seleccionadas comparten con PetStock la propuesta de valor orientada a optimizar el funcionamiento de los comercios mediante herramientas digitales y plataformas en la nube.
 
 * **Nubox:** Empresa y plataforma de software en la nube enfocada en la gestión administrativa, contable y facturación electrónica para pequeñas y medianas empresas en Latinoamérica. Si bien su enfoque principal es el cumplimiento tributario y contable, compite en el mercado al ofrecer soluciones automatizadas que buscan digitalizar los procesos de los negocios minoristas.
@@ -671,9 +801,9 @@ A partir del análisis competitivo realizado frente a Nubox, Loyverse POS y Hold
 * **Estrategia de simplicidad de interfaz frente a la complejidad técnica:** Mientras los sistemas ERP integrales exigen curvas de aprendizaje complejas y personal técnico especializado, PetStock prioriza una experiencia de usuario sumamente intuitiva. La táctica consiste en diseñar una plataforma web responsive ágil, eliminando menús contables confusos y botones innecesarios, permitiendo que el administrador o cajero gestione las ventas y el inventario en pocos clics sin necesidad de conocimientos previos en computación.
 * **Estrategia de mitigación ante la resistencia al registro digital:** Ante la inercia de los tenderos tradicionales acostumbrados al uso de cuadernos y registros manuales, PetStock enfoca su propuesta en la prevención directa de pérdidas económicas por quiebres de stock. La táctica consiste en destacar visualmente en las alertas automáticas el dinero exacto que el comerciante deja de perder al reponer a tiempo sus productos más vendidos, convirtiendo la herramienta digital en un aliado indispensable para la rentabilidad diaria del establecimiento.
 
-### 2.2. Entrevistas. 
+## 2.2. Entrevistas. 
 
-#### 2.2.1. Diseño de entrevistas.
+### 2.2.1. Diseño de entrevistas.
 Las entrevistas constituyen la principal técnica de investigación cualitativa para la validación del problema y la propuesta de valor de PetStock. El objetivo es comprender en profundidad las necesidades, frustraciones, comportamientos actuales y expectativas de los dos segmentos de usuario identificados: los dueños o administradores de pequeñas tiendas de barrio (Sectores C/D) y los propietarios de boutiques especializadas en productos premium (Sectores A/B). 
 
 **Objetivos Generales del Proceso de Entrevistas**
@@ -715,7 +845,7 @@ Las entrevistas constituyen la principal técnica de investigación cualitativa 
   * ¿Qué tan importante considera contar con reportes analíticos de ventas por categoría para la toma de decisiones comerciales y reposición con proveedores?
   * ¿Estaría dispuesto a migrar la administración completa de su boutique a un modelo de software en la nube si este le garantiza optimizar su capital de trabajo?c
 
-## 2.2.2. Registro de entrevistas
+### 2.2.2. Registro de entrevistas
 
 **Segmento 1: Tiendas de alimentos y consumo frecuente para mascotas**
 
@@ -786,7 +916,7 @@ Las entrevistas constituyen la principal técnica de investigación cualitativa 
   </tr>
   <tr>
     <td><b>Enlace (Anexo n.º –)</b></td>
-    <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQBNWv2B8S8OTZJPggxgAslPAarxSqgp5bYKIKIhboc4k9c?e=6F0Lb0&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Entrevista 2-Seg 1</a></td>
+    <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQBNWv2B8S8OTZJPggxgAslPAaXqxPBSUsBy7Y1A-bsLn_M">Entrevista 2-Seg 1</a></td>
   </tr>
   <tr>
     <td><b>Resumen</b></td>
@@ -900,7 +1030,7 @@ Las entrevistas constituyen la principal técnica de investigación cualitativa 
   </tr>
   <tr>
     <td><b>Enlace (Anexo n.º –)</b></td>
-    <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQBdCYPW_kzGR6SmaSAEX7eXAVf6hgWV6JKt2k18xJmRAIE?e=O2wXFK&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Entrevista 5-Seg 2</a></td>
+    <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQBdCYPW_kzGR6SmaSAEX7eXAVf6hgWV6JKt2k18xJmRAIE">Entrevista 5-Seg 2</a></td>
   </tr>
   <tr>
     <td><b>Resumen</b></td>
@@ -1065,7 +1195,7 @@ El Empathy Mapping nos ayuda a entender mas sobre la experiencia cognitica y emo
 </div>
 
 
-### 2.4. Big Picture Event Storming
+## 2.4. Big Picture Event Storming
 
 En esta sección se presenta el Big Picture Event Storming del proyecto PetStock, elaborado como una visión general del dominio comercial del retail minorista de mascotas en el Perú.Esta técnica permitió modelar el dominio de negocio rastreando de manera cronológica los eventos significativos que ocurren en las tiendas en el día a día, desde la configuración inicial del catálogo y el abastecimiento de mercadería, hasta el registro de ventas, el control de inventario y el balance de cierre diario.
 
@@ -1073,7 +1203,7 @@ En esta sección se presenta el Big Picture Event Storming del proyecto PetStock
   <img src="assets/big-picture-event-storming/bigpictureventstorming.jpg" alt=""/>
 </div>
 
-### 2.5. Ubiquitous Language
+## 2.5. Ubiquitous Language
 
 El siguiente glosario define los términos clave del dominio de gestión comercial de tiendas de mascotas. Su propósito es establecer un lenguaje común entre todos los integrantes del equipo y los stakeholders del proyecto, evitando ambigüedades en la comunicación durante el desarrollo de PetStock.
 
@@ -1126,7 +1256,7 @@ El siguiente glosario define los términos clave del dominio de gestión comerci
 | **US14** | Editar datos de producto | Como dueño de negocio, quiero modificar el precio o existencias de un producto existente, para mantener actualizado el catálogo ante variaciones del mercado. | **Scenario 01: Edición correcta de precio y stock**<br>- **Given** un producto previamente registrado en el inventario<br>- **When** el usuario modifica su precio de venta o stock mínimo y confirma la edición<br>- **Then** el sistema actualiza la ficha del ítem con los nuevos datos en el catálogo.<br><br>**Scenario 02: Intento de modificar producto no existente**<br>- **Given** una solicitud de edición sobre un identificador de producto eliminado o inválido<br>- **When** el sistema procesa la actualización<br>- **Then** el sistema notifica que el producto no se encuentra disponible. | EP03 |
 | **US15** | Desactivar producto del catálogo | Como dueño de negocio, quiero cambiar el estado de un producto a inactivo, para impedir que se comercialice temporalmente sin eliminar su historial. | **Scenario 01: Deshabilitación de producto para venta**<br>- **Given** un producto activo registrado en el inventario<br>- **When** el usuario cambia el estado del ítem a inactivo<br>- **Then** el sistema deshabilita el producto impidiendo su selección en el módulo de ventas.<br><br>**Scenario 02: Reactivación de producto inactivo**<br>- **Given** un producto con estado inactivo<br>- **When** el usuario modifica su disponibilidad a activo<br>- **Then** el sistema lo habilita nuevamente para el registro de ventas directas. | EP03 |
 | **US16** | Identificación de productos con stock bajo | Como dueño de tienda de alimentos, quiero ver el contador de alertas en el Dashboard y la lista de ítems en estado crítico, para identificar desabastecimientos antes de quedar sin stock. | **Scenario 01: Activación automática de alerta por stock crítico**<br>- **Given** un producto con stock actual igual o menor a su umbral mínimo configurado<br>- **When** la plataforma evalúa los niveles de existencias<br>- **Then** el sistema clasifica el producto en "Alerta Crítica" e incrementa el contador de bajo stock en el Dashboard.<br><br>**Scenario 02: Desactivación de alerta tras reabastecimiento**<br>- **Given** un producto en estado de "Alerta Crítica"<br>- **When** el nivel de stock del producto se incrementa superando el umbral mínimo<br>- **Then** el sistema remueve la alerta crítica del ítem y descuenta el contador del Dashboard. | EP04 |
-| **US17** | Contactar proveedor para reposición | Como dueño de negocio, quiero seleccionar un proveedor de la lista sugerida y la cantidad de reabastecimiento, para iniciar la solicitud por llamada o WhatsApp. | **Scenario 01: Generación de enlace de contacto a proveedor**<br>- **Given** un producto en alerta crítica y un proveedor seleccionado de la lista de distribuidores<br>- **When** el usuario confirma la acción de contactar al proveedor<br>- **Then** el sistema abre la aplicación externa de comunicación (WhatsApp/Teléfono) con el mensaje de pedido pre completado.<br><br>**Scenario 02: Bloqueo de contacto sin seleccionar proveedor**<br>- **Given** un producto en alerta crítica dentro de la pantalla de reposición<br>- **When** el usuario intenta proceder sin haber seleccionado un proveedor de la lista<br>- **Then** el sistema detiene la operación y exige la selección de un distribuidor. | EP04 |
+| **US17** | Contactar proveedor para reposición | Como dueño de negocio, quiero seleccionar un proveedor de la lista sugerida y la cantidad de reabastecimiento, para iniciar la solicitud por llamada telefónica. | **Scenario 01: Generación de enlace de contacto a proveedor**<br>- **Given** un producto en alerta crítica y un proveedor seleccionado de la lista de distribuidores<br>- **When** el usuario confirma la acción de contactar al proveedor<br>- **Then** el sistema abre la aplicación de teléfono con el número del proveedor para realizar el pedido.<br><br>**Scenario 02: Bloqueo de contacto sin seleccionar proveedor**<br>- **Given** un producto en alerta crítica dentro de la pantalla de reposición<br>- **When** el usuario intenta proceder sin haber seleccionado un proveedor de la lista<br>- **Then** el sistema detiene la operación y exige la selección de un distribuidor. | EP04 |
 | **US18** | Registrar venta directa | Como dueña de tienda boutique, quiero registrar los productos y la cantidad vendida en mostrador, para descontar automáticamente las existencias del inventario general. | **Scenario 01: Venta exitosa y descuento automático de existencias**<br>- **Given** un producto con 10 unidades de stock disponible<br>- **When** el usuario registra la venta de 2 unidades de dicho producto<br>- **Then** el sistema procesa la transacción, reduce el stock a 8 unidades y guarda el movimiento.<br><br>**Scenario 02: Rechazo de venta por stock insuficiente**<br>- **Given** un producto con 1 unidad disponible en inventario<br>- **When** el usuario intenta registrar una venta por una cantidad de 3 unidades<br>- **Then** el sistema rechaza la transacción y advierte sobre la falta de unidades suficientes. | EP05 |
 | **US19** | Asignar cliente recurrente a la venta | Como dueña de tienda boutique, quiero ingresar el nombre del cliente durante el registro de la venta, para vincular la transacción a su historial de consumo. | **Scenario 01: Vinculación exitosa de venta a cliente**<br>- **Given** el formulario de registro de venta directa<br>- **When** el usuario ingresa el nombre de un cliente e ingresa la transacción<br>- **Then** el sistema almacena la venta asociando el consumo a la ficha del cliente especificado.<br><br>**Scenario 02: Venta registrada sin asignación de cliente**<br>- **Given** el registro de una venta directa<br>- **When** el usuario procesa la transacción dejando en blanco la asignación de cliente<br>- **Then** el sistema guarda la venta bajo la categoría de cliente genérico o público general. | EP05 |
 | **US20** | Consultar historial de transacciones de clientes | Como dueña de negocio, quiero consultar la lista cronológica de ventas pasadas por cliente, para conocer sus hábitos de compra y recomendar productos. | **Scenario 01: Despliegue de compras pasadas del cliente**<br>- **Given** un cliente con transacciones previamente registradas<br>- **When** el usuario consulta la sección de historial de compras del cliente<br>- **Then** el sistema presenta el detalle cronológico de las fechas, ítems y montos consumidos.<br><br>**Scenario 02: Consulta de historial en cliente sin compras previas**<br>- **Given** un cliente recientemente registrado que no ha realizado compras<br>- **When** el usuario accede a su historial<br>- **Then** el sistema notifica la ausencia de registros de venta para dicho cliente. | EP05 |
@@ -1198,7 +1328,7 @@ El Product Backlog reúne y ordena los User Stories de PetStock según el valor 
 | **14** | **US14** | Editar datos de producto | Como dueño de negocio, quiero modificar el precio o existencias de un producto existente, para mantener actualizado el catálogo ante variaciones del mercado. | **2** |
 | **15** | **US15** | Desactivar producto del catálogo | Como dueño de negocio, quiero cambiar el estado de un producto a inactivo, para impedir que se comercialice temporalmente sin eliminar su historial. | **2** |
 | **16** | **US16** | Identificación de productos con stock bajo | Como dueño de tienda de alimentos, quiero ver el contador de alertas en el Dashboard y la lista de ítems en estado crítico, para identificar desabastecimientos antes de quedar sin stock. | **5** |
-| **17** | **US17** | Contactar proveedor para reposición | Como dueño de negocio, quiero seleccionar un proveedor de la lista sugerida y la cantidad de reabastecimiento, para iniciar la solicitud por llamada o WhatsApp. | **3** |
+| **17** | **US17** | Contactar proveedor para reposición | Como dueño de negocio, quiero seleccionar un proveedor de la lista sugerida y la cantidad de reabastecimiento, para iniciar la solicitud por llamada telefónica. | **3** |
 | **18** | **US18** | Registrar venta directa | Como dueña de tienda boutique, quiero registrar los productos y la cantidad vendida en mostrador, para descontar automáticamente las existencias del inventario general. | **5** |
 | **19** | **US19** | Asignar cliente recurrente a la venta | Como dueña de tienda boutique, quiero ingresar el nombre del cliente durante el registro de la venta, para vincular la transacción a su historial de consumo. | **2** |
 | **20** | **US20** | Consultar historial de transacciones de clientes | Como dueña de negocio, quiero consultar la lista cronológica de ventas pasadas por cliente, para conocer sus hábitos de compra y recomendar productos. | **3** |
@@ -1388,15 +1518,27 @@ Para garantizar el posicionamiento en buscadores y una estructuración correcta 
 
 >Landing Page
 
-* Title (`<title>`): PetStock | Software de Gestión de Inventario y Ventas para Pet Shops
+* Title (`<title>`): PetStock | Inventory and sales management for pet shops. Define el título principal de la Landing Page, utilizado en la pestaña del navegador y en los resultados de búsqueda.
 
-* Autor (`<meta name="author" content="Nexora">`): Identifica formalmente a Nexora como la empresa que desarrolla la plataforma
+* Autor (`<meta name="author" content="Nexora">`): Identifica formalmente a Nexora como la empresa que desarrolla la plataforma.
 
-* Charset (`<meta charset="UTF-8">`): Se usa para especificar que conjunto de caracteres se está usando en este caso los caracteres latinos así garantizamos que la tipografía se vea bien
+* Charset (`<meta charset="UTF-8">`): Se utiliza para especificar el conjunto de caracteres empleado por la página, permitiendo representar correctamente caracteres especiales y textos en español e inglés.
 
-* Meta Description (`<meta name="description" content="...">`): Define la descripción de la página para los motores de búsqueda ejemplo:"Sistema para tiendas de mascotas en Perú. Administra tu inventario…"
+* Viewport (`<meta name="viewport" content="width=device-width, initial-scale=1.0">`): Permite que la Landing Page adapte correctamente su contenido a diferentes tamaños de pantalla, siendo fundamental para la visualización responsive en dispositivos móviles.
 
-* Meta Keywords (`<meta name="keywords" content="...">`): Especifica las palabras clave para el posicionamiento puede ser "software tienda mascotas, sistema inventario pet shop,gestión de proveedores, PetStock".
+* Meta Description (`<meta name="description" content="PetStock helps pet shops in Peru control inventory, sales, purchases and cash shifts from one simple web application.">`): Define la descripción de la página para los motores de búsqueda. Comunica que PetStock ayuda a las tiendas de mascotas en Perú a controlar inventario, ventas, compras y turnos de caja desde una aplicación web.
+
+* Meta Keywords (`<meta name="keywords" content="pet shop inventory, pet store sales, stock alerts, cash shift, Peru, PetStock">`): Especifica palabras clave relacionadas con la plataforma, como inventario para pet shops, ventas, alertas de stock, turnos de caja, Perú y PetStock.
+
+* Open Graph Title (`<meta property="og:title" content="PetStock">`): Define el título que se muestra cuando la Landing Page es compartida en plataformas compatibles con Open Graph.
+
+* Open Graph Description (`<meta property="og:description" content="Inventory and sales management for pet shops.">`): Define la descripción utilizada al compartir la Landing Page en plataformas que utilizan metadatos Open Graph.
+
+* Open Graph Image (`<meta property="og:image" content="assets/Dashboard.png">`): Define la imagen representativa utilizada al compartir la Landing Page mediante plataformas compatibles con Open Graph. En este caso, se utiliza `Dashboard.png`.
+
+* Favicon (`<link rel="icon" type="image/png" href="assets/logo-petstock.png">`): Define el icono que identifica a PetStock en la pestaña del navegador.
+
+* Idioma (`<html lang="en">`): Define el inglés como idioma inicial del documento. La Landing Page cuenta además con un sistema de internacionalización que permite cambiar dinámicamente entre inglés y español.
 
 >Aplicacion web 
 
@@ -1406,15 +1548,15 @@ Para garantizar el posicionamiento en buscadores y una estructuración correcta 
 
 ### 4.2.4. Searching Systems
 
-### Landing Page
+#### Landing Page
 
 La Landing Page de PetStock no incorpora una búsqueda textual. La página comunica la propuesta de valor de la plataforma y dirige al visitante hacia el registro, por lo que su contenido se organizará mediante secciones y enlaces ancla. Incluir un buscador en esta etapa añadiría una acción innecesaria para un visitante que todavía está conociendo el producto.
 
-### Web Application
+#### Web Application
 
 La Web Application incorpora búsquedas dentro de los módulos donde el administrador necesita localizar información operativa. Cada búsqueda se mantiene dentro de su contexto para evitar resultados confusos. Por ejemplo, un término ingresado en Stock busca productos, mientras que el mismo término en Historial de compras busca clientes.
 
-### Búsqueda de productos con bajo stock
+#### Búsqueda de productos con bajo stock
 
 **Dónde:** módulo Stock.
 
@@ -1430,7 +1572,7 @@ La Web Application incorpora búsquedas dentro de los módulos donde el administ
 
 La búsqueda responde a la necesidad de los administradores de detectar productos faltantes sin revisar anaqueles, cuadernos o archivos de Excel. Para las tiendas de alta rotación, permite ubicar rápidamente alimentos y productos de venta frecuente. Para las boutiques especializadas, permite revisar artículos con menor movimiento que requieren atención.
 
-### Búsqueda de clientes e historial de compras
+#### Búsqueda de clientes e historial de compras
 
 **Dónde:** módulo Historial de compras.
 
@@ -1444,7 +1586,7 @@ La búsqueda responde a la necesidad de los administradores de detectar producto
 
 **Estado vacío:** "Todavía no se registran compras de clientes."
 
-### Selección de proveedor
+#### Selección de proveedor
 
 **Dónde:** pantalla Seleccionar proveedor, accesible desde una alerta de stock crítico.
 
@@ -1456,7 +1598,7 @@ La búsqueda responde a la necesidad de los administradores de detectar producto
 
 No se incorpora una búsqueda de proveedores en esta primera versión porque la pantalla presenta una lista breve y relacionada directamente con el producto crítico seleccionado. Si el número de proveedores registrados aumenta en futuras iteraciones, se podrá añadir una barra de búsqueda por nombre comercial o categoría de productos.
 
-### Filtros de reportes
+#### Filtros de reportes
 
 **Dónde:** módulo Reportes.
 
@@ -1466,7 +1608,7 @@ No se incorpora una búsqueda de proveedores en esta primera versión porque la 
 
 La vista prioriza información resumida para que el administrador identifique tendencias sin revisar manualmente cada venta. El listado de productos con menor movimiento responde especialmente a las necesidades del segmento de tiendas premium, que requiere detectar productos que permanecen demasiado tiempo en inventario.
 
-### Principios del sistema de búsqueda
+#### Principios del sistema de búsqueda
 
 **Búsqueda por contexto:** cada módulo busca únicamente la información relacionada con su función. Stock busca productos y el Historial de compras busca clientes.
 
@@ -1480,19 +1622,19 @@ La vista prioriza información resumida para que el administrador identifique te
 
 ### 4.2.5. Navigation Systems
 
-### Landing Page
+#### Landing Page
 
 La Landing Page utilizará navegación de una sola página mediante enlaces ancla. El encabezado permitirá desplazarse hacia las secciones principales de la página, como propuesta de valor, beneficios, funcionamiento de PetStock y registro. El logo llevará al inicio de la Landing Page y el call-to-action principal dirigirá al visitante a la pantalla de creación de cuenta.
 
 Esta estructura permite que un dueño o administrador conozca primero cómo PetStock puede ayudarle a controlar su tienda antes de iniciar el registro.
 
-### Web Application
+#### Web Application
 
 La Web Application está diseñada principalmente para dispositivos móviles. Por este motivo, la navegación debe permitir que el administrador llegue a las funciones frecuentes con pocos pasos, especialmente durante una venta o cuando necesita revisar una alerta de stock.
 
 El Dashboard funciona como pantalla principal después del inicio de sesión. Desde esta vista, el usuario revisa el estado general de su tienda y accede a acciones rápidas, como añadir un producto, registrar una venta o ver productos con bajo stock.
 
-### Navegación global
+#### Navegación global
 
 La navegación principal se ubicará en una barra inferior persistente con los siguientes accesos:
 
@@ -1506,7 +1648,7 @@ El módulo de Reportes se podrá acceder desde Dashboard mediante la tarjeta de 
 
 La opción activa se distinguirá mediante color, icono y etiqueta visible. En la versión final se utilizará el naranja de PetStock para resaltar la opción seleccionada y los botones de acción principales.
 
-### Navegación desde Dashboard
+#### Navegación desde Dashboard
 
 El Dashboard presenta un resumen del negocio y funciona como punto de acceso a las tareas operativas:
 
@@ -1518,7 +1660,7 @@ El Dashboard presenta un resumen del negocio y funciona como punto de acceso a l
 
 Las acciones rápidas reducen pasos para actividades que forman parte de la rutina diaria de una tienda de mascotas.
 
-### Navegación jerárquica
+#### Navegación jerárquica
 
 Las pantallas secundarias incluyen una flecha de retorno en la parte superior izquierda. Esta acción devuelve al usuario a la vista anterior sin perder el contexto de la tarea.
 
@@ -1528,7 +1670,7 @@ El flujo de reposición mantiene una secuencia directa:
 
 En este recorrido, el administrador puede revisar el producto crítico, elegir un proveedor relacionado y generar el contacto de reposición. La pantalla muestra el producto y la cantidad sugerida para evitar que el usuario pierda el contexto durante la selección.
 
-### Navegación de perfil
+#### Navegación de perfil
 
 El módulo Mi perfil reúne acciones de cuenta y configuración:
 
@@ -1541,7 +1683,7 @@ El módulo Mi perfil reúne acciones de cuenta y configuración:
 
 La pantalla Editar perfil permite modificar nombres, apellidos, correo electrónico, contraseña y fotografía. Al guardar cambios, el sistema confirma la actualización; al cancelar, el usuario vuelve a Mi perfil sin aplicar modificaciones.
 
-### Criterios de navegación
+#### Criterios de navegación
 
 **Punto de inicio claro:** después de iniciar sesión o registrarse, el sistema lleva al Dashboard. Desde esta vista, el administrador identifica el estado de su negocio y las tareas pendientes.
 
@@ -1558,54 +1700,24 @@ La pantalla Editar perfil permite modificar nombres, apellidos, correo electrón
 ### 4.3.1. Landing Page Wireframe
 
 <p align="center">
-  <img src="assets/wireframes/landscape-wireframe-landing.png" alt="Landing Page Wireframe - Landscape">
+  <img src="assets/wireframes/PetStock — Desktop low-fidelity wireframe.png" alt="Landing Page Wireframe - Desktop">
 </p>
 
 <p align="center">
-  <img src="assets/wireframes/header-wireframe-mobile.png" alt="Header Wireframe - Mobile">
+  <img src="assets/wireframes/PetStock — Mobile low-fidelity wireframe.png" alt="Landing Page Wireframe - Mobile">
 </p>
 
-<p align="center">
-  <img src="assets/wireframes/section1-wireframe-mobile.png" alt="Section 1 Wireframe - Mobile">
-</p>
+**El rediseño de la Landing Page de PetStock se enfocó en mejorar la jerarquía visual, la organización del contenido y la comunicación de la propuesta de valor. Se reorganizaron los elementos de la página para facilitar la identificación de las principales funcionalidades y beneficios de la plataforma, incorporando CTA diferenciados según el segmento de usuario. Asimismo, se añadieron las secciones de vistas previas y videos para complementar la información presentada y permitir una mejor comprensión de las funcionalidades de la aplicación.**
 
-<p align="center">
-  <img src="assets/wireframes/section2-wireframe-mobile.png" alt="Section 2 Wireframe - Mobile">
-</p>
-
-<p align="center">
-  <img src="assets/wireframes/section3-wireframe-mobile.png" alt="Section 3 Wireframe - Mobile">
-</p>
-
-<p align="center">
-  <img src="assets/wireframes/section4-wireframe-mobile.png" alt="Section 4 Wireframe - Mobile">
-</p>
-
-<p align="center">
-  <img src="assets/wireframes/section5-wireframe-mobile.png" alt="Section 5 Wireframe - Mobile">
-</p>
-
-<p align="center">
-  <img src="assets/wireframes/section6-wireframe-mobile.png" alt="Section 6 Wireframe - Mobile">
-</p>
-
-<p align="center">
-  <img src="assets/wireframes/section7-wireframe-mobile.png" alt="Section 7 Wireframe - Mobile">
-</p>
-
-<p align="center">
-  <img src="assets/wireframes/section8-wireframe-mobile.png" alt="Section 8 Wireframe - Mobile">
-</p>
-
-<p align="center">
-  <img src="assets/wireframes/section9-wireframe-mobile.png" alt="Section 9 Wireframe - Mobile">
-</p>
+**Desde el punto de vista de la experiencia de usuario, se implementó una estructura responsive que permite adaptar la Landing Page a dispositivos desktop y mobile. También se mantuvo la funcionalidad de internacionalización entre español e inglés y se consideraron aspectos de accesibilidad, navegación y legibilidad. En conjunto, estos cambios buscan proporcionar una interfaz más clara, consistente y accesible, alineada con los objetivos de comunicación y presentación de PetStock.**
 
 ### 4.3.2. Landing Page Mock-up.
 
 <p align="center">
-  <img src="assets/landing-mockup/landing-mockup.png" alt="Landing Page Mock-up">
+  <img src="assets/landing-mockup/Landing-Petstock.png" alt="Landing Page Mock-up">
 </p>
+
+
 
 ## 4.4. Web Applications UX/UI Design
 
@@ -1654,7 +1766,7 @@ La pantalla Editar perfil permite modificar nombres, apellidos, correo electrón
   <img src="assets/web-applications/wireflow-03.PNG" alt="Wireflow">
 </p>
 
-**Explicación del flujo:** El flujo inicia en el Dashboard, donde el usuario nota la alerta de "3 alertas" en el botón "Ver productos bajo stock" e ingresa para revisar su inventario. En la vista de Stock, identifica los ítems en Alerta Crítica (como el alimento de 15 kg con solo 2 unidades) y presiona el botón "+ Reponer". Esto lo dirige a la pantalla de Seleccionar proveedor, donde el sistema le presenta la lista de distribuidores disponibles y sugiere la cantidad exacta a pedir. Al elegir un proveedor y presionar "Contactar proveedor", la app genera la solicitud para enviársela directamente por WhatsApp o llamada. Finalmente, el proceso asegura un reabastecimiento rápido y manual sin realizar cargos o pedidos automáticos sin supervisión.
+**Explicación del flujo:** El flujo inicia en el Dashboard, donde el usuario nota la alerta de "3 alertas" en el botón "Ver productos bajo stock" e ingresa para revisar su inventario. En la vista de Stock, identifica los ítems en Alerta Crítica (como el alimento de 15 kg con solo 2 unidades) y presiona el botón "+ Reponer". Esto lo dirige a la pantalla de Seleccionar proveedor, donde el sistema le presenta la lista de distribuidores disponibles y sugiere la cantidad exacta a pedir. Al elegir un proveedor y presionar "Contactar proveedor", la app muestra el teléfono del proveedor para hacer el pedido directamente por llamada. Finalmente, el proceso asegura un reabastecimiento rápido y manual sin realizar cargos o pedidos automáticos sin supervisión.
 
 **Wireflow 04 - Mi Perfil** 
 **User Persona:** Ximena Diaz 
@@ -1822,26 +1934,26 @@ Durante el refinamiento, se identificaron además policies de integración entre
 
 ### 4.6.2. Software Architecture Context Diagram
 
-<img width="940" height="344" alt="image" src="https://github.com/user-attachments/assets/3f188a2f-0449-4cb4-a422-de044b54c1f2" />
+<img width="940" alt="Diagrama de contexto de PetStock" src="./assets/sprint-4/c4/petstock-context-diagram.png" />
 
-El diagrama muestra a PetStock como sistema central, rodeado por sus dos actores: el Administrador de tienda, quien gestiona las operaciones diarias del negocio, y el Visitante, quien consulta información a través del Landing Page. Adicionalmente, se identifica la integración con WhatsApp Business API como sistema externo de terceros, utilizado para el envío de solicitudes de reposición a proveedores.
+El diagrama muestra a PetStock como sistema central, rodeado por sus dos actores: el Administrador de tienda, quien gestiona las operaciones diarias del negocio, y el Visitante, quien consulta información a través del Landing Page. PetStock también consume ExchangeRate-API, un servicio externo de terceros que publica el tipo de cambio entre monedas; con él la aplicación muestra, de forma referencial, el equivalente en dólares de los precios y de los totales de venta.
 
 
 ### 4.6.3. Software Architecture Container Diagrams
 
-<img width="940" height="365" alt="image" src="https://github.com/user-attachments/assets/761317b2-5c24-4826-84a0-560003642652" />
+<img width="940" alt="Diagrama de contenedores de PetStock" src="./assets/sprint-4/c4/petstock-container-diagram.png" />
 
-El diagrama descompone a PetStock en 4 containers independientes, cada uno constituyendo una unidad de despliegue autónoma: el Landing Page, la Web Application, el RESTful API y la Base de Datos. La Web Application se comunica con el API mediante peticiones JSON sobre HTTPS, mientras que el API es responsable de la persistencia de datos y de la integración con el servicio externo de WhatsApp Business API. 
+El diagrama descompone a PetStock en 4 containers independientes, cada uno constituyendo una unidad de despliegue autónoma: el Landing Page, la Web Application, el RESTful API y la Base de Datos. La Web Application se comunica con el API mediante peticiones JSON sobre HTTPS, mientras que el API es responsable de la persistencia de datos. Además, la Web Application consulta directamente a ExchangeRate-API el tipo de cambio PEN/USD mediante HTTPS/JSON; esta petición no pasa por el RESTful API ni envía el token de sesión o datos de la tienda.
 
 ### 4.6.4. Software Architecture Components Diagrams
 
 
-En esta sección se detalla el diseño orientado a objetos de la aplicación web PetStock, estructurado mediante diagramas de clases por capas (*Presentation*, *Application*, *Domain* e *Infrastructure*) para cada uno de los Bounded Contexts definidos en la arquitectura orientada a dominios (DDD).
+En esta sección se presenta el diagrama de componentes del container RESTful API, que muestra cómo se organiza internamente el backend de PetStock y cómo se comunica con la Web Application y con la Base de Datos.
 
-<img width="938" height="1164" alt="image" src="https://github.com/user-attachments/assets/dc6ac10b-8008-47ac-8cf8-c58c7c697eb7" />
+<img width="940" alt="Diagrama de componentes del RESTful API de PetStock" src="./assets/sprint-4/c4/petstock-component-diagram.png" />
 
 
-El diagrama presenta la descomposición interna del container RESTful API en 9 Controllers, cada uno alineado con un Bounded Context identificado en el Design-Level EventStorming (Identity & Access, Catalog & Supplier, Purchasing & Receiving, Inventory & Stock, Sales & Checkout, Cash Management, Customer, Business Analytics y Profile & Configuration). Adicionalmente, se identifican 2 Services de aplicación: el Auth Service, encargado de la validación de credenciales y generación de tokens JWT, y el Notification Service, responsable de la comunicación con WhatsApp Business API. La capa de Repositories, implementada con Entity Framework Core, centraliza el acceso a la Base de Datos para todos los Controllers. 
+El diagrama presenta la descomposición interna del container RESTful API en 9 Controllers, cada uno alineado con un Bounded Context identificado en el Design-Level EventStorming (Identity & Access, Catalog & Supplier, Purchasing & Receiving, Inventory & Stock, Sales & Checkout, Cash Management, Customer, Business Analytics y Profile & Configuration). Adicionalmente, se identifica un Service de aplicación, el Auth Service, encargado de la validación de credenciales y de la generación de tokens JWT. La capa de Repositories, implementada con Entity Framework Core, centraliza el acceso a la Base de Datos para todos los Controllers. 
 
 ## 4.7. Software Object-Oriented Design
 
@@ -1850,10 +1962,28 @@ El diagrama presenta la descomposición interna del container RESTful API en 9 C
 Los diagramas de clases representan la estructura interna, los atributos, los métodos y las relaciones de las entidades, stores, componentes y servicios de la API que sustentan la lógica de negocio de PetStock.
 
 #### Bounded Context 1: Identity & Access Management
-Agrupa los componentes, stores, entidades y servicios encargados de la autenticación, el registro de cuentas y la gestión de sesiones de los usuarios en la plataforma.
 
-![Identity & Access Bounded Context](assets/ClassDiagrams/Bounded-Context1.png)
+Agrupa los componentes, stores, entidades y servicios encargados de la autenticación, el registro de cuentas, la gestión de sesiones y el control de acceso de los usuarios en la plataforma PetStock.
 
+Durante el Sprint 4, se actualizó el diagrama de clases de este Bounded Context para incorporar los nuevos componentes de seguridad implementados en el backend, manteniendo la arquitectura por capas y los principios de Domain-Driven Design (DDD).
+
+Los principales componentes incorporados son:
+
+- **IHashingService:** interfaz que define las operaciones de hashing y verificación de contraseñas.
+- **HashingService:** implementación del servicio de hashing mediante BCrypt, evitando el almacenamiento de contraseñas en texto plano.
+- **ITokenService:** interfaz que define las operaciones de generación y validación de tokens JWT.
+- **TokenService:** servicio responsable de generar y validar los tokens de acceso de los usuarios.
+- **TokenSettings:** clase encargada de gestionar la configuración de seguridad de los tokens JWT.
+- **RequestAuthorizationMiddleware:** componente encargado de validar los tokens recibidos en las peticiones HTTP e identificar al usuario autenticado.
+- **RequestAuthorizationMiddlewareExtensions:** extensión que permite registrar el middleware en el pipeline de la aplicación.
+- **AuthorizeAttribute:** atributo encargado de restringir el acceso a los endpoints protegidos.
+- **AllowAnonymousAttribute:** atributo que permite el acceso público a las operaciones de registro e inicio de sesión.
+
+El siguiente diagrama presenta las clases originales del frontend y los componentes actualizados del backend. Los elementos resaltados en verde corresponden a las nuevas funcionalidades de autenticación y seguridad implementadas durante el Sprint 4.
+
+![Identity & Access Management Updated Class Diagram](assets/ClassDiagrams/new_Bounded-Context1.png)
+
+Esta implementación permite proteger los servicios REST de PetStock mediante autenticación JWT y mejorar la seguridad de las credenciales de los usuarios mediante BCrypt. Su funcionamiento fue validado mediante pruebas locales utilizando Scalar y MySQL. La integración final con el frontend y el despliegue se encuentran pendientes de coordinación con el equipo.
 #### Bounded Context 2: Catalog & Supplier Management
 Administra el catálogo general de productos, la clasificación por categorías y el registro de los proveedores encargados de abastecer la tienda.
 
@@ -1898,10 +2028,29 @@ Administra los datos personales del perfil del usuario, las preferencias del sis
 
 ## 4.8. Database Design
 
+## 4.8. Database Design
+
 ### 4.8.1. Database Diagrams
+
 El diseño de la base de datos de PetStock se ha estructurado de forma relacional y normalizada, reflejando de manera directa las entidades, atributos y relaciones definidos en el modelado por dominios (DDD) y los diagramas de clases del sistema. La arquitectura relacional integra 19 tablas principales que permiten gestionar de forma centralizada la seguridad, el catálogo de productos, el inventario en tiempo real, el punto de venta (POS), la gestión de clientes (CRM), las órdenes de compra a proveedores, las operaciones de caja y los reportes analíticos del negocio.
 
 El esquema de la base de datos es generado automáticamente por Entity Framework Core a partir del modelo de dominio definido en el código, mediante la migración `InitialSchema`. Todos los nombres de tablas siguen la convención snake_case en plural (por ejemplo, `products`, `stock_alerts`, `purchase_orders`), y cada tabla incluye los campos de auditoría `created_at` y `updated_at`, los cuales son completados automáticamente por el sistema en cada operación de creación o actualización.
+
+Durante el Sprint 4, se incorporaron mejoras de seguridad en el Bounded Context Identity & Access Management (IAM), mediante la implementación de hashing de contraseñas con BCrypt y autenticación mediante JSON Web Tokens (JWT).
+
+Estas mejoras utilizan la estructura existente de las siguientes tablas:
+
+- **users:** el campo `password`, definido como `VARCHAR(255)`, almacena el hash generado mediante BCrypt para las nuevas cuentas, evitando guardar sus contraseñas en texto plano. Los hashes generados durante las pruebas tienen una longitud de 60 caracteres.
+
+- **sessions:** el campo `token`, definido como `VARCHAR(255)`, almacena el token JWT generado después de un inicio de sesión exitoso. El campo `expires_at` registra su fecha y hora de expiración, mientras que `user_id` establece la relación con el usuario correspondiente. Los tokens generados tienen una vigencia de ocho horas.
+
+La relación entre las tablas `users` y `sessions` se mantiene como uno a muchos (1:N), permitiendo asociar múltiples sesiones a un mismo usuario.
+
+No fue necesario modificar la estructura de la base de datos ni generar nuevas migraciones para esta implementación, debido a que los campos existentes son compatibles con el almacenamiento de los hashes BCrypt y los tokens JWT generados actualmente.
+
+La implementación fue validada en una base de datos local de pruebas mediante MySQL Workbench y Scalar, comprobando el registro de usuarios, el almacenamiento de contraseñas mediante hashing, la generación de tokens JWT y el acceso a endpoints protegidos.
+
+Las cuentas antiguas que aún contienen contraseñas en texto plano requieren un proceso de migración o restablecimiento de credenciales antes de utilizar el nuevo mecanismo de autenticación.
 
 A continuación, se presenta el diagrama completo de la base de datos con las 19 tablas y sus llaves foráneas, organizado a partir de los bounded contexts del sistema:
 
@@ -1919,11 +2068,11 @@ A continuación, se presenta el diagrama completo de la base de datos con las 19
 
 ![Database Diagram](assets/Database-Diagrams/petstock-database-part-1.png)
 
-## Capítulo V: Product Implementation, Validation & Deployment
+# Capítulo V: Product Implementation, Validation & Deployment
 
-### 5.1. Software Configuration Management
+## 5.1. Software Configuration Management
 
-#### 5.1.1. Software Development Environment Configuration
+### 5.1.1. Software Development Environment Configuration
 Con el objetivo de garantizar un desarrollo fluido, estandarizado y consistente entre todos los miembros del equipo, se ha definido el siguiente entorno de desarrollo para el ecosistema PetStock:
 
 | Actividad | Producto | Propósito / Uso |
@@ -1938,7 +2087,7 @@ Con el objetivo de garantizar un desarrollo fluido, estandarizado y consistente 
 | **Version Control** | GitHub | Alojamiento de repositorios y gestión de versiones aplicando GitFlow y Conventional Commits. |
 | **Documentation** | Markdown | Documentación técnica del reporte del proyecto. |
 
-#### 5.1.2. Source Code Management
+### 5.1.2. Source Code Management
 El código fuente del proyecto se gestionará utilizando **Git** como sistema de control de versiones y **GitHub** como plataforma de alojamiento, bajo una organización colaborativa. Se adoptará un enfoque estructurado que favorezca la modularidad y el despliegue continuo mediante repositorios y ramas organizadas.
 
 **Estrategia de Ramas (GitFlow)**
@@ -1958,6 +2107,23 @@ Para mantener un historial claro, consistente y facilitar la generación automá
 * **`docs`**: Cambios en documentación 
   *(ej. `docs(chapter5): add software configuration management sections`)*
 * **`style`**: Cambios de formato que no afectan la lógica del código (espacios, indentación, etc.)
+
+**Estrategia de Pruebas (Testing)**
+Para garantizar la calidad y estabilidad de los Web Services, el proyecto incorpora un proyecto de pruebas automatizadas (`PetStock.API.Tests`) basado en el framework **xUnit**, ubicado en el repositorio de Backend. Este proyecto contiene dos tipos de pruebas:
+* **Pruebas unitarias**: validan la lógica de negocio de los agregados de dominio (Inventory, Cash Shifts, Sales) de forma aislada, sin depender de la base de datos.
+* **Pruebas de aceptación**: ejecutan peticiones HTTP reales contra una instancia en ejecución de la API para validar los flujos principales del sistema (registro, inicio de sesión, consulta y creación de productos), identificadas mediante la categoría `Acceptance`.
+
+Para ejecutar las pruebas localmente:
+```bash
+# Ejecutar todas las pruebas
+dotnet test
+
+# Ejecutar solo las pruebas unitarias
+dotnet test --filter "Category!=Acceptance"
+
+# Ejecutar solo las pruebas de aceptación (requiere la API corriendo en localhost)
+dotnet test --filter "Category=Acceptance"
+```
 
 ### 5.1.3. Source Code Style Guide & Conventions
 
@@ -2483,9 +2649,6 @@ A lo largo del Sprint 3, el equipo estableció los Web Services que formarían p
 | Mendoza Boluarte, Pierre Alessandro | pierreale2302 | C | C | C | L | C |
 | Gutierrez Tume, Stanley Jeremy | Stan-gt213891 | C | L | C | C | C |
 
-
-
-
 #### 5.2.3.3. Sprint Backlog 3
 
 El Sprint 3 tuvo como objetivo implementar los Web Services de PetStock con ASP.NET Core, Entity Framework Core y MySQL, y conectar la Web Application con los servicios reales. De acuerdo con el Sprint Planning 3, se estableció una planificación de **43 story points**, distribuida entre los bounded contexts asignados a los cinco integrantes.
@@ -2749,7 +2912,7 @@ Vista del perfil del usuario, con los datos obtenidos del endpoint real de perfi
 ##### Video de navegación  
 https://upcedupe-my.sharepoint.com/:v:/g/personal/u202118152_upc_edu_pe/IQCyIjinjzhLT5bW7iKh0T3vAQuN9ifpNqgi3doZvYRL8OU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7K85tB
 
-#### 5.3.3.6. Services Documentation Evidence for Sprint Review
+#### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
 Durante el Sprint 3 se implementaron y documentaron los servicios Web de PetStock mediante una Web API REST desarrollada con ASP.NET Core y Entity Framework Core sobre MySQL. El backend fue organizado mediante bounded contexts, separando las responsabilidades de IAM, Profiles, Catalog, Inventory, Sales, Customers, Cash Shifts, Purchasing y Analytics.
 
@@ -2758,7 +2921,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 ![alt text](assets/sprint-3/execution/evidence/image.png)
 
 
-### IAM
+##### IAM
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2769,7 +2932,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/sessions` | `POST` | `POST /api/v1/sessions` | Body JSON con `email`, `password` | Inicia sesión validando las credenciales del usuario | `{"id": 1, "userId": 1, "token": "sample-token", "expiresAt": "2026-11-13T15:00:00+00:00"}` |
 | `/api/v1/sessions/{id}` | `GET` | `GET /api/v1/sessions/1` | `id` (path, requerido) | Retorna una sesión específica | `{"id": 1, "userId": 1, "token": "sample-token", "expiresAt": "2026-11-13T15:00:00+00:00"}` |
 
-### Profiles
+##### Profiles
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2778,7 +2941,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/preferences/{id}` | `GET` | `GET /api/v1/preferences/1` | `id` (path, requerido) | Retorna las preferencias de un usuario | `{"id": 1, "userId": 1, "notificationsEnabled": true, "darkMode": false, "language": "es"}` |
 | `/api/v1/preferences/{id}` | `PUT` | `PUT /api/v1/preferences/1` | `id` (path, requerido). Body: `notificationsEnabled`, `darkMode`, `language` | Actualiza las preferencias existentes | `{"id": 1, "userId": 1, "notificationsEnabled": false, "darkMode": true, "language": "en"}` |
 
-### Catalog — Categories
+##### Catalog — Categories
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2786,7 +2949,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/categories` | `GET` | `GET /api/v1/categories` | — | Retorna todas las categorías | `[{"id": 1, "name": "Alimentos", "description": "Alimentos para mascotas"}]` |
 | `/api/v1/categories/{id}` | `GET` | `GET /api/v1/categories/1` | `id` (path, requerido) | Retorna una categoría específica | `{"id": 1, "name": "Alimentos", "description": "Alimentos para mascotas"}` |
 
-### Catalog — Products
+##### Catalog — Products
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2794,7 +2957,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/products` | `GET` | `GET /api/v1/products` | — | Retorna todos los productos registrados | `[{"id": 1, "name": "RicoCat Salmón 10kg", "description": "Alimento completo para gatos adultos", "price": 95, "categoryId": 2, "supplierId": 1, "active": true}]` |
 | `/api/v1/products/{id}` | `GET` | `GET /api/v1/products/1` | `id` (path, requerido) | Retorna un producto específico | `{"id": 1, "name": "RicoCat Salmón 10kg", "description": "Alimento completo para gatos adultos", "price": 95, "categoryId": 2, "supplierId": 1, "active": true}` |
 
-### Catalog — Suppliers
+##### Catalog — Suppliers
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2802,7 +2965,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/suppliers` | `GET` | `GET /api/v1/suppliers` | — | Retorna todos los proveedores | `[{"id": 1, "companyName": "PetFood Supplier SAC", "contactName": "Carlos Perez", "phone": "999888777", "email": "contacto@petfood.pe"}]` |
 | `/api/v1/suppliers/{id}` | `GET` | `GET /api/v1/suppliers/1` | `id` (path, requerido) | Retorna un proveedor específico | `{"id": 1, "companyName": "PetFood Supplier SAC", "contactName": "Carlos Perez", "phone": "999888777", "email": "contacto@petfood.pe"}` |
 
-### Inventory — Inventories
+##### Inventory — Inventories
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2811,7 +2974,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/inventories/{id}` | `GET` | `GET /api/v1/inventories/1` | `id` (path, requerido) | Retorna un inventario específico | `{"id": 1, "productId": 1, "currentStock": 50, "minimumStock": 10, "lastUpdated": "2026-11-13T15:00:00+00:00"}` |
 | `/api/v1/inventories/{id}` | `PUT` | `PUT /api/v1/inventories/1` | `id` (path, requerido). Body: `currentStock`, `minimumStock` | Actualiza el stock y el stock mínimo | `{"id": 1, "productId": 1, "currentStock": 45, "minimumStock": 10, "lastUpdated": "2026-11-13T15:00:00+00:00"}` |
 
-### Inventory — Stock Alerts
+##### Inventory — Stock Alerts
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2819,7 +2982,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/stock-alerts` | `GET` | `GET /api/v1/stock-alerts` | — | Retorna las alertas de stock | `[{"id": 1, "productId": 1, "level": "Low", "active": true, "createdAt": "2026-11-13T15:00:00+00:00"}]` |
 | `/api/v1/stock-alerts/{id}` | `GET` | `GET /api/v1/stock-alerts/1` | `id` (path, requerido) | Retorna una alerta específica | `{"id": 1, "productId": 1, "level": "Low", "active": true, "createdAt": "2026-11-13T15:00:00+00:00"}` |
 
-### Sales
+##### Sales
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2828,7 +2991,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/sales/{id}` | `GET` | `GET /api/v1/sales/1` | `id` (path, requerido) | Retorna una venta específica | `{"id": 1, "userId": 2, "customerId": 1, "paymentMethod": "yape", "total": 225, "date": "2026-11-13", "items": [{"productId": 103, "quantity": 5, "unitPrice": 45}]}` |
 | `/api/v1/sales/{id}` | `DELETE` | `DELETE /api/v1/sales/1` | `id` (path, requerido) | Elimina una venta existente | `204 No Content` |
 
-### Sales — Payments
+##### Sales — Payments
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2836,7 +2999,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/payments` | `GET` | `GET /api/v1/payments` | — | Retorna todos los pagos registrados | `[{"id": 1, "saleId": 1, "amount": 225, "paymentMethod": "yape", "paidAt": "2026-11-13T15:00:00+00:00"}]` |
 | `/api/v1/payments/{id}` | `GET` | `GET /api/v1/payments/1` | `id` (path, requerido) | Retorna un pago específico | `{"id": 1, "saleId": 1, "amount": 225, "paymentMethod": "yape", "paidAt": "2026-11-13T15:00:00+00:00"}` |
 
-### Customers
+##### Customers
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2844,7 +3007,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/customers` | `GET` | `GET /api/v1/customers` | — | Retorna todos los clientes registrados | `[{"id": 1, "name": "Ana Torres", "email": "ana.torres@example.com", "phone": "999888777", "address": "Lima, Peru"}]` |
 | `/api/v1/customers/{id}` | `GET` | `GET /api/v1/customers/1` | `id` (path, requerido) | Retorna un cliente específico | `{"id": 1, "name": "Ana Torres", "email": "ana.torres@example.com", "phone": "999888777", "address": "Lima, Peru"}` |
 
-### Customers — Purchase History Entries
+##### Customers — Purchase History Entries
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2852,7 +3015,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/purchase-history-entries` | `GET` | `GET /api/v1/purchase-history-entries` | — | Retorna todas las entradas del historial | `[{"id": 1, "customerId": 1, "saleId": 1, "total": 225, "purchasedAt": "2026-11-13T15:00:00+00:00"}]` |
 | `/api/v1/purchase-history-entries/{id}` | `GET` | `GET /api/v1/purchase-history-entries/1` | `id` (path, requerido) | Retorna una entrada específica del historial | `{"id": 1, "customerId": 1, "saleId": 1, "total": 225, "purchasedAt": "2026-11-13T15:00:00+00:00"}` |
 
-### Cash Shifts
+##### Cash Shifts
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2861,7 +3024,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/cash-shifts/{id}` | `GET` | `GET /api/v1/cash-shifts/1` | `id` (path, requerido) | Retorna una caja específica | `{"id": 1, "userId": 1, "openingAmount": 500, "closingAmount": 0, "status": "Open", "openedAt": "2026-11-13T15:00:00+00:00", "closedAt": null}` |
 | `/api/v1/cash-shifts/{id}` | `PUT` | `PUT /api/v1/cash-shifts/1` | `id` (path, requerido). Body: `closingAmount` | Cierra una caja existente | `{"id": 1, "userId": 1, "openingAmount": 500, "closingAmount": 725, "status": "Closed", "openedAt": "2026-11-13T15:00:00+00:00", "closedAt": "2026-11-13T20:00:00+00:00"}` |
 
-### Cash Reconciliations
+##### Cash Reconciliations
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2869,7 +3032,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/cash-reconciliations` | `GET` | `GET /api/v1/cash-reconciliations` | — | Retorna todas las conciliaciones | `[{"id": 1, "cashShiftId": 1, "expectedAmount": 725, "actualAmount": 720, "difference": -5}]` |
 | `/api/v1/cash-reconciliations/{id}` | `GET` | `GET /api/v1/cash-reconciliations/1` | `id` (path, requerido) | Retorna una conciliación específica | `{"id": 1, "cashShiftId": 1, "expectedAmount": 725, "actualAmount": 720, "difference": -5}` |
 
-### Purchasing — Purchases
+##### Purchasing — Purchases
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2878,7 +3041,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/purchases/{id}` | `GET` | `GET /api/v1/purchases/2` | `id` (path, requerido) | Retorna una orden de compra específica | `{"id": 2, "supplierId": 1, "productId": 1, "quantity": 10, "unitCost": 45.50, "total": 455.00, "status": "Pending", "date": "2026-11-11T01:24:56.2836316+00:00"}` |
 | `/api/v1/purchases/{id}` | `DELETE` | `DELETE /api/v1/purchases/2` | `id` (path, requerido) | Elimina una orden de compra | `204 No Content` |
 
-### Purchasing — Goods Receipts
+##### Purchasing — Goods Receipts
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2886,7 +3049,7 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/goods-receipts` | `GET` | `GET /api/v1/goods-receipts` | — | Retorna todas las recepciones registradas | `[{"id": 1, "purchaseId": 2, "notes": "Productos recibidos correctamente", "receivedAt": "2026-11-13T15:00:00+00:00"}]` |
 | `/api/v1/goods-receipts/{id}` | `GET` | `GET /api/v1/goods-receipts/1` | `id` (path, requerido) | Retorna una recepción específica | `{"id": 1, "purchaseId": 2, "notes": "Productos recibidos correctamente", "receivedAt": "2026-11-13T15:00:00+00:00"}` |
 
-### Analytics
+##### Analytics
 
 | Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Descripción | Ejemplo de Response |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -2895,73 +3058,73 @@ Los servicios utilizan el prefijo /api/v1/ para sus endpoints y fueron implement
 | `/api/v1/reports/{id}` | `GET` | `GET /api/v1/reports/1` | `id` (path, requerido) | Retorna un reporte específico | `{"id": 1, "userId": 1, "reportType": "Weekly Sales", "fileFormat": "PDF", "generatedAt": "2026-11-13T15:00:00+00:00"}` |
 
 
-## Evidencia de interaccion
+##### Evidencia de interaccion
 
 Para la evidencia , usamos el backend de forma local y hacemos HTTP Request en PetStock.API.http
 
-### 1. Registro de usuario
+###### 1. Registro de usuario
 Se verificó el registro de usuarios mediante `POST /api/v1/users`.La solicitud fue procesada correctamente y el backend devolvió una respuesta `201 Created` junto con el identificador generado para el nuevo usuario.
 
 ![alt text](assets/sprint-3/execution/evidence/Evidencia1.png)
 
-### 2. Consulta de usuarios
+###### 2. Consulta de usuarios
 Se verificó la recuperación de los usuarios mediante `GET /api/v1/users`, obteniendo una respuesta `200 OK` con la colección de usuarios registrados.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia2.png)
 
-### 3. Registro de producto
+###### 3. Registro de producto
 Se verificó la creación de productos mediante `POST /api/v1/products`. El servicio recibe la información del producto y sus relaciones con categoría y proveedor, retornando el recurso creado mediante una respuesta `201 Created`.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia3.png)
 
-### 4. Consulta de inventario
+###### 4. Consulta de inventario
 Se verificó la consulta del inventario mediante `GET /api/v1/inventories`, obteniendo una respuesta `200 OK` con los productos y sus cantidades de stock registradas.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia4.png)
 
-### 5. Registro de venta
+###### 5. Registro de venta
 Se verificó el registro de una venta mediante `POST /api/v1/sales`. La solicitud contiene el usuario responsable, el cliente cuando corresponde, el método de pago y los productos incluidos en la venta.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia5.png)
 
-### 6. Registro de cliente
+###### 6. Registro de cliente
 Se verificó el registro de clientes mediante `POST /api/v1/customers`, obteniendo una respuesta `201 Created` con el recurso generado.
 
 ![alt text](<assets/sprint-3/execution/evidence/evidencia 6.png>)
 
-### 7. Registro de compra
+###### 7. Registro de compra
 Se verificó el registro de órdenes de compra mediante `POST /api/v1/purchases`. La solicitud incluye el proveedor, producto, cantidad y costo unitario. El servicio calcula el total y devuelve información adicional como el estado y la fecha de la compra.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia7.png)
 
-### 8. Registro de recepción de productos
+###### 8. Registro de recepción de productos
 Se verificó la recepción de una orden de compra mediante `POST /api/v1/goods-receipts`. La solicitud utiliza el identificador de una compra existente y permite agregar observaciones opcionales.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia8.png)
 
-### 9. Generación de reporte
+###### 9. Generación de reporte
 Se verificó la generación de reportes mediante `POST /api/v1/reports`. La solicitud incluye el usuario responsable, el tipo de reporte y el formato del archivo.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia9.png)
 
-### 10. Consulta de reportes
+###### 10. Consulta de reportes
 Se verificó la recuperación de los reportes registrados mediante `GET /api/v1/reports`, obteniendo una respuesta `200 OK`.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia10.png)
 
-### 11. Validación de datos
+###### 11. Validación de datos
 Además de las operaciones exitosas, se realizaron pruebas con datos inválidos para comprobar las validaciones implementadas en los servicios.  
 En estas pruebas, el backend devuelve una respuesta `400 Bad Request` cuando los datos enviados no cumplen con las reglas de validación establecidas.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia11.png)
 
-### 12. Recurso inexistente
+###### 12. Recurso inexistente
 También se verificó el comportamiento del backend cuando se solicita un recurso que no existe.  
 En este escenario, el servicio devuelve una respuesta `404 Not Found`, indicando que el recurso solicitado no pudo ser encontrado.
 
 ![alt text](assets/sprint-3/execution/evidence/evidencia12.png)
 
-## Repositorio de Web Services
+##### Repositorio de Web Services
 El código fuente de los Web Services se encuentra disponible en el siguiente repositorio:
 
 - **Repositorio Backend:** [https://github.com/1ASI0730-2620-8074-PetStock/Backend](https://github.com/1ASI0730-2620-8074-PetStock/Backend)
@@ -2971,7 +3134,7 @@ El repositorio contiene la implementación de los bounded contexts, controladore
 
 ---
 
-## Commits relacionados con los Web Services
+##### Commits relacionados con los Web Services
 Los principales commits relacionados con la implementación, configuración y pruebas de los servicios Web durante el Sprint se encuentran organizados por bounded context.
 
 | Bounded Context | Commit | Mensaje |
@@ -3077,6 +3240,445 @@ A continuación, se presentan las analíticas de contribución de los repositori
 
 ![Frontend pull requests](assets/sprint-3/frontend-pull-requests.png)
 
+### 5.2.4. Sprint 4
+
+En el Sprint 4, el equipo se enfocó en consolidar la seguridad, calidad y experiencia integral de PetStock mediante la implementación de autenticación basada en tokens, pruebas automatizadas, el cierre de las vistas pendientes en la aplicación web y el rediseño de la Landing Page. Asimismo, se realizaron los despliegues finales y la actualización integral del informe para la entrega del TB2.
+
+#### 5.2.4.1. Sprint Planning 4
+
+A continuación, se presenta el resumen de la reunión de Sprint Planning del Sprint 4, realizada de manera virtual a través de Discord. Durante la sesión, el equipo definió el Sprint Goal enfocado en el cierre del producto, distribuyó los paquetes de trabajo y estableció las historias y tareas técnicas a completar para la entrega final.
+
+| **Sprint #** | Sprint 4 |
+|---|---|
+| **Sprint Planning Background** | |
+| **Date** | 2026-11-25 |
+| **Time** | 7:30 PM - 9:00 PM |
+| **Location** | Discord |
+| **Prepared By** | Mendoza Moreano, Mariel Lucero |
+| **Attendees (to planning meeting)** | Mendoza Moreano, Mariel Lucero<br>Quispe Palomino, Tony Jhunior<br>Valladolid Jiménez, Arturo Fernando<br>Mendoza Boluarte, Pierre Alessandro<br>Gutierrez Tume, Stanley Jeremy |
+| **Sprint n – 1 Review Summary** | Durante el Sprint 3 (entrega AV2), se entregó la primera versión funcional de los Web Services desplegada en Render junto con la integración inicial de la Web Application hacia la API RESTful. Como resultado de la revisión, el docente indicó la necesidad de incorporar los videos en la Landing Page, corregir los permisos de acceso a los enlaces de video y reorganizar el capítulo final del informe presentando primero las conclusiones y luego las recomendaciones. |
+| **Sprint n – 1 Retrospective Summary** | Como aciertos del Sprint 3, el equipo destacó la correcta integración de los bounded contexts entre el frontend y el backend, así como la comunicación fluida durante los despliegues iniciales. Como oportunidades de mejora, se identificó la necesidad de dividir el trabajo final en paquetes independientes para evitar bloqueos, verificar con anticipación los permisos de los recursos compartidos y reforzar la cobertura de pruebas y seguridad antes del cierre. |
+| **Sprint Goal & User Stories** | |
+| **Sprint n Goal** | Our focus is on releasing a secure and complete version of PetStock across the Landing Page, the Web Application and the Web Services. We believe it delivers safer access to store data, cash shift control and clearer product information to pet shop owners and staff of both segments. This will be confirmed when a store owner signs in with a protected account, opens and closes a cash shift, and reaches the application from the segment call-to-action of the Landing Page. |
+| **Sprint n Velocity** | 13|
+| **Sum of Story Points** | 13 |
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+A lo largo del Sprint 4, el equipo organizó el trabajo en paquetes independientes para asegurar el cierre integral de la aplicación web, los servicios web, la Landing Page y la documentación del proyecto. A continuación, se presenta la matriz de liderazgo y colaboración (LACX) correspondiente a esta iteración:
+
+| Team Member (Last Name, First Name) | GitHub Username | IAM Security (JWT y BCrypt) | Web Services Testing & Cash Shifts (Web App) | Web App Integration & External Service | Landing Page Redesign | Report & Delivery Management |
+|---|---|:---:|:---:|:---:|:---:|:---:|
+| Mendoza Moreano, Mariel Lucero | MarielLucero | C | C | C | C | L |
+| Quispe Palomino, Tony Jhunior | GonzJunior18p | L | C | C | C | C |
+| Valladolid Jiménez, Arturo Fernando | artuvall | C | C | L | C | C |
+| Mendoza Boluarte, Pierre Alessandro | pierreale2302 | C | C | C | L | C |
+| Gutierrez Tume, Stanley Jeremy | Stan-gt213891 | C | L | C | C | C |
+
+#### 5.2.4.3. Sprint Backlog 4
+El Sprint 4 tuvo como objetivo consolidar la seguridad, calidad y experiencia integral de PetStock mediante la autenticación basada en JWT y BCrypt, las pruebas automatizadas de los Web Services, la implementación de las vistas de Caja y Clientes en la Web Application, el consumo de un servicio externo y el rediseño completo de la Landing Page. De acuerdo con el Sprint Planning 4, se estableció una planificación de **13 story points**, distribuida entre los paquetes de trabajo asignados a los cinco integrantes.
+
+Para organizar el trabajo se vincularon las tareas con las **User Stories (US)** y **Technical Stories (TS)** definidas en la sección 3.1 del informe. Aquellas actividades de seguridad interna, pruebas automatizadas, integración con servicios de terceros, vistas complementarias (Caja) y despliegues finales que no cuentan con una historia independiente en la sección 3.1 se registran como tareas técnicas complementarias.
+
+**Tablero de Trello:** [Sprint 4 - PetStock](https://trello.com/invite/b/6aaca42ac82240adfcf7dc68/ATTI277556f456eaf3cba779b95f380128b5EC41FD67/petstock)
+
+<p align="center">
+  <img src="assets/sprint-4/sprint-backlog-4.PNG" alt="Tablero de Trello del Sprint 4 de PetStock" width="850">
+</p>
+
+<p align="center">
+  <em>Figura. Tablero de Trello correspondiente al Sprint Backlog 4 de PetStock.</em>
+</p>
+
+| Sprint # | Sprint 4 |
+|---|---|
+| User Stories / Technical Stories | Work-Item / Task |
+
+| Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|---:|---|---|
+| TS02 / TS03 (US09 / US10) | API Registro de Usuarios / API Autenticación e Inicio de Sesión | T01 | Cifrado BCrypt y generación de JWT | Implementar `HashingService` con BCrypt para proteger contraseñas y `TokenService` con JWT en los Web Services del bounded context IAM. | 5 | Quispe Palomino, Tony Jhunior | Done |
+| US10 / US12 | Iniciar sesión / Cerrar sesión de forma segura | T01 | Middleware de autorización | Implementar `RequestAuthorizationMiddleware` y los atributos `[Authorize]` y `[AllowAnonymous]` para proteger los endpoints de la API. | 4 | Quispe Palomino, Tony Jhunior | Done |
+| US10 / US12 | Iniciar sesión / Cerrar sesión de forma segura | T02 | Interceptor de token y sesión expirada | Configurar interceptores en `http-common.js` y `error.interceptor.js` para enviar el header `Authorization: Bearer` y redirigir a `/login` ante respuestas 401. | 3 | Valladolid Jiménez, Arturo Fernando | Done |
+| US04 / US09 | Conocer el plan de suscripción / Registro de cuenta con términos y condiciones | T01 | Sección de llamados a la acción por segmento | Implementar la sección `#segmentos` dirigiendo a tiendas de consumo frecuente y tiendas premium hacia el registro de la Web App. | 3 | Mendoza Boluarte, Pierre Alessandro | Done |
+| US05 | Visualizar las funcionalidades de la plataforma | T01 | Sección de videos embebidos | Crear la sección `#videos` con reproductores responsivos para *About the Product* y *About the Team*. | 2 | Mendoza Boluarte, Pierre Alessandro | Done |
+| US07 | Acceder a información adicional y pie de página | T01 | SEO, accesibilidad y traducción de modales | Agregar meta etiquetas SEO, sincronizar `lang`, traducir los modales del footer con principios éticos ACM/IEEE y liberar `v1.0.0` en GitHub Pages. | 4 | Mendoza Boluarte, Pierre Alessandro | Done |
+| US09 | Registro de cuenta con términos y condiciones | T01 | Vista de términos y bienvenida por segmento | Implementar la vista pública `/terms` en la Web Application, enlazarla desde el pie de página y mostrar la bienvenida según el parámetro `segment` en el registro. | 3 | Valladolid Jiménez, Arturo Fernando | Done |
+| US20 | Consultar historial de transacciones de clientes | T01 | Vista de clientes e historial | Desarrollar el módulo `src/customer/` en la Web Application con búsqueda de clientes y consulta de su historial de compras. | 4 | Valladolid Jiménez, Arturo Fernando | Done |
+| — | Tarea técnica complementaria: Web Services Testing | T01 | Pruebas unitarias de dominio | Crear el proyecto `PetStock.API.Tests` con xUnit e implementar pruebas unitarias para los agregados `ProductStock`, `CashShift`, `CashReconciliation` y `Sale`. | 5 | Gutierrez Tume, Stanley Jeremy | Done |
+| — | Tarea técnica complementaria: Web Services Testing | T02 | Pruebas de aceptación HTTP | Implementar pruebas de aceptación end-to-end por HTTP cubriendo registro, inicio de sesión, consultas autenticadas y rechazo sin token (401). | 4 | Gutierrez Tume, Stanley Jeremy | Done |
+| — | Tarea técnica complementaria: Cash Shifts | T03 | Vista y cuadre de caja en Web App | Desarrollar el módulo `src/cash-shifts/` en Vue 3 para apertura de turno, cálculo de monto esperado, cierre de caja y registro de conciliaciones. | 5 | Gutierrez Tume, Stanley Jeremy | Done |
+| — | Tarea técnica complementaria: External Service | T04 | Tipo de cambio PEN/USD en Catálogo | Integrar la API externa `ExchangeRate-API` en el módulo de catálogo para mostrar precios referenciales en dólares estadounidenses. | 3 | Valladolid Jiménez, Arturo Fernando | Done |
+| — | Tarea técnica de diseño: Landing Page | T05 | Rediseño visual y responsive de la Landing | Incorporar tipografías de marca, capturas reales del producto y estilos adaptables en todas las secciones de la Landing Page. | 5 | Mendoza Boluarte, Pierre Alessandro | Done |
+| — | Tarea técnica transversal: Releases y despliegue | T06 | Versionado semántico y redeploy en Render | Generar los releases `v1.1.0` (Frontend) y `v2.0.0` (Backend), configurar `TokenSettings__Secret` y desplegar en Render con datos de demostración. | 4 | Valladolid Jiménez, Arturo Fernando | Done |
+| — | Tarea de gestión del Sprint 4 | T07 | Planificación, matriz LACX y backlog | Documentar el Sprint Planning 4, la matriz de liderazgo y el Sprint Backlog 4 en el informe del proyecto. | 3 | Mendoza Moreano, Mariel Lucero | Done |
+| — | Tarea de gestión y cierre de entrega | T08 | Insights, Student Outcome, bibliografía y entrega | Completar las métricas de colaboración, conclusiones de Student Outcome, bibliografía en APA 7, Performance Report y exportación final del TB2. | 4 | Mendoza Moreano, Mariel Lucero | Done |
+
+
+**Relación con las historias del capítulo 3.1:** Las tareas del Sprint 4 se vinculan directamente con las historias de usuario **US04, US05, US07, US09, US10, US12 y US20**, así como con las historias técnicas **TS02 y TS03** correspondientes a la seguridad de registro y autenticación. Las actividades de pruebas automatizadas (`PetStock.API.Tests`), la vista de gestión de turnos de caja (`Cash Shifts`), el consumo del servicio externo de tipo de cambio (`ExchangeRate-API`), el rediseño visual, los despliegues finales y la gestión del sprint se documentan como tareas técnicas o de gestión complementarias al no contar con identificadores independientes en la sección 3.1.
+
+
+El tablero mostrado refleja **16 tareas** planificadas para el cierre del proyecto. Los **13 story points** calculados en el Sprint Planning corresponden a la suma de las historias de usuario asociadas a las funcionalidades completadas en esta iteración (**US04: 2, US05: 1, US07: 1, US09: 3, US10: 2, US12: 1, US20: 3**) y no equivalen a la suma de las horas estimadas.
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+Durante el Sprint 4, el equipo incorporó autenticación obligatoria mediante JSON Web Tokens y hashing de contraseñas con BCrypt en los Web Services, junto con un proyecto de pruebas automatizadas (`PetStock.API.Tests`) basado en xUnit. En paralelo, la Web Application integró la vista de Gestión de Turnos de Caja, el módulo de Clientes, el servicio de tipo de cambio, y el rediseño de las vistas de Login y registro; mientras que la Landing Page incorporó una sección de videos junto con un rediseño visual completo. Todo el trabajo se realizó en ramas `feature/*` o `fix/*` creadas desde `develop`, integradas mediante Pull Requests.
+
+
+**Web Services (Backend)**
+
+| Repository | Branch | Commit Id | Commit Message | Autor | Committed on |
+|---|---|---|---|---|---|
+| Backend | feature/web-services-tests | fabdee3 | test(shared): add web services test project | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Backend | feature/web-services-tests | 89a275e | test(inventory): add product stock unit tests | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Backend | feature/web-services-tests | e74eef7 | test(cash-shifts): add cash shift and reconciliation unit tests | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Backend | feature/web-services-tests | c9e2db9 | test(sales): add sale unit tests | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Backend | feature/web-services-tests | f354044 | test(shared): add http acceptance tests for main scenarios | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Backend | feature/web-services-tests | d58b5b7 | docs(shared): document how to run the tests | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | 21b9184 | chore(iam): add bcrypt and jwt packages | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | 746cae6 | feat(iam): add hashing and token service contracts | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | 8397b37 | feat(iam): add bcrypt hashing and jwt token services | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | b489cc1 | feat(iam): hash passwords and issue jwt on sign in | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | e1efe5d | feat(iam): add request authorization middleware | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | 949270f | feat(iam): require authentication on web services endpoints | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | 9f934ac | docs(iam): add authorization header to sample requests | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | 8bea60d | docs(iam): update changelog for jwt authentication | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | release/2.0.0 | 52a0c35 | chore(release): bump web services version to 2.0.0 | Valladolid Jiménez, Arturo Fernando | 02/12/2026 |
+| Backend | fix/supplier-phone-comment | c2cc729 | docs(catalog): update supplier phone comment | Valladolid Jiménez, Arturo Fernando | 02/12/2026 |
+
+**Web Application (Frontend)**
+
+| Repository | Branch | Commit Id | Commit Message | Autor | Committed on |
+|---|---|---|---|---|---|
+| Frontend | feature/api-authorization-header | d7c3126 | feat(shared): send bearer token on every api request | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/api-authorization-header | a882cbf | feat(shared): redirect to login when the session expires | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/api-authorization-header | 0e17d8b | fix(iam): send token when loading the signed in user and translate messages | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/catalog-exchange-rate | fa27cd0 | feat(catalog): add exchange rate api service | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/catalog-exchange-rate | 5c82ae2 | feat(catalog): show product prices in us dollars | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/customers-view | 8cec552 | feat(customers): add customers module with purchase history | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/terms-and-segment-welcome | 655fa76 | chore(shared): remove empty placeholder views | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/terms-and-segment-welcome | 118f547 | feat(shared): add terms and conditions view and app footer | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/terms-and-segment-welcome | 480cb11 | feat(iam): show segment welcome message on register | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | fix/accessibility-attributes | 664d0ea | fix(shared): improve accessibility attributes | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/cash-shifts-view | 8c94bd4 | feat(cash-shifts): add cash shift entities and api service | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Frontend | feature/cash-shifts-view | f77d99c | feat(cash-shifts): add cash shifts store | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Frontend | feature/cash-shifts-view | d1937db | feat(cash-shifts): add cash shifts view with open and close flow | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Frontend | feature/cash-shifts-view | 1755ed0 | feat(cash-shifts): add cash shifts route, menu item and translations | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Frontend | feature/login-redesign | 740483c | feat(iam): redesign login view with an animated paw of crates | Valladolid Jiménez, Arturo Fernando | 02/12/2026 |
+| Frontend | feature/login-redesign | 1b55835 | feat(iam): apply the login design to the register view | Valladolid Jiménez, Arturo Fernando | 02/12/2026 |
+| Frontend | feature/login-redesign | 983167b | style(iam): remove left border from segment welcome message | Valladolid Jiménez, Arturo Fernando | 02/12/2026 |
+| Frontend | release/1.1.0 | b93759a | chore(release): bump web application version to 1.1.0 | Valladolid Jiménez, Arturo Fernando | 02/12/2026 |
+
+**Landing Page**
+
+| Repository | Branch | Commit Id | Commit Message | Autor | Committed on |
+|---|---|---|---|---|---|
+| LandingPage | fix/i18n-header | acc77f4 | fix(i18n): update module header with the project name | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| LandingPage | feature/landing-visual-redesign | dc15ccb | feat(landing): redesign landing page visual structure | Mendoza Boluarte, Pierre Alessandro | 01/12/2026 |
+| LandingPage | feature/landing-visual-redesign | 9afcd3d | feat(landing): add problem section and improve visual layout | Mendoza Boluarte, Pierre Alessandro | 01/12/2026 |
+| LandingPage | feature/landing-visual-redesign | c248afd | feat(landing): add testimonials | Mendoza Boluarte, Pierre Alessandro | 01/12/2026 |
+| LandingPage | feature/landing-visual-redesign | 0f68978 | feat(landing): improve i18n footer videos and accessibility | Mendoza Boluarte, Pierre Alessandro | 01/12/2026 |
+| LandingPage | feature/landing-visual-redesign | fdbd162 | feat: add PetStock landing assets | Mendoza Boluarte, Pierre Alessandro | 02/12/2026 |
+| LandingPage | feature/landing-visual-redesign | a5ad338 | style: redesign landing page and responsive layout | Mendoza Boluarte, Pierre Alessandro | 02/12/2026 |
+| LandingPage | feature/landing-visual-redesign | 6a8331e | feat: update landing page content and interactions | Mendoza Boluarte, Pierre Alessandro | 02/12/2026 |
+| LandingPage | feature/landing-visual-redesign | 431655f | docs: update landing page documentation | Mendoza Boluarte, Pierre Alessandro | 02/12/2026 |
+| LandingPage | feature/landing-visual-redesign | 5b4047e | feat: add product video | Mendoza Boluarte, Pierre Alessandro | 02/12/2026 |
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+En el Sprint 4, la Web Application de PetStock pasó a la versión 1.1.0 y se integró con la versión 2.0.0 de los Web Services, que ahora exigen autenticación con JSON Web Tokens (JWT). También se incorporó un servicio externo de terceros, ExchangeRate-API, para mostrar precios referenciales en dólares, y se agregaron las vistas de Caja, Clientes y Términos y condiciones.
+
+Las capturas se tomaron sobre los productos desplegados en Render (`https://petstock-frontend.onrender.com` y `https://petstock-web-services.onrender.com`) con una cuenta de demostración creada para el Sprint Review. Los productos, proveedores y clientes que aparecen son datos de prueba.
+
+##### Términos y condiciones
+
+Vista pública de Términos y condiciones, a la que se llega desde el pie de página de la aplicación, del inicio de sesión y del registro. Además del texto de la Landing Page, incluye secciones basadas en el Código de Ética y Práctica Profesional de la Ingeniería de Software de ACM/IEEE.
+
+![Vista de términos y condiciones](./assets/sprint-4/execution/01-terms.png)
+
+##### Registro por segmento
+
+Cuando el usuario llega desde el call-to-action de la Landing Page con el parámetro `?segment=premium` o `?segment=frequent`, el formulario de registro muestra un mensaje de bienvenida para su segmento.
+
+![Vista de registro con bienvenida para el segmento premium](./assets/sprint-4/execution/02-register-premium-segment.png)
+
+##### Inicio de sesión
+
+Vista de inicio de sesión rediseñada con PrimeVue. La ilustración del panel se completa a medida que el usuario llena los campos, y si las credenciales son incorrectas se muestra un mensaje de error.
+
+![Vista de inicio de sesión](./assets/sprint-4/execution/03-login.png)
+
+##### Ingreso exitoso
+
+Cuando el endpoint `POST /api/v1/sessions` valida las credenciales y devuelve el token JWT, la aplicación muestra una pantalla de confirmación antes de abrir el dashboard.
+
+![Pantalla de ingreso exitoso](./assets/sprint-4/execution/04-login-success.png)
+
+##### Envío del token en cada petición
+
+Pestaña Network del navegador con una petición a `https://petstock-web-services.onrender.com/api/v1/inventories`. La cabecera `Authorization: Bearer` confirma que la Web Application envía el token en cada petición a los endpoints protegidos; el valor del token se ocultó en la captura. Si el API responde 401 porque el token venció o no es válido, la aplicación cierra la sesión y vuelve al inicio de sesión.
+
+![Cabecera Authorization con el token JWT en la pestaña Network](./assets/sprint-4/execution/05-network-bearer-token.png)
+
+##### Registro de producto con precio en dólares
+
+Formulario de registro de producto del bounded context Catalog. Debajo del precio de venta aparece su equivalente referencial en dólares, calculado con el tipo de cambio que entrega ExchangeRate-API, junto con la atribución que pide el proveedor y la fecha de actualización.
+
+![Vista de registro de producto con el precio en dólares](./assets/sprint-4/execution/06-register-product-usd.jpg)
+
+##### Registro de compra
+
+Formulario de compra a proveedores del bounded context Purchasing. El total se calcula con la cantidad recibida y el costo por unidad, y al registrar la compra el stock del producto aumenta.
+
+![Vista de registro de compra](./assets/sprint-4/execution/07-purchase-form.jpg)
+
+##### Historial de compras
+
+Historial de las compras registradas, con el proveedor, el producto, las unidades recibidas y el costo de cada compra.
+
+![Vista del historial de compras](./assets/sprint-4/execution/08-purchase-history.jpg)
+
+##### Productos con stock bajo
+
+Vista del bounded context Inventory con las alertas de los productos que están en el mínimo requerido o por debajo, calculadas con el stock que dejaron las compras.
+
+![Vista de productos con stock bajo](./assets/sprint-4/execution/09-low-stock-alerts.jpg)
+
+##### Apertura de caja
+
+Vista de Caja, donde el usuario abre un turno con un monto de apertura. El turno queda asociado al usuario que inició sesión.
+
+![Vista de caja con el turno abierto](./assets/sprint-4/execution/10-cash-shift-open.jpg)
+
+##### Registro de venta con total en dólares
+
+Venta en efectivo a un cliente registrado, del bounded context Sales. El resumen muestra el total en soles y su equivalente referencial en dólares con la atribución de ExchangeRate-API.
+
+![Vista de registro de venta con el total en dólares](./assets/sprint-4/execution/11-sale-usd.jpg)
+
+##### Historial de ventas
+
+Historial de las ventas registradas, con el cliente, la fecha, el producto, las unidades y el total de cada venta.
+
+![Vista del historial de ventas](./assets/sprint-4/execution/12-sale-history.jpg)
+
+##### Turno de caja con ventas
+
+El turno abierto acumula las ventas en efectivo y calcula el monto esperado como la suma del monto de apertura y esas ventas. Las ventas con tarjeta o Yape no se suman al efectivo de la caja.
+
+![Vista de caja con las ventas en efectivo del turno](./assets/sprint-4/execution/13-cash-shift-with-sales.jpg)
+
+##### Cierre y cuadre de caja
+
+Al cerrar el turno, el usuario ingresa el monto contado. El sistema registra el cuadre de caja y lo muestra en el historial de turnos con la diferencia entre el monto esperado y el contado.
+
+![Vista de caja con el turno cerrado y el cuadre](./assets/sprint-4/execution/14-cash-shift-closed.jpg)
+
+##### Clientes
+
+Vista del bounded context Customers con un buscador por nombre o correo y la cantidad de compras de cada cliente.
+
+![Vista de clientes](./assets/sprint-4/execution/15-customers.jpg)
+
+##### Historial de compras de un cliente
+
+Al elegir un cliente, un diálogo muestra su número de compras, el total gastado y el detalle de cada venta.
+
+![Historial de compras de un cliente](./assets/sprint-4/execution/16-customer-history.jpg)
+
+##### Reportes
+
+Vista del bounded context Analytics con las ventas por día de la semana, los productos más vendidos, los productos con menos movimiento y el resumen del inventario, calculados con los datos registrados.
+
+![Vista de reportes](./assets/sprint-4/execution/17-analytics.jpg)
+
+##### Mi perfil
+
+Vista del perfil con los datos del usuario que inició sesión y la opción para cerrar sesión.
+
+![Vista de mi perfil](./assets/sprint-4/execution/18-profile.jpg)
+
+##### Vista en celular
+
+La Web Application se adapta a pantallas angostas: el menú lateral se reemplaza por un botón de menú y los formularios y las tarjetas se ordenan en una sola columna.
+
+![Vista de productos con stock bajo en celular](./assets/sprint-4/execution/19-mobile-low-stock.jpg)
+
+![Vista de registro de venta en celular](./assets/sprint-4/execution/20-mobile-sale.jpg)
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+Durante el Sprint 4, el equipo de Nexora incorporó mejoras en la seguridad de los Web Services de PetStock mediante la implementación del hashing de contraseñas con BCrypt y la autenticación mediante JSON Web Tokens (JWT) en el Bounded Context Identity & Access Management (IAM).
+
+Esta implementación permite realizar el registro de usuarios y el inicio de sesión mediante endpoints públicos, mientras que los demás servicios REST protegidos requieren un token JWT válido para acceder a sus recursos.
+
+La documentación de los Web Services se realiza mediante OpenAPI y Scalar, herramientas que permiten visualizar los endpoints disponibles, los métodos HTTP, los parámetros de entrada y las estructuras de respuesta de cada servicio.
+
+**Documentación de los Web Services**
+
+- Entorno local: http://localhost:5238/scalar/
+- Entorno de producción: https://petstock-web-services.onrender.com/scalar
+- Repositorio Backend: https://github.com/1ASI0730-2620-8074-PetStock/Backend
+
+**Endpoints de autenticación y autorización**
+
+| Endpoint | Verbo HTTP | Sintaxis | Parámetros | Response |
+|---|---|---|---|---|
+| Registro de usuario | POST | /api/v1/users | firstName, lastName, email, password, phone, role | 201 Created |
+| Inicio de sesión | POST | /api/v1/sessions | email, password | 201 Created / 401 Unauthorized |
+| Consulta de productos | GET | /api/v1/products | Authorization: Bearer {token} | 200 OK / 401 Unauthorized |
+| Servicios REST protegidos | GET, POST, PUT, DELETE | /api/v1/... | Token JWT y parámetros correspondientes a cada operación | Respuesta según la operación / 401 Unauthorized |
+
+**Evidencias de funcionamiento de los Web Services**
+
+Las siguientes evidencias corresponden a las pruebas realizadas durante el Sprint 4 utilizando Scalar y una base de datos MySQL en el entorno local.
+
+##### Inicio de sesión exitoso
+
+Se realizó una petición POST al endpoint `/api/v1/sessions` utilizando las credenciales de un usuario previamente registrado.
+
+El servidor respondió con el código HTTP 201 Created, retornando el identificador de la sesión, el identificador del usuario, el token JWT y su fecha de expiración.
+
+Esta prueba permitió verificar el funcionamiento del mecanismo de autenticación implementado.
+
+![Successful JWT Sign In](assets/sprint-4/iam-sign-in.png)
+
+##### Acceso a un endpoint protegido sin token JWT
+
+Se realizó una petición GET al endpoint `/api/v1/products` sin proporcionar el encabezado Authorization.
+
+El servidor respondió con el código HTTP 401 Unauthorized, demostrando que el mecanismo de seguridad restringe el acceso a los recursos protegidos cuando no se presenta un token de autenticación válido.
+
+![Unauthorized Request Without JWT](assets/sprint-4/iam-without-token.png)
+
+##### Acceso a un endpoint protegido con token JWT
+
+Se realizó nuevamente una petición GET al endpoint `/api/v1/products`, incorporando el token JWT obtenido durante el inicio de sesión mediante el encabezado `Authorization: Bearer {token}`.
+
+El servidor respondió con el código HTTP 200 OK, permitiendo el acceso al recurso solicitado. La respuesta contiene una lista vacía debido a que la base de datos de pruebas no contaba con productos registrados.
+
+Esta prueba permitió comprobar el correcto funcionamiento del middleware de autorización y la validación de tokens JWT.
+
+![Authorized Request With JWT](assets/sprint-4/iam-with-token.png)
+
+**Resultados de las pruebas realizadas**
+
+| Prueba | Resultado esperado | Resultado obtenido | Estado |
+|---|---|---|---|
+| Registro de usuario | 201 Created | 201 Created | Exitoso |
+| Hashing de contraseña con BCrypt | Hash de 60 caracteres | Hash de 60 caracteres | Exitoso |
+| Inicio de sesión con credenciales correctas | 201 Created y token JWT | 201 Created y token JWT | Exitoso |
+| Inicio de sesión con contraseña incorrecta | 401 Unauthorized | 401 Unauthorized | Exitoso |
+| Acceso a productos sin token JWT | 401 Unauthorized | 401 Unauthorized | Exitoso |
+| Acceso a productos con token JWT inválido | 401 Unauthorized | 401 Unauthorized | Exitoso |
+| Acceso a productos con token JWT válido | 200 OK | 200 OK | Exitoso |
+| Pruebas unitarias | 14 pruebas exitosas | 14 de 14 | Exitoso |
+| Pruebas de aceptación | 5 pruebas exitosas | 5 de 5 | Exitoso |
+
+**Development Evidence — Backend IAM**
+
+La implementación de autenticación mediante JWT y hashing de contraseñas mediante BCrypt se desarrolló en la rama `feature/iam-jwt-authentication` y posteriormente se integró en la rama `develop` del repositorio Backend de PetStock.
+
+Los cambios realizados fueron organizados mediante Conventional Commits, manteniendo la trazabilidad de las funcionalidades implementadas durante el Sprint 4.
+
+| Commit ID | Commit Message |
+|---|---|
+| 21b9184 | chore(iam): add bcrypt and jwt packages |
+| 746cae6 | feat(iam): add hashing and token service contracts |
+| 8397b37 | feat(iam): add bcrypt hashing and jwt token services |
+| b489cc1 | feat(iam): hash passwords and issue jwt on sign in |
+| e1efe5d | feat(iam): add request authorization middleware |
+| 949270f | feat(iam): require authentication on web services endpoints |
+| 9f934ac | docs(iam): add authorization header to sample requests |
+| 8bea60d | docs(iam): update changelog for jwt authentication |
+
+Los resultados obtenidos durante las pruebas permitieron comprobar el funcionamiento de la autenticación mediante JWT, la protección de los endpoints REST y el almacenamiento seguro de las contraseñas mediante BCrypt.
+
+Estas mejoras fortalecen la seguridad de los Web Services de PetStock y contribuyen a proteger el acceso a los recursos de la plataforma.
+
+La validación de estas funcionalidades en el entorno de producción se encuentra pendiente de la configuración y el redespliegue correspondiente.
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+Durante el Sprint 4 se realizó el despliegue de los tres productos que conforman la solución PetStock: la Landing Page, la Web Application y los Web Services. Cada producto fue publicado en su respectiva plataforma de despliegue, permitiendo verificar su disponibilidad y funcionamiento en un entorno accesible para los usuarios.
+
+#### Landing Page
+
+La Landing Page de PetStock fue desplegada mediante GitHub Pages utilizando la versión `v1.0.0`. El despliegue permite acceder públicamente a la página informativa de la solución, incluyendo el rediseño visual, las imágenes de las funcionalidades, los llamados a la acción por segmento, la sección de videos, la internacionalización entre español e inglés y el diseño responsive.
+
+**Plataforma de despliegue:** GitHub Pages  
+**Versión:** `v1.0.0`  
+**URL:** https://1asi0730-2620-8074-petstock.github.io/LandingPage/
+
+El proceso de despliegue consistió en integrar los cambios desarrollados en el repositorio de la Landing Page y publicar la versión estable mediante GitHub Pages. Posteriormente, se verificó el acceso a la URL pública y la correcta visualización de las principales secciones de la página en diferentes tamaños de pantalla.
+
+**Evidencia de despliegue:**  
+![alt text](assets/sprint-4/evidencia-deployment-landing.png)
+
+![alt text](assets/sprint-4/evidencia-landing-desplegada.png)
+
+#### Web Application
+
+La Web Application de PetStock fue desplegada en Render utilizando la versión `v1.1.0`. El despliegue permite acceder a las funcionalidades de la aplicación web desarrolladas para la gestión del negocio, incluyendo las vistas correspondientes a los diferentes segmentos de usuario.
+
+**Plataforma de despliegue:** Render  
+**Versión:** `v1.1.0`  
+**URL:** https://petstock-frontend.onrender.com
+
+El proceso de despliegue consistió en publicar la versión correspondiente de la aplicación en Render y verificar que el servicio se encuentre disponible y pueda ejecutarse correctamente desde el entorno desplegado.
+
+**Evidencia de despliegue:**  
+![alt text](assets/sprint-4/web-application-evidence.png)
+
+#### Web Services
+
+Los Web Services de PetStock fueron desplegados en Render utilizando la versión `v2.0.0`. Los servicios proporcionan los endpoints REST utilizados por la Web Application para la comunicación y gestión de la información de la solución.
+
+**Plataforma de despliegue:** Render  
+**Versión:** `v2.0.0`  
+**URL:** https://petstock-web-services.onrender.com/scalar
+
+El proceso de despliegue consistió en publicar la versión correspondiente de los servicios backend en Render y verificar su disponibilidad. Asimismo, se configuraron las variables necesarias para el funcionamiento seguro de la aplicación, manteniendo ocultos los valores sensibles utilizados por el sistema.
+
+**Evidencia de despliegue:**  
+![alt text](assets/sprint-4/web-service-evidence.png)
+
+#### Verificación del despliegue
+
+Finalmente, se verificó que los tres productos se encuentren publicados en sus respectivos entornos y disponibles para su utilización. La Landing Page se encuentra publicada mediante GitHub Pages, mientras que la Web Application y los Web Services se encuentran desplegados mediante Render.
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+**Entrega Landing Page:**
+En el Sprint 4, el desarrollo de la Landing Page se centró en su rediseño visual integral, incorporando llamados a la acción por segmento objetivo, la sección de videos del producto y del equipo, mejoras de SEO y accesibilidad, y la traducción completa de los contenidos antes de liberar la versión v1.0.0 en GitHub Pages. A continuación, se presentan las métricas de contribución y los Pull Requests integrados en dicho repositorio.
+
+<p align="center">
+  <img src="assets/sprint-4/insights-landing.PNG" alt="Landing Page Contributors" width="750">
+</p>
+
+<p align="center">
+  <img src="assets/sprint-4/pull-landing.PNG" alt="Landing Page Pull" width="750">
+</p>
+
+**Entrega Frontend:**
+En el Sprint 4, el desarrollo de la Web Application se enfocó en integrar la autenticación mediante tokens JWT en las peticiones HTTP, implementar los módulos de gestión de caja y clientes, consumir el servicio externo de tipo de cambio e incorporar la vista pública de términos y condiciones antes de desplegar la versión v1.1.0 en Render. A continuación, se presentan las métricas de contribución y los Pull Requests integrados en este repositorio.
+
+<p align="center">
+  <img src="assets/sprint-4/insights-frontend.PNG" alt="Frontend Contributors" width="750">
+</p>
+
+<p align="center">
+  <img src="assets/sprint-4/pull-frontend.PNG" alt="Frontend Pull" width="750">
+</p>
+
+**Entrega Backend:**
+En el Sprint 4, el desarrollo de los Web Services se centró en fortalecer la seguridad mediante el cifrado de contraseñas con BCrypt y la autenticación por tokens JWT, además de incorporar pruebas unitarias de dominio y pruebas de aceptación por HTTP antes de liberar la versión v2.0.0 en Render. A continuación, se presentan las métricas de contribución y los Pull Requests integrados en este repositorio.
+
+<p align="center">
+  <img src="assets/sprint-4/insights-backend.PNG" alt="Backend Contributors" width="750">
+</p>
+
+<p align="center">
+  <img src="assets/sprint-4/pull-backend.PNG" alt="Backend Pull" width="750">
+</p>
+
 ## 5.3. Validation Interviews
 
 A continuación, se presenta la estructura e instrumental de validación utilizado para evaluar la propuesta de valor y las funcionalidades clave de la primera versión desplegada de PetStock. Mediante entrevistas de validación interactivas y pruebas de usabilidad guiadas, se busca recoger retroalimentación directa de los usuarios finales sobre la claridad de la Landing Page, la navegación en la Web Application integrada con el backend RESTful y la efectividad con la que el sistema resuelve las necesidades operativas.
@@ -3160,17 +3762,10 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
 
 **Entrevista N° 1**
 
-<!-- Registro de Aracelli Peña.
-     El integrante responsable debe agregar aquí su tabla
-     de validación, captura, enlace y resumen. -->
-
-
-**Entrevista N° 2**
-
 <table>
   <tr>
     <td colspan="2" align="center">
-      <img src="assets/Images-videovalidacion/VideoValidacion2.jpeg" alt="Entrevista de validación 2 - Mateo Escudero" width="588">
+      <img src="assets/Images-videovalidacion/VideoValidacion2.jpeg" alt="Entrevista de validación 1 - Mateo Escudero" width="588">
     </td>
   </tr>
   <tr>
@@ -3197,7 +3792,7 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
     <td><b>Enlace</b></td>
     <td>
       <a href="https://drive.google.com/file/d/10AkUzpRR6KSoCKg3zXPRFx3SjsxH0YxS/view?usp=sharing">
-        Entrevista de validación 2 - Segmento 1
+        Entrevista de validación 1 - Segmento 1
       </a>
     </td>
   </tr>
@@ -3212,21 +3807,59 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
 </table>
 
 
-**Entrevista N° 3**
-
-<!-- Registro de Dayan Ramos.
-     El integrante responsable debe agregar aquí su tabla
-     de validación, captura, enlace y resumen. -->
-
-
-**Segmento objetivo 2: Tiendas especializadas en productos premium y de cuidado**
-
-**Entrevista N° 4**
+**Entrevista N° 2**
 
 <table>
   <tr>
     <td colspan="2" align="center">
-      <img width="588" height="167" alt="Entrevista de validación 4 - Gabriela Díaz" src="https://github.com/user-attachments/assets/593696a2-5d4d-42e4-b408-2efa65ed8da0">
+      <img src="assets/Images-videovalidacion/VideoValidacion3.png" alt="Entrevista de validación 2 - Danitza Curi" width="588">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Nombre y apellido</b></td>
+    <td>Danitza Curi Pianto</td>
+  </tr>
+  <tr>
+    <td><b>Edad</b></td>
+    <td>27 años</td>
+  </tr>
+  <tr>
+    <td><b>Ubicación</b></td>
+    <td>Surco</td>
+  </tr>
+  <tr>
+    <td><b>Inicio de la entrevista</b></td>
+    <td>0:00</td>
+  </tr>
+  <tr>
+    <td><b>Duración</b></td>
+    <td>11:551 min </td>
+  </tr>
+  <tr>
+    <td><b>Enlace</b></td>
+    <td>
+      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202320973_upc_edu_pe/IQAC-3YTCCX0RqIQ7jVVgkSuAWfaEb7fC0i1Z06J4E9tm7g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=QSaXYH">
+        Entrevista de validación 2 - Segmento 1
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Resumen</b></td>
+    <td>
+    Danitza Curi Pianto es propietaria de una tienda tradicional de mascotas. Durante la entrevista destacó que los módulos más fáciles e intuitivos de usar son el registro de productos y el de ventas, señalando que ambos flujos se sienten muy bien correlacionados entre sí. No obstante, mencionó que la sección de alertas de stock le resultó algo complicada al momento de gestionar la reposición de mercadería (restock), por lo que sugirió como mejora incorporar imágenes referenciales de cada producto para contar con una mejor guía visual durante esa tarea. Finalmente, afirmó que sí estaría dispuesta a adoptar PetStock para reemplazar sus registros manuales en cuadernos y Excel, logrando llevar un control operativo mucho más ordenado de su negocio.
+    </td>
+  </tr>
+</table>
+
+
+**Segmento objetivo 2: Tiendas especializadas en productos premium y de cuidado**
+
+**Entrevista N° 3**
+
+<table>
+  <tr>
+    <td colspan="2" align="center">
+      <img width="588" height="167" alt="Entrevista de validación 3 - Gabriela Díaz" src="https://github.com/user-attachments/assets/593696a2-5d4d-42e4-b408-2efa65ed8da0">
     </td>
   </tr>
   <tr>
@@ -3253,7 +3886,7 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
     <td><b>Enlace</b></td>
     <td>
       <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202118152_upc_edu_pe/IQCfa1cXQMayRZlma0rwut3jATu8DmIyxMsKDz_Nyl3Dnzk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJycmFsQXBwUGxhdGZvcm0iOiJXZWIifX0&e=t8yB6o">
-        Entrevista de validación 4 - Segmento 2
+        Entrevista de validación 3 - Segmento 2
       </a>
     </td>
   </tr>
@@ -3266,12 +3899,12 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
 </table>
 
 
-**Entrevista N° 5**
+**Entrevista N° 4**
 
 <table>
   <tr>
     <td colspan="2" align="center">
-      <img src="assets/Images-videovalidacion/VideoValidacion5.jpeg" alt="Entrevista de validación 5 - Leonardo Castilla" width="588">
+      <img src="assets/Images-videovalidacion/VideoValidacion5.jpeg" alt="Entrevista de validación 4 - Leonardo Castilla" width="588">
     </td>
   </tr>
   <tr>
@@ -3298,7 +3931,7 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
     <td><b>Enlace</b></td>
     <td>
       <a href="https://drive.google.com/file/d/1XLwf_I1YUTB4Md4tIbfMFWL8gftB7ifT/view?usp=sharing">
-        Entrevista de validación 5 - Segmento 2
+        Entrevista de validación 4 - Segmento 2
       </a>
     </td>
   </tr>
@@ -3313,12 +3946,12 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
 </table>
 
 
-**Entrevista N° 6**
+**Entrevista N° 5**
 
 <table>
   <tr>
     <td colspan="2" align="center">
-      <img src="assets/interview-records/entrevista-lia.png" alt="Entrevista de validación 6 - Lia" width="588">
+      <img src="assets/interview-records/entrevista-lia.png" alt="Entrevista de validación 5 - Lia" width="588">
     </td>
   </tr>
   <tr>
@@ -3345,7 +3978,7 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
     <td><b>Enlace</b></td>
     <td>
       <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQDsVfp8SlT4Rb_v99ws7N-oAUZGLQKXY0asa6o5Pd_8zH0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=grwZKz">
-        Entrevista de validación 6 - Segmento 2
+        Entrevista de validación 5 - Segmento 2
       </a>
     </td>
   </tr>
@@ -3362,8 +3995,7 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
 
 ### 5.3.3. Evaluaciones según heurísticas
 
-# 5.3.3. Evaluaciones según heurísticas
-## UX Heuristics & Principles Evaluation
+#### UX Heuristics & Principles Evaluation
 
 * **Carrera:** Ingeniería de Software
 * **Curso:** Aplicaciones Web
@@ -3375,7 +4007,7 @@ Las entrevistas permitieron recoger observaciones sobre la facilidad de uso, la 
 
 ---
 
-### Tareas evaluadas
+##### Tareas evaluadas
 La evaluación heurística se realizó sobre los principales flujos de la Web Application de PetStock, considerando las tareas utilizadas durante las entrevistas de validación:
 
 * Registro e inicio de sesión.
@@ -3387,7 +4019,7 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 * Generación y descarga de reportes.
 
 
-### Escala de severidad
+##### Escala de severidad
 
 | Nivel | Descripción |
 | :---: | :--- |
@@ -3398,7 +4030,7 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 
 
 
-### Tabla resumen de problemas encontrados
+##### Tabla resumen de problemas encontrados
 
 | # | Problema | Severidad | Heurística / Principio violado |
 | :---: | :--- | :---: | :--- |
@@ -3412,9 +4044,9 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 
 ---
 
-### Detalle de los problemas encontrados
+##### Detalle de los problemas encontrados
 
-#### Problema #1: Falta de campo para la marca del producto
+###### Problema #1: Falta de campo para la marca del producto
 * **Severidad:** 3
 * **Heurística violada:** *Usability: Match between system and the real world — Relación entre el sistema y el mundo real.*
 * **Problema:** Durante la entrevista de validación con Gabriela Díaz, se identificó que el registro de productos solamente permite especificar información como nombre y categoría, pero no incluye un campo específico para registrar la marca. Este aspecto es importante para las tiendas especializadas en productos premium, ya que la marca puede ser un atributo relevante para diferenciar productos y facilitar su gestión dentro del catálogo. La entrevistada indicó que para productos premium la marca es un dato clave. Esto evidencia una diferencia entre la información que el sistema permite registrar y la información que forma parte del modelo mental de este tipo de usuario.
@@ -3424,7 +4056,7 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 
 
 
-#### Problema #2: No se puede identificar un producto como edición limitada
+###### Problema #2: No se puede identificar un producto como edición limitada
 * **Severidad:** 2
 * **Heurística violada:** *Usability: Match between system and the real world — Relación entre el sistema y el mundo real.*
 * **Problema:** Durante la entrevista de validación, Gabriela Díaz también indicó que sería útil poder identificar determinados productos como edición limitada, debido a que esta característica influye en la forma en que se ofrecen a los clientes. Actualmente el sistema no proporciona un atributo específico para representar esta característica del producto, lo que limita la capacidad del sistema para representar completamente las particularidades de una tienda especializada.
@@ -3434,7 +4066,7 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 
 ---
 
-#### Problema #3: Las alertas de stock podrían comunicar mejor la acción requerida
+###### Problema #3: Las alertas de stock podrían comunicar mejor la acción requerida
 * **Severidad:** 2
 * **Heurística violada:** *Usability: Visibility of system status — Visibilidad del estado del sistema.*
 * **Problema:** El módulo de inventario muestra productos con bajo stock y proporciona información como el stock actual y una acción de reposición. Aunque el sistema comunica correctamente que existe una situación de stock bajo, la información podría complementarse con una explicación más clara de la condición que originó la alerta, por ejemplo indicando explícitamente el stock mínimo configurado. En una tienda con múltiples productos, mostrar solamente el stock actual puede obligar al usuario a interpretar si realmente necesita reponer el producto.
@@ -3449,7 +4081,7 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 
 ---
 
-#### Problema #4: El flujo de compras depende de proveedores previamente registrados
+###### Problema #4: El flujo de compras depende de proveedores previamente registrados
 * **Severidad:** 2
 * **Heurística violada:** *Usability: User control and freedom — Libertad y control por parte del usuario.*
 * **Problema:** En el formulario de registro de compras, el usuario debe seleccionar un proveedor existente desde un campo desplegable. Cuando el proveedor todavía no está registrado, el usuario no dispone desde esta pantalla de una acción directa para incorporarlo y continuar con la compra. Esto puede generar una interrupción del flujo, especialmente cuando el usuario está intentando registrar una compra de un proveedor nuevo.
@@ -3460,7 +4092,7 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 
 ---
 
-#### Problema #5: No existen alertas para fechas de vencimiento
+###### Problema #5: No existen alertas para fechas de vencimiento
 * **Severidad:** 2
 * **Heurística violada:** *Usability: Visibility of system status — Visibilidad del estado del sistema.*
 * **Problema:** Se identificó como mejora futura la incorporación de alertas relacionadas con fechas de vencimiento para productos delicados, como snacks o suplementos naturales. Actualmente PetStock permite controlar el stock, pero no comunica este tipo de condición temporal del producto. Para una boutique especializada, esta información podría ser relevante para tomar decisiones sobre reposición, promoción o retiro de determinados productos.
@@ -3472,7 +4104,7 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 ![alt text](assets/heuristicas/image-4.png)
 
 
-#### Problema #6: Información limitada para diferenciar productos especializados
+###### Problema #6: Información limitada para diferenciar productos especializados
 * **Severidad:** 2
 * **Heurística violada:** *Information Architecture: Is it findable?*
 * **Problema:** La estructura actual del catálogo se basa principalmente en información general del producto, como nombre y categoría. Para tiendas especializadas, algunos atributos adicionales —como marca, edición limitada o características específicas— pueden ser relevantes para encontrar y diferenciar rápidamente un producto. Esta situación fue identificada durante la validación con Gabriela, quien señaló la importancia de la marca para productos premium.
@@ -3488,7 +4120,7 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 ![alt text](assets/heuristicas/image-5.png)
 ---
 
-#### Problema #7: Falta de orientación contextual en algunos formularios
+###### Problema #7: Falta de orientación contextual en algunos formularios
 * **Severidad:** 2
 * **Heurística violada:** *Usability: Help and documentation — Ayuda y documentación.*
 * **Problema:** Los formularios utilizan etiquetas para identificar los campos, pero algunos usuarios nuevos podrían necesitar información adicional sobre qué datos deben ingresar o qué formato se espera. Este tipo de orientación es especialmente importante en operaciones como el registro de productos, compras y configuración de inventario, donde existen diferentes tipos de datos. La heurística de ayuda y documentación recomienda que la asistencia necesaria sea fácil de localizar y esté enfocada en la tarea que el usuario está realizando.
@@ -3502,7 +4134,7 @@ La evaluación heurística se realizó sobre los principales flujos de la Web Ap
 
 ---
 
-### Conclusiones de la evaluación
+##### Conclusiones de la evaluación
 
 La evaluación heurística permitió identificar oportunidades de mejora principalmente relacionadas con la adaptación de PetStock a las necesidades específicas de las tiendas especializadas.
 
@@ -3513,42 +4145,107 @@ En general, PetStock presenta una estructura que permite realizar los principale
 
 ## 5.4. Video About-the-Product
 
+En el video **About-the-Product** (duración: `00:02:21`), se presenta la propuesta de valor de **PetStock** para pequeñas tiendas de mascotas que aún gestionan sus operaciones en cuadernos u hojas de cálculo desordenadas. A través de un recorrido por la Landing Page y la Web Application, se muestran las herramientas clave para centralizar el control de inventario, registrar ventas y compras, gestionar clientes, controlar la caja diaria y consultar reportes con alertas inteligentes de stock.
+
+**Pauta de secciones:**
+
+* **`00:00:00` – `00:00:18` | Problemática y propuesta de valor:** Presentación de los problemas operativos (cuadres de caja lentos y quiebres de stock inesperados) y presentación de PetStock como solución digital.
+* **`00:00:19` – `00:00:57` | Recorrido por la Landing Page y plan de suscripción:** Presentación de beneficios principales, reseñas, funcionamiento en tres pasos, plan mensual de S/ 39.90 y selección de perfil de tienda para el registro.
+* **`00:00:58` – `00:01:47` | Operación en la Web Application:** Navegación por el dashboard principal, registro de productos y proveedores, registro e historial de ventas, y registro de compras para reposición de inventario.
+* **`00:01:48` – `00:02:21` | Control de caja, clientes, analítica y llamado a la acción:** Gestión de turnos de caja, historial de compras por cliente, reportes de ventas/movimientos con alertas de stock y cierre invitando a iniciar la prueba gratuita
+
 <p align="center">
-  <img src="assets/sprint-3/video-the-product.PNG" alt="Video About-the-Product" width="600"/>
+  <img src="assets/sprint-3/the-product.PNG" alt="Video About-the-Product" width="600"/>
   <br>
+  <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQB_SG5DSlLVQL9DjVYLjz96AYQWagS5y_J14VChfPRg8OE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=tasQmm">Video About-the-Product (Microsoft Stream)</a> |
+  <a href="https://youtu.be/dj4c4DBLbdc?si=ShQVLCR21Hz06i5R">Video About-the-Product (YouTube)</a>
 </p>
-  <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQAIWzXKkI2SQ67QW7etgeX6Aaj8xtMGIOUzF5YW8Nvvtz4?e=W2cV8y&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Video About-the-Product</a>
+
+
+<div style="page-break-before: always;"></div>
 
 # Conclusiones
+
+## Conclusiones y recomendaciones
+
+### Conclusiones
+
+- La validación con usuarios confirmó el problem statement planteado al inicio del proyecto: el 100% de los dueños de tienda entrevistados, en ambos segmentos objetivo, declaró no contar con un sistema digital para gestionar su inventario, ventas y clientes, dependiendo de cuadernos, hojas de cálculo desconectadas o incluso de la memoria del propio dueño (como en el caso de Gabriela Díaz, en el segmento de boutiques premium). Esto confirma que la brecha identificada en los Lean UX Problem Statements responde a una necesidad real y no a un supuesto sin verificar.
+- Las hypothesis statements relacionadas con el control de inventario se validaron con datos concretos: Araceli reportó hasta 3 quiebres de stock semanales y Mateo al menos 1, confirmando que el módulo de alertas de stock mínimo es la funcionalidad más crítica y demandada, tal como se planteó en el Lean UX Canvas (reducir en 20% los quiebres de stock). De forma similar, la lentitud en el cierre de caja fue mencionada por el 100% de los entrevistados del segmento 1, lo que valida la hipótesis sobre el módulo de ventas y respalda directamente la incorporación de la funcionalidad de Gestión de Turnos de Caja implementada en esta entrega, al automatizar el cálculo del monto esperado y reducir el tiempo del cuadre manual.
+- En el segmento 2 (tiendas premium), las entrevistas revelaron una disposición total a migrar hacia una plataforma en la nube, siempre que sea intuitiva y no requiera entrenamientos complejos, confirmando la assumption de negocio sobre la adopción digital. Sin embargo, la ausencia de atributos específicos para productos premium (marca, edición limitada), identificada en la evaluación heurística, muestra que algunas feature assumptions deben refinarse para este segmento en una futura iteración.
 
 - El proyecto PetStock responde de forma efectiva a las brechas digitales y operativas de las MYPEs y tiendas boutique del sector de mascotas en el Perú. A través de un enfoque centrado en el usuario, la plataforma resuelve problemas críticos como el desabastecimiento, la falta de control de lotes y las ineficiencias de la gestión manual mediante una arquitectura ágil, accesible y optimizada para dispositivos móviles. La definición del diseño —sustentada en principios de usabilidad, patrones de escaneo visual y accesos directos desde el Dashboard— garantiza rutas cortas para tareas cotidianas como ventas, consulta de stock y reposición directa con proveedores. Además, la planificación por Sprints y la estructuración del repositorio bajo estándares de control de versiones aseguran una base técnica escalable, colaborativa y lista para la puesta en producción.
 - El desarrollo del Frontend para el sistema PetStock logró consolidar un ecosistema visual integral, moderno e intuitivo, orientado a optimizar la gestión operativa de tiendas de mascotas. A través de la maquetación y dinamización de sus pantallas principales, se construyó un flujo de usuario homogéneo y fluido que abarca todo el ciclo de negocio
 
-# Video About-the-Team
+### Recomendaciones
 
-<p align="center">
-  <img src="assets/sprint-3/video-the-team.PNG" alt="Video About-the-Team" width="600"/>
-  <br>
-</p>
-  <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQB6QKRWKCnKRZr502EL98cbAfdCWmvOct7FX3OEsbp0NmU?e=Ktq1Is&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Video About-the-Team</a>
-
-# Recomendaciones
+- Dado que las alertas de stock mínimo fueron validadas como la funcionalidad más crítica por los usuarios (hasta 3 quiebres de stock semanales reportados), se recomienda priorizar en el roadmap la incorporación de notificaciones automáticas vía correo electrónico o push, en lugar de depender solo de la revisión manual del Dashboard.
+- Se recomienda incorporar atributos adicionales al catálogo de productos (marca, edición limitada, fecha de vencimiento), identificados como necesarios tanto en la evaluación heurística como en las entrevistas del segmento de tiendas premium, para ampliar la adopción en ese segmento específico.
+- Se recomienda extender el módulo de Gestión de Turnos de Caja con reportes históricos de diferencias (sobrantes/faltantes) por usuario, dado que el cierre de caja fue identificado como uno de los procesos más lentos y propensos a error en ambos segmentos entrevistados.
 
 - Se recomienda mantener una constante recolección de feedback directo de los administradores y personal de las tiendas de mascotas durante sus primeras semanas de uso. Esto permitirá realizar ajustes rápidos en la interfaz, simplificar aún más los pasos del Dashboard y garantizar que la plataforma se adapte perfectamente al ritmo de trabajo diario de las MYPEs.
 - Se recomienda continuar con la evolución del sistema PetStock implementando un plan de pruebas de integración continua (CI/CD) para garantizar la estabilidad de las comunicaciones entre las pantallas del Frontend y la API del Backend. Asimismo, se aconseja optimizar el módulo de almacenamiento de imágenes e inventarios mediante servicios en la nube (como AWS S3 o Cloudinary) para acelerar la carga de los catálogos de productos y reportes, escalando la infraestructura hacia una PWA (Progressive Web App) que permita al personal operar el sistema de ventas desde dispositivos móviles en el punto de venta.
 
-# Bibliografia
+## Video About-the-Team
+
+En el video **About-the-Team** (duración: `00:06:05`), cada integrante de la startup **Nexora** presenta su rol, las responsabilidades asumidas a lo largo del desarrollo de **PetStock** —desde la investigación UX y el diseño de arquitectura hasta la implementación del Backend, Frontend y despliegue en la nube— y las competencias técnicas y de trabajo colaborativo fortalecidas durante el proyecto
+
+**Pauta de secciones:**
+
+* **`00:00:00` – `00:01:02` | Presentación del Team Leader y liderazgo ágil (Mariel Lucero Mendoza Moreano):** Definición de supuestos Lean UX, User Personas, prototipado en Figma, implementación de los bounded contexts de IAM (registro e inicio de sesión) y Cash Shifts, y facilitación de Sprint Plannings.
+* **`00:01:03` – `00:02:13` | Modelado de dominio e inventario (Stanley Jeremy Gutierrez Tume):** Definición de arquitectura (User Stories, EventStorming, diagramas C4), desarrollo de los bounded contexts de Catalog e Inventory en Frontend y Backend (.NET Core + MySQL), alertas de bajo stock y diagrama de base de datos.
+* **`00:02:14` – `00:03:24` | Perfil de usuario, arquitectura y despliegue en la nube (Arturo Fernando Valladolid Jiménez):** Desarrollo de vistas previas de la Landing Page, módulo de Perfil y preferencias de usuario en Frontend y Backend, despliegue en TiDB Cloud y Render con Docker, y gestión de releases con GitFlow.
+* **`00:03:25` – `00:05:00` | Gestión de ventas y clientes (Tony Jhunior Quispe Palomino):** Implementación integral de los módulos de Ventas, Pagos, Clientes e Historial de Compras en Frontend y Backend (ASP.NET Core + MySQL), pruebas de integración de datos y trabajo colaborativo.
+* **`00:05:01` – `00:06:05` | Investigación UX, analítica y compras (Pierre Alessandro Mendoza Boluarte):** Elaboración de entrevistas y artefactos UX (User Journey, Empathy Mapping, Big Picture Storming), desarrollo del footer y FAQ de la Landing Page, implementación de los bounded contexts de Dashboard/Analytics y Purchasing, y balance del trabajo en equipo[cite: 8].
+
+<p align="center">
+  <img src="assets/sprint-3/video-the-team.PNG" alt="Video About-the-Team" width="600"/>
+  <br>
+<a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQB6QKRWKCnKRZr502EL98cbAR2BMw4vB00HpqhIDrJ1yPo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=c0ttq1">Video About-the-Team (Microsoft Stream)</a> |
+  <a href="https://youtu.be/_8SUuAcAFlk?si=SKwgIpk1rVUsTmVE">Video About-the-Team (YouTube)</a>
+</p>
+
+<div style="page-break-before: always;"></div>
+
+# Bibliografía
+
+Brown, S. (s.f.). *The C4 model for visualising software architecture*. Recuperado el 1 de diciembre de 2026, de https://c4model.com/
+
+Conventional Commits. (s.f.). *Conventional Commits 1.0.0*. Recuperado el 1 de diciembre de 2026, de https://www.conventionalcommits.org/en/v1.0.0/
+
 
 Instituto Nacional de Estadística e Informática. (2025, 2 de julio). *INEI incluirá la tenencia de mascotas en hogares en sus mediciones a partir de julio*. Gobierno del Perú. https://www.gob.pe/institucion/inei/noticias/1193475-inei-incluira-la-tenencia-de-mascotas-en-hogares-en-sus-mediciones-a-partir-de-julio
 
+Microsoft. (s.f.). *ASP.NET Core documentation*. Microsoft Learn. Recuperado el 1 de diciembre de 2026, de https://learn.microsoft.com/en-us/aspnet/core/
+
+Microsoft. (s.f.). *Entity Framework Core documentation*. Microsoft Learn. Recuperado el 1 de diciembre de 2026, de https://learn.microsoft.com/en-us/ef/core/
+
+
+PrimeTek Informatics. (s.f.). *PrimeVue UI component library documentation*. Recuperado el 1 de diciembre de 2026, de https://primevue.org/
+
 Salazar Herrada, E. (2026, 29 de junio). *Perú ejecuta su primer censo nacional de mascotas: ¿Cómo evoluciona el portafolio de alimentos para animales de compañía?* Infobae. https://www.infobae.com/peru/2026/06/29/peru-ejecuta-su-primer-censo-nacional-de-mascotas-como-evoluciona-el-portafolio-de-alimentos-para-animales-de-compania/
 
+Schwaber, K., & Sutherland, J. (2020). *The Scrum Guide: The definitive guide to Scrum: The rules of the game*. Scrum.org. https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf
 
+You, E. (s.f.). *Vue.js documentation*. Recuperado el 1 de diciembre de 2026, de https://vuejs.org/guide/introduction.html
 
-# Anexo
+<div style="page-break-before: always;"></div>
 
-**Link :** [Video de exposición AV 1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202420147_upc_edu_pe/IQDfy8O8fQcXT7tPTdZ9Q7MVAaYAWVEP2djFOZJK5r0Y_54?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6Ik1yRmlsZXNMaW5rQ29weSJ9fQ&e=QssXfS)
+# Anexos
 
-**Link:** [Repositorio de Landing Page](https://github.com/1ASI0730-2620-8074-PetStock/LandingPage.git)
+## Anexo A. Videos de Exposiciones
 
-**Link :** [Video de exposición AV 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQBGkODshoksQJPYlrAA15JXAT2nXy_i-eBmMtkhEKoOqW8?e=NpteRs&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+| Entrega | Video de exposición |
+| :--- | :--- |
+| AV1 | [Video de exposición AV1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202420147_upc_edu_pe/IQDfy8O8fQcXT7tPTdZ9Q7MVAaYAWVEP2djFOZJK5r0Y_54?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6Ik1yRmlsZXNMaW5rQ29weSJ9fQ&e=QssXfS) |
+| AV2 | [Video de exposición AV2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQBGkODshoksQJPYlrAA15JXAetfdH_HLx2HD877nvYBicU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=KgndCU) |
+| TB2 | [Video de exposición TB2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231a418_upc_edu_pe/IQC7wUda5D4aTKmjafxG2vEaATuGXAaf4D-CTxBpUWAAtoQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=AkY6vY) |
+
+<div style="page-break-before: always;"></div>
+
+## Anexo B. Repositorios del proyecto
+
+- [Repositorio de Landing Page](https://github.com/1ASI0730-2620-8074-PetStock/LandingPage.git)
+- [Repositorio de Frontend Web Application](https://github.com/1ASI0730-2620-8074-PetStock/Frontend.git)
+- [Repositorio de Web Services](https://github.com/1ASI0730-2620-8074-PetStock/Backend.git)
+- [Repositorio del Informe](https://github.com/1ASI0730-2620-8074-PetStock/upc-pre-202620--1asi0730-8074-PetStock-report.git)
