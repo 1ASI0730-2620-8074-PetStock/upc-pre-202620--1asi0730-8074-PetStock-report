@@ -30,7 +30,7 @@ Mendoza Boluarte, Pierre Alessandro - u202320973
 
 Gutierrez Tume Stanley Jeremy - U202118152
 
-**Noviembre, 2026**
+**Diciembre, 2026**
 </div>
 
 <div style="page-break-before: always;"></div>
@@ -326,6 +326,8 @@ tb1:<br>
 Asumí el desarrollo del aspecto profile en la Web Application, encargándome de las vistas Mi perfil, Editar perfil y Cerrar sesión, con un formulario validado y una salida segura de la sesión hacia el login. Conecté mi módulo con la sesión de IAM y, integré el frontend en un layout compartido con rutas protegidas. Documenté la evidencia de ejecución del Sprint 2 (punto 5.2.2.5) con capturas de las vistas implementadas y el video de navegación.<br><br>
 av2:<br>
 Lideré la preparación técnica del Sprint 3: construí el Shared Kernel, el modelo de dominio de los 9 bounded contexts y la migración inicial de las 19 tablas, y dejé lista la rama develop con un bloque por bounded context para que todos pudieran implementar sus endpoints en paralelo. Desarrollé los endpoints de preferencias (/preferences), conecté la edición de perfil al API y me encargué del despliegue: la base de datos en TiDB Cloud, la API en Render con Docker y los releases de los Web Services y la Web Application.<br><br>
+tb2:<br>
+Lideré el aspecto de Web Application y servicio externo del Sprint 4. Integré la sesión con JWT en el frontend, de modo que cada petición envía el token y la aplicación vuelve al login cuando la sesión vence, y conecté ExchangeRate-API para mostrar precios y totales en dólares. Coordiné con Tony la publicación de los Web Services v2.0.0, incluida la configuración del secreto del JWT en Render, para que el frontend y el API pasaran a producción al mismo tiempo.<br><br>
 
 Mendoza Boluarte , Pierre Alessandro<br>
 av1:<br>
@@ -402,6 +404,8 @@ tb1:<br>
 Planifiqué mis tareas del Sprint 2 según el Sprint Backlog y las completé dentro del sprint (US11 y US12). Trabajé con ramas feature, pull requests hacia develop y commits convencionales, lo que permitió integrar mi módulo con los de mis compañeros sin perder su trabajo. Para facilitar el trabajo del equipo, dejé el frontend ejecutable con un solo comando (npm start) junto con la Fake API, y registré la evidencia del sprint para que todos pudieran revisarla.<br><br>
 av2:<br>
 Planifiqué el trabajo del sprint para que cada integrante avanzara sin depender de los demás, con guías por bounded context, convenciones comunes de ramas, commits y nombres de campos alineados con el frontend. Integré los aportes del equipo en develop, verifiqué que el backend y el frontend compilaran antes de cada release y registré la evidencia de desarrollo, despliegue y colaboración del sprint (5.2.3.4, 5.2.3.7 y 5.2.3.8).<br><br>
+tb2:<br>
+Seguí el flujo GitFlow del equipo con ramas feature, pull requests hacia develop y ramas release, y publiqué la Web Application v1.1.0 y los Web Services v2.0.0 con sus tags. Con los productos desplegados, recorrí el flujo completo en producción con datos limpios, documenté la evidencia de ejecución del Sprint 4 (5.2.4.5) y actualicé los diagramas C4 con la nueva vista de componentes. Los errores que encontré durante las pruebas los reporté a cada responsable para que pudieran corregirlos.<br><br>
 
 Mendoza Boluarte , Pierre Alessandro<br>
 av1:<br>
@@ -448,6 +452,7 @@ Como equipo, promovimos un entorno de trabajo colaborativo e inclusivo mediante 
 
 tb2:<br>
 Como equipo, establecimos metas claras en el Sprint Planning 4 (13 story points y 16 tareas distribuidas en el tablero Kanban) y planificamos nuestras actividades mediante ramas de trabajo aisladas bajo GitFlow para evitar conflictos de código y dependencias bloqueantes. Mantuvimos una comunicación abierta y respetuosa a través de canales síncronos y asíncronos, facilitando el apoyo mutuo entre los frentes de backend, frontend, landing page y documentación. Gracias a esta planificación estructurada y al compromiso colectivo con los plazos acordados, cumplimos satisfactoriamente todos los objetivos funcionales, de despliegue en producción y de entrega final del TB2.
+</th>
 </tr>
 </tbody>
 </table>
@@ -3427,10 +3432,6 @@ La Web Application se adapta a pantallas angostas: el menú lateral se reemplaza
 ![Vista de productos con stock bajo en celular](./assets/sprint-4/execution/19-mobile-low-stock.jpg)
 
 ![Vista de registro de venta en celular](./assets/sprint-4/execution/20-mobile-sale.jpg)
-
-##### Video de navegación
-
-<!-- Pendiente (Integrante 4): captura y link del video de navegación del Sprint 4 -->
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
