@@ -3144,8 +3144,67 @@ A continuación, se presentan las analíticas de contribución de los repositori
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
-<!-- Pendiente (Integrante 3) -->
+Durante el Sprint 4, el equipo incorporó autenticación obligatoria mediante JSON Web Tokens y hashing de contraseñas con BCrypt en los Web Services, junto con un proyecto de pruebas automatizadas (`PetStock.API.Tests`) basado en xUnit. En paralelo, la Web Application integró la vista de Gestión de Turnos de Caja, el módulo de Clientes, el servicio de tipo de cambio, y el rediseño de las vistas de Login y registro; mientras que la Landing Page incorporó una sección de videos junto con un rediseño visual completo. Todo el trabajo se realizó en ramas `feature/*` o `fix/*` creadas desde `develop`, integradas mediante Pull Requests.
 
+
+**Web Services (Backend)**
+
+| Repository | Branch | Commit Id | Commit Message | Autor | Committed on |
+|---|---|---|---|---|---|
+| Backend | feature/web-services-tests | fabdee3 | test(shared): add web services test project | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Backend | feature/web-services-tests | 89a275e | test(inventory): add product stock unit tests | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Backend | feature/web-services-tests | e74eef7 | test(cash-shifts): add cash shift and reconciliation unit tests | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Backend | feature/web-services-tests | c9e2db9 | test(sales): add sale unit tests | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Backend | feature/web-services-tests | f354044 | test(shared): add http acceptance tests for main scenarios | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Backend | feature/web-services-tests | d58b5b7 | docs(shared): document how to run the tests | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | 21b9184 | chore(iam): add bcrypt and jwt packages | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | 746cae6 | feat(iam): add hashing and token service contracts | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | 8397b37 | feat(iam): add bcrypt hashing and jwt token services | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | b489cc1 | feat(iam): hash passwords and issue jwt on sign in | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | e1efe5d | feat(iam): add request authorization middleware | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | 949270f | feat(iam): require authentication on web services endpoints | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | 9f934ac | docs(iam): add authorization header to sample requests | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | feature/iam-jwt-authentication | 8bea60d | docs(iam): update changelog for jwt authentication | Quispe Palomino, Tony Jhunior | 01/12/2026 |
+| Backend | release/2.0.0 | 52a0c35 | chore(release): bump web services version to 2.0.0 | Valladolid Jiménez, Arturo Fernando | 02/12/2026 |
+| Backend | fix/supplier-phone-comment | c2cc729 | docs(catalog): update supplier phone comment | Valladolid Jiménez, Arturo Fernando | 02/12/2026 |
+
+**Web Application (Frontend)**
+
+| Repository | Branch | Commit Id | Commit Message | Autor | Committed on |
+|---|---|---|---|---|---|
+| Frontend | feature/api-authorization-header | d7c3126 | feat(shared): send bearer token on every api request | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/api-authorization-header | a882cbf | feat(shared): redirect to login when the session expires | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/api-authorization-header | 0e17d8b | fix(iam): send token when loading the signed in user and translate messages | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/catalog-exchange-rate | fa27cd0 | feat(catalog): add exchange rate api service | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/catalog-exchange-rate | 5c82ae2 | feat(catalog): show product prices in us dollars | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/customers-view | 8cec552 | feat(customers): add customers module with purchase history | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/terms-and-segment-welcome | 655fa76 | chore(shared): remove empty placeholder views | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/terms-and-segment-welcome | 118f547 | feat(shared): add terms and conditions view and app footer | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/terms-and-segment-welcome | 480cb11 | feat(iam): show segment welcome message on register | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | fix/accessibility-attributes | 664d0ea | fix(shared): improve accessibility attributes | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| Frontend | feature/cash-shifts-view | 8c94bd4 | feat(cash-shifts): add cash shift entities and api service | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Frontend | feature/cash-shifts-view | f77d99c | feat(cash-shifts): add cash shifts store | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Frontend | feature/cash-shifts-view | d1937db | feat(cash-shifts): add cash shifts view with open and close flow | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Frontend | feature/cash-shifts-view | 1755ed0 | feat(cash-shifts): add cash shifts route, menu item and translations | Gutierrez Tume, Stanley Jeremy | 01/12/2026 |
+| Frontend | feature/login-redesign | 740483c | feat(iam): redesign login view with an animated paw of crates | Valladolid Jiménez, Arturo Fernando | 02/12/2026 |
+| Frontend | feature/login-redesign | 1b55835 | feat(iam): apply the login design to the register view | Valladolid Jiménez, Arturo Fernando | 02/12/2026 |
+| Frontend | feature/login-redesign | 983167b | style(iam): remove left border from segment welcome message | Valladolid Jiménez, Arturo Fernando | 02/12/2026 |
+| Frontend | release/1.1.0 | b93759a | chore(release): bump web application version to 1.1.0 | Valladolid Jiménez, Arturo Fernando | 02/12/2026 |
+
+**Landing Page**
+
+| Repository | Branch | Commit Id | Commit Message | Autor | Committed on |
+|---|---|---|---|---|---|
+| LandingPage | fix/i18n-header | acc77f4 | fix(i18n): update module header with the project name | Valladolid Jiménez, Arturo Fernando | 01/12/2026 |
+| LandingPage | feature/landing-visual-redesign | dc15ccb | feat(landing): redesign landing page visual structure | Mendoza Boluarte, Pierre Alessandro | 01/12/2026 |
+| LandingPage | feature/landing-visual-redesign | 9afcd3d | feat(landing): add problem section and improve visual layout | Mendoza Boluarte, Pierre Alessandro | 01/12/2026 |
+| LandingPage | feature/landing-visual-redesign | c248afd | feat(landing): add testimonials | Mendoza Boluarte, Pierre Alessandro | 01/12/2026 |
+| LandingPage | feature/landing-visual-redesign | 0f68978 | feat(landing): improve i18n footer videos and accessibility | Mendoza Boluarte, Pierre Alessandro | 01/12/2026 |
+| LandingPage | feature/landing-visual-redesign | fdbd162 | feat: add PetStock landing assets | Mendoza Boluarte, Pierre Alessandro | 02/12/2026 |
+| LandingPage | feature/landing-visual-redesign | a5ad338 | style: redesign landing page and responsive layout | Mendoza Boluarte, Pierre Alessandro | 02/12/2026 |
+| LandingPage | feature/landing-visual-redesign | 6a8331e | feat: update landing page content and interactions | Mendoza Boluarte, Pierre Alessandro | 02/12/2026 |
+| LandingPage | feature/landing-visual-redesign | 431655f | docs: update landing page documentation | Mendoza Boluarte, Pierre Alessandro | 02/12/2026 |
+| LandingPage | feature/landing-visual-redesign | 5b4047e | feat: add product video | Mendoza Boluarte, Pierre Alessandro | 02/12/2026 |
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
 <!-- Pendiente (Integrante 4) -->
