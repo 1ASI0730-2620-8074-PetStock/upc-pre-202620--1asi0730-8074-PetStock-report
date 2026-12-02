@@ -886,7 +886,7 @@ Las entrevistas constituyen la principal técnica de investigación cualitativa 
   </tr>
   <tr>
     <td><b>Enlace (Anexo n.º –)</b></td>
-    <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQBNWv2B8S8OTZJPggxgAslPAarxSqgp5bYKIKIhboc4k9c?e=6F0Lb0&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Entrevista 2-Seg 1</a></td>
+    <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQBNWv2B8S8OTZJPggxgAslPAaXqxPBSUsBy7Y1A-bsLn_M">Entrevista 2-Seg 1</a></td>
   </tr>
   <tr>
     <td><b>Resumen</b></td>
@@ -1000,7 +1000,7 @@ Las entrevistas constituyen la principal técnica de investigación cualitativa 
   </tr>
   <tr>
     <td><b>Enlace (Anexo n.º –)</b></td>
-    <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQBdCYPW_kzGR6SmaSAEX7eXAVf6hgWV6JKt2k18xJmRAIE?e=O2wXFK&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Entrevista 5-Seg 2</a></td>
+    <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQBdCYPW_kzGR6SmaSAEX7eXAVf6hgWV6JKt2k18xJmRAIE">Entrevista 5-Seg 2</a></td>
   </tr>
   <tr>
     <td><b>Resumen</b></td>
